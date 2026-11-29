@@ -1,6 +1,6 @@
 {
-  "_cached_at": "2026-11-28T09:53:43Z",
-  "total_finished_matches": 111,
+  "_cached_at": "2026-11-29T09:56:06Z",
+  "total_finished_matches": 114,
   "matches": {
     "5795363": {
       "match_id": "5795363",
@@ -56465,6 +56465,1600 @@
           "player_out_id": "1107648"
         }
       ]
+    },
+    "5795531": {
+      "match_id": "5795531",
+      "round": 12,
+      "gameweek": 12,
+      "home_team": "Leeds United",
+      "away_team": "Coventry City",
+      "score": "3 - 0",
+      "kickoff_time": "2026-11-28T15:00:00Z",
+      "events_count": 19,
+      "events": [
+        {
+          "type": "Goal",
+          "minute": 40,
+          "overload": null,
+          "time_str": "40'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Dominic Calvert-Lewin",
+          "player_id": 612150,
+          "assist": "Sean Longstaff",
+          "home_score": 0,
+          "away_score": 0,
+          "scoreline": "0 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Sean Longstaff",
+          "player_id": 820024,
+          "assist": "Ethan Ampadu",
+          "home_score": 1,
+          "away_score": 0,
+          "scoreline": "1 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "AddedTime",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Half",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Card",
+          "minute": 46,
+          "overload": null,
+          "time_str": "46'",
+          "is_home": false,
+          "team": "Coventry City",
+          "player_name": "Jay Dasilva",
+          "player_id": 759814,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 56,
+          "overload": null,
+          "time_str": "56'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Jayden Bogle",
+          "player_id": 789646,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 63,
+          "overload": 0,
+          "time_str": "63'",
+          "is_home": false,
+          "team": "Coventry City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Ellis Simms",
+          "player_out": "Sidiki Cherif",
+          "player_in_id": "982284",
+          "player_out_id": "1524069"
+        },
+        {
+          "type": "Substitution",
+          "minute": 63,
+          "overload": 0,
+          "time_str": "63'",
+          "is_home": false,
+          "team": "Coventry City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Matt Grimes",
+          "player_out": "Frank Onyeka",
+          "player_in_id": "478357",
+          "player_out_id": "856685"
+        },
+        {
+          "type": "Substitution",
+          "minute": 63,
+          "overload": 0,
+          "time_str": "63'",
+          "is_home": false,
+          "team": "Coventry City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Yann Gboho",
+          "player_out": "Jack Rudoni",
+          "player_in_id": "955411",
+          "player_out_id": "1030830"
+        },
+        {
+          "type": "Substitution",
+          "minute": 64,
+          "overload": 0,
+          "time_str": "64'",
+          "is_home": false,
+          "team": "Coventry City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Brandon Thomas-Asante",
+          "player_out": "Tatsuhiro Sakamoto",
+          "player_in_id": "776184",
+          "player_out_id": "1025603"
+        },
+        {
+          "type": "Goal",
+          "minute": 66,
+          "overload": null,
+          "time_str": "66'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Sean Longstaff",
+          "player_id": 820024,
+          "assist": "Gabriel Gudmundsson",
+          "home_score": 2,
+          "away_score": 0,
+          "scoreline": "2 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Substitution",
+          "minute": 70,
+          "overload": 0,
+          "time_str": "70'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Anton Stach",
+          "player_out": "Ao Tanaka",
+          "player_in_id": "881735",
+          "player_out_id": "935728"
+        },
+        {
+          "type": "Substitution",
+          "minute": 70,
+          "overload": 0,
+          "time_str": "70'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Harry Wilson",
+          "player_out": "Sean Longstaff",
+          "player_in_id": "494417",
+          "player_out_id": "820024"
+        },
+        {
+          "type": "Substitution",
+          "minute": 70,
+          "overload": 0,
+          "time_str": "70'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Brenden Aaronson",
+          "player_out": "Noah Okafor",
+          "player_in_id": "952322",
+          "player_out_id": "915797"
+        },
+        {
+          "type": "Substitution",
+          "minute": 77,
+          "overload": 0,
+          "time_str": "77'",
+          "is_home": false,
+          "team": "Coventry City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Victor Torp",
+          "player_out": "Gustavo Hamer",
+          "player_in_id": "845985",
+          "player_out_id": "775355"
+        },
+        {
+          "type": "Substitution",
+          "minute": 77,
+          "overload": 0,
+          "time_str": "77'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Lukas Nmecha",
+          "player_out": "Dominic Calvert-Lewin",
+          "player_in_id": "861197",
+          "player_out_id": "612150"
+        },
+        {
+          "type": "Substitution",
+          "minute": 83,
+          "overload": 0,
+          "time_str": "83'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Melvin Bard",
+          "player_out": "Gabriel Gudmundsson",
+          "player_in_id": "1092403",
+          "player_out_id": "744494"
+        },
+        {
+          "type": "AddedTime",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Half",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Unknown",
+          "player_id": null
+        }
+      ],
+      "goals": [
+        {
+          "type": "Goal",
+          "minute": 40,
+          "overload": null,
+          "time_str": "40'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Dominic Calvert-Lewin",
+          "player_id": 612150,
+          "assist": "Sean Longstaff",
+          "home_score": 0,
+          "away_score": 0,
+          "scoreline": "0 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Sean Longstaff",
+          "player_id": 820024,
+          "assist": "Ethan Ampadu",
+          "home_score": 1,
+          "away_score": 0,
+          "scoreline": "1 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 66,
+          "overload": null,
+          "time_str": "66'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Sean Longstaff",
+          "player_id": 820024,
+          "assist": "Gabriel Gudmundsson",
+          "home_score": 2,
+          "away_score": 0,
+          "scoreline": "2 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        }
+      ],
+      "cards": [
+        {
+          "type": "Card",
+          "minute": 46,
+          "overload": null,
+          "time_str": "46'",
+          "is_home": false,
+          "team": "Coventry City",
+          "player_name": "Jay Dasilva",
+          "player_id": 759814,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 56,
+          "overload": null,
+          "time_str": "56'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Jayden Bogle",
+          "player_id": 789646,
+          "card": "Yellow",
+          "card_description": null
+        }
+      ],
+      "substitutions": [
+        {
+          "type": "Substitution",
+          "minute": 63,
+          "overload": 0,
+          "time_str": "63'",
+          "is_home": false,
+          "team": "Coventry City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Ellis Simms",
+          "player_out": "Sidiki Cherif",
+          "player_in_id": "982284",
+          "player_out_id": "1524069"
+        },
+        {
+          "type": "Substitution",
+          "minute": 63,
+          "overload": 0,
+          "time_str": "63'",
+          "is_home": false,
+          "team": "Coventry City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Matt Grimes",
+          "player_out": "Frank Onyeka",
+          "player_in_id": "478357",
+          "player_out_id": "856685"
+        },
+        {
+          "type": "Substitution",
+          "minute": 63,
+          "overload": 0,
+          "time_str": "63'",
+          "is_home": false,
+          "team": "Coventry City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Yann Gboho",
+          "player_out": "Jack Rudoni",
+          "player_in_id": "955411",
+          "player_out_id": "1030830"
+        },
+        {
+          "type": "Substitution",
+          "minute": 64,
+          "overload": 0,
+          "time_str": "64'",
+          "is_home": false,
+          "team": "Coventry City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Brandon Thomas-Asante",
+          "player_out": "Tatsuhiro Sakamoto",
+          "player_in_id": "776184",
+          "player_out_id": "1025603"
+        },
+        {
+          "type": "Substitution",
+          "minute": 70,
+          "overload": 0,
+          "time_str": "70'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Anton Stach",
+          "player_out": "Ao Tanaka",
+          "player_in_id": "881735",
+          "player_out_id": "935728"
+        },
+        {
+          "type": "Substitution",
+          "minute": 70,
+          "overload": 0,
+          "time_str": "70'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Harry Wilson",
+          "player_out": "Sean Longstaff",
+          "player_in_id": "494417",
+          "player_out_id": "820024"
+        },
+        {
+          "type": "Substitution",
+          "minute": 70,
+          "overload": 0,
+          "time_str": "70'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Brenden Aaronson",
+          "player_out": "Noah Okafor",
+          "player_in_id": "952322",
+          "player_out_id": "915797"
+        },
+        {
+          "type": "Substitution",
+          "minute": 77,
+          "overload": 0,
+          "time_str": "77'",
+          "is_home": false,
+          "team": "Coventry City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Victor Torp",
+          "player_out": "Gustavo Hamer",
+          "player_in_id": "845985",
+          "player_out_id": "775355"
+        },
+        {
+          "type": "Substitution",
+          "minute": 77,
+          "overload": 0,
+          "time_str": "77'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Lukas Nmecha",
+          "player_out": "Dominic Calvert-Lewin",
+          "player_in_id": "861197",
+          "player_out_id": "612150"
+        },
+        {
+          "type": "Substitution",
+          "minute": 83,
+          "overload": 0,
+          "time_str": "83'",
+          "is_home": true,
+          "team": "Leeds United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Melvin Bard",
+          "player_out": "Gabriel Gudmundsson",
+          "player_in_id": "1092403",
+          "player_out_id": "744494"
+        }
+      ]
+    },
+    "5795532": {
+      "match_id": "5795532",
+      "round": 12,
+      "gameweek": 12,
+      "home_team": "Manchester United",
+      "away_team": "Brentford",
+      "score": "0 - 4",
+      "kickoff_time": "2026-11-28T15:00:00Z",
+      "events_count": 21,
+      "events": [
+        {
+          "type": "Goal",
+          "minute": 19,
+          "overload": null,
+          "time_str": "19'",
+          "is_home": false,
+          "team": "Brentford",
+          "player_name": "Callum Wilson",
+          "player_id": 184321,
+          "assist": "Dango Ouattara",
+          "home_score": 0,
+          "away_score": 0,
+          "scoreline": "0 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 32,
+          "overload": null,
+          "time_str": "32'",
+          "is_home": false,
+          "team": "Brentford",
+          "player_name": "Callum Wilson",
+          "player_id": 184321,
+          "assist": "Dango Ouattara",
+          "home_score": 0,
+          "away_score": 1,
+          "scoreline": "0 - 1",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Card",
+          "minute": 35,
+          "overload": null,
+          "time_str": "35'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Lisandro Martínez",
+          "player_id": 847983,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "AddedTime",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Half",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 46,
+          "overload": 0,
+          "time_str": "46'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Luke Shaw",
+          "player_out": "Lisandro Martínez",
+          "player_in_id": "362694",
+          "player_out_id": "847983"
+        },
+        {
+          "type": "Substitution",
+          "minute": 46,
+          "overload": 0,
+          "time_str": "46'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Bryan Mbeumo",
+          "player_out": "Amad Diallo",
+          "player_in_id": "923312",
+          "player_out_id": "1070052"
+        },
+        {
+          "type": "Card",
+          "minute": 49,
+          "overload": null,
+          "time_str": "49'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Leny Yoro",
+          "player_id": 1358581,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 53,
+          "overload": 0,
+          "time_str": "53'",
+          "is_home": false,
+          "team": "Brentford",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Kevin Schade",
+          "player_out": "Callum Wilson",
+          "player_in_id": "1083796",
+          "player_out_id": "184321"
+        },
+        {
+          "type": "Substitution",
+          "minute": 63,
+          "overload": 0,
+          "time_str": "63'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Matheus Cunha",
+          "player_out": "Joshua Zirkzee",
+          "player_in_id": "863098",
+          "player_out_id": "950830"
+        },
+        {
+          "type": "Substitution",
+          "minute": 70,
+          "overload": 0,
+          "time_str": "70'",
+          "is_home": false,
+          "team": "Brentford",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Mathias Jensen",
+          "player_out": "Mikkel Damsgaard",
+          "player_in_id": "650616",
+          "player_out_id": "888912"
+        },
+        {
+          "type": "Substitution",
+          "minute": 70,
+          "overload": 0,
+          "time_str": "70'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Shea Lacey",
+          "player_out": "Patrick Dorgu",
+          "player_in_id": "1436260",
+          "player_out_id": "1526560"
+        },
+        {
+          "type": "Goal",
+          "minute": 82,
+          "overload": null,
+          "time_str": "82'",
+          "is_home": false,
+          "team": "Brentford",
+          "player_name": "Kristoffer Ajer",
+          "player_id": 552718,
+          "assist": "Dango Ouattara",
+          "home_score": 0,
+          "away_score": 2,
+          "scoreline": "0 - 2",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Substitution",
+          "minute": 83,
+          "overload": 0,
+          "time_str": "83'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Mason Mount",
+          "player_out": "Youri Tielemans",
+          "player_in_id": "750032",
+          "player_out_id": "465960"
+        },
+        {
+          "type": "Card",
+          "minute": 86,
+          "overload": null,
+          "time_str": "86'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Harry Maguire",
+          "player_id": 255610,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 87,
+          "overload": 0,
+          "time_str": "87'",
+          "is_home": false,
+          "team": "Brentford",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Fábio Carvalho",
+          "player_out": "Dango Ouattara",
+          "player_in_id": "963965",
+          "player_out_id": "1250253"
+        },
+        {
+          "type": "Substitution",
+          "minute": 87,
+          "overload": 0,
+          "time_str": "87'",
+          "is_home": false,
+          "team": "Brentford",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Malick Diouf",
+          "player_out": "Jaidon Anthony",
+          "player_in_id": "1451265",
+          "player_out_id": "1171140"
+        },
+        {
+          "type": "AddedTime",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Goal",
+          "minute": 90,
+          "overload": 1,
+          "time_str": "90+1'",
+          "is_home": false,
+          "team": "Brentford",
+          "player_name": "Kevin Schade",
+          "player_id": 1083796,
+          "assist": "Michael Kayode",
+          "home_score": 0,
+          "away_score": 3,
+          "scoreline": "0 - 3",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Card",
+          "minute": 90,
+          "overload": 3,
+          "time_str": "90+3'",
+          "is_home": false,
+          "team": "Brentford",
+          "player_name": "Fábio Carvalho",
+          "player_id": 963965,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Half",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Unknown",
+          "player_id": null
+        }
+      ],
+      "goals": [
+        {
+          "type": "Goal",
+          "minute": 19,
+          "overload": null,
+          "time_str": "19'",
+          "is_home": false,
+          "team": "Brentford",
+          "player_name": "Callum Wilson",
+          "player_id": 184321,
+          "assist": "Dango Ouattara",
+          "home_score": 0,
+          "away_score": 0,
+          "scoreline": "0 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 32,
+          "overload": null,
+          "time_str": "32'",
+          "is_home": false,
+          "team": "Brentford",
+          "player_name": "Callum Wilson",
+          "player_id": 184321,
+          "assist": "Dango Ouattara",
+          "home_score": 0,
+          "away_score": 1,
+          "scoreline": "0 - 1",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 82,
+          "overload": null,
+          "time_str": "82'",
+          "is_home": false,
+          "team": "Brentford",
+          "player_name": "Kristoffer Ajer",
+          "player_id": 552718,
+          "assist": "Dango Ouattara",
+          "home_score": 0,
+          "away_score": 2,
+          "scoreline": "0 - 2",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 90,
+          "overload": 1,
+          "time_str": "90+1'",
+          "is_home": false,
+          "team": "Brentford",
+          "player_name": "Kevin Schade",
+          "player_id": 1083796,
+          "assist": "Michael Kayode",
+          "home_score": 0,
+          "away_score": 3,
+          "scoreline": "0 - 3",
+          "is_own_goal": false,
+          "is_penalty": false
+        }
+      ],
+      "cards": [
+        {
+          "type": "Card",
+          "minute": 35,
+          "overload": null,
+          "time_str": "35'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Lisandro Martínez",
+          "player_id": 847983,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 49,
+          "overload": null,
+          "time_str": "49'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Leny Yoro",
+          "player_id": 1358581,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 86,
+          "overload": null,
+          "time_str": "86'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Harry Maguire",
+          "player_id": 255610,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 90,
+          "overload": 3,
+          "time_str": "90+3'",
+          "is_home": false,
+          "team": "Brentford",
+          "player_name": "Fábio Carvalho",
+          "player_id": 963965,
+          "card": "Yellow",
+          "card_description": null
+        }
+      ],
+      "substitutions": [
+        {
+          "type": "Substitution",
+          "minute": 46,
+          "overload": 0,
+          "time_str": "46'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Luke Shaw",
+          "player_out": "Lisandro Martínez",
+          "player_in_id": "362694",
+          "player_out_id": "847983"
+        },
+        {
+          "type": "Substitution",
+          "minute": 46,
+          "overload": 0,
+          "time_str": "46'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Bryan Mbeumo",
+          "player_out": "Amad Diallo",
+          "player_in_id": "923312",
+          "player_out_id": "1070052"
+        },
+        {
+          "type": "Substitution",
+          "minute": 53,
+          "overload": 0,
+          "time_str": "53'",
+          "is_home": false,
+          "team": "Brentford",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Kevin Schade",
+          "player_out": "Callum Wilson",
+          "player_in_id": "1083796",
+          "player_out_id": "184321"
+        },
+        {
+          "type": "Substitution",
+          "minute": 63,
+          "overload": 0,
+          "time_str": "63'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Matheus Cunha",
+          "player_out": "Joshua Zirkzee",
+          "player_in_id": "863098",
+          "player_out_id": "950830"
+        },
+        {
+          "type": "Substitution",
+          "minute": 70,
+          "overload": 0,
+          "time_str": "70'",
+          "is_home": false,
+          "team": "Brentford",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Mathias Jensen",
+          "player_out": "Mikkel Damsgaard",
+          "player_in_id": "650616",
+          "player_out_id": "888912"
+        },
+        {
+          "type": "Substitution",
+          "minute": 70,
+          "overload": 0,
+          "time_str": "70'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Shea Lacey",
+          "player_out": "Patrick Dorgu",
+          "player_in_id": "1436260",
+          "player_out_id": "1526560"
+        },
+        {
+          "type": "Substitution",
+          "minute": 83,
+          "overload": 0,
+          "time_str": "83'",
+          "is_home": true,
+          "team": "Manchester United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Mason Mount",
+          "player_out": "Youri Tielemans",
+          "player_in_id": "750032",
+          "player_out_id": "465960"
+        },
+        {
+          "type": "Substitution",
+          "minute": 87,
+          "overload": 0,
+          "time_str": "87'",
+          "is_home": false,
+          "team": "Brentford",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Fábio Carvalho",
+          "player_out": "Dango Ouattara",
+          "player_in_id": "963965",
+          "player_out_id": "1250253"
+        },
+        {
+          "type": "Substitution",
+          "minute": 87,
+          "overload": 0,
+          "time_str": "87'",
+          "is_home": false,
+          "team": "Brentford",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Malick Diouf",
+          "player_out": "Jaidon Anthony",
+          "player_in_id": "1451265",
+          "player_out_id": "1171140"
+        }
+      ]
+    },
+    "5795530": {
+      "match_id": "5795530",
+      "round": 12,
+      "gameweek": 12,
+      "home_team": "Ipswich Town",
+      "away_team": "Aston Villa",
+      "score": "2 - 2",
+      "kickoff_time": "2026-11-28T17:30:00Z",
+      "events_count": 23,
+      "events": [
+        {
+          "type": "Card",
+          "minute": 1,
+          "overload": null,
+          "time_str": "1'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "Boubacar Kamara",
+          "player_id": 816325,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 9,
+          "overload": null,
+          "time_str": "9'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "Alysson Edward",
+          "player_id": 1656860,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Goal",
+          "minute": 16,
+          "overload": null,
+          "time_str": "16'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "Alysson Edward",
+          "player_id": 1656860,
+          "assist": "Johan Manzambi",
+          "home_score": 0,
+          "away_score": 0,
+          "scoreline": "0 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 18,
+          "overload": null,
+          "time_str": "18'",
+          "is_home": true,
+          "team": "Ipswich Town",
+          "player_name": "Emersonn",
+          "player_id": 1320949,
+          "assist": null,
+          "home_score": 0,
+          "away_score": 1,
+          "scoreline": "0 - 1",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 26,
+          "overload": null,
+          "time_str": "26'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "João Gomes",
+          "player_id": 1174672,
+          "assist": "Pau Torres",
+          "home_score": 1,
+          "away_score": 1,
+          "scoreline": "1 - 1",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Card",
+          "minute": 38,
+          "overload": null,
+          "time_str": "38'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "João Gomes",
+          "player_id": 1174672,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "AddedTime",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Ipswich Town",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Half",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Ipswich Town",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Card",
+          "minute": 55,
+          "overload": null,
+          "time_str": "55'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "John McGinn",
+          "player_id": 356406,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Goal",
+          "minute": 56,
+          "overload": null,
+          "time_str": "56'",
+          "is_home": true,
+          "team": "Ipswich Town",
+          "player_name": "Leif Davis",
+          "player_id": 980381,
+          "assist": "Julio Enciso",
+          "home_score": 1,
+          "away_score": 2,
+          "scoreline": "1 - 2",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Substitution",
+          "minute": 68,
+          "overload": 0,
+          "time_str": "68'",
+          "is_home": true,
+          "team": "Ipswich Town",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Florentino",
+          "player_out": "Exequiel Palacios",
+          "player_in_id": "793255",
+          "player_out_id": "693599"
+        },
+        {
+          "type": "Substitution",
+          "minute": 68,
+          "overload": 0,
+          "time_str": "68'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Matty Cash",
+          "player_out": "Taylor Harwood-Bellis",
+          "player_in_id": "729731",
+          "player_out_id": "966021"
+        },
+        {
+          "type": "Substitution",
+          "minute": 68,
+          "overload": 0,
+          "time_str": "68'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Ibrahim Mbaye",
+          "player_out": "Alysson Edward",
+          "player_in_id": "1593857",
+          "player_out_id": "1656860"
+        },
+        {
+          "type": "Card",
+          "minute": 69,
+          "overload": null,
+          "time_str": "69'",
+          "is_home": true,
+          "team": "Ipswich Town",
+          "player_name": "Emersonn",
+          "player_id": 1320949,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 74,
+          "overload": 0,
+          "time_str": "74'",
+          "is_home": true,
+          "team": "Ipswich Town",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Jaden Philogene-Bidace",
+          "player_out": "Jack Clarke",
+          "player_in_id": "1089645",
+          "player_out_id": "914402"
+        },
+        {
+          "type": "Substitution",
+          "minute": 74,
+          "overload": 0,
+          "time_str": "74'",
+          "is_home": true,
+          "team": "Ipswich Town",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Zian Flemming",
+          "player_out": "Emersonn",
+          "player_in_id": "873559",
+          "player_out_id": "1320949"
+        },
+        {
+          "type": "Substitution",
+          "minute": 78,
+          "overload": 0,
+          "time_str": "78'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Leon Goretzka",
+          "player_out": "John McGinn",
+          "player_in_id": "343748",
+          "player_out_id": "356406"
+        },
+        {
+          "type": "Substitution",
+          "minute": 78,
+          "overload": 0,
+          "time_str": "78'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Ross Barkley",
+          "player_out": "João Gomes",
+          "player_in_id": "215384",
+          "player_out_id": "1174672"
+        },
+        {
+          "type": "Substitution",
+          "minute": 83,
+          "overload": 0,
+          "time_str": "83'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Brian Madjo",
+          "player_out": "Nicolas Jackson",
+          "player_in_id": "1729841",
+          "player_out_id": "1197347"
+        },
+        {
+          "type": "Card",
+          "minute": 84,
+          "overload": null,
+          "time_str": "84'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "Matty Cash",
+          "player_id": 729731,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Ipswich Town",
+          "player_name": "Saša Lukić",
+          "player_id": 556972,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "AddedTime",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Ipswich Town",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Half",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Ipswich Town",
+          "player_name": "Unknown",
+          "player_id": null
+        }
+      ],
+      "goals": [
+        {
+          "type": "Goal",
+          "minute": 16,
+          "overload": null,
+          "time_str": "16'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "Alysson Edward",
+          "player_id": 1656860,
+          "assist": "Johan Manzambi",
+          "home_score": 0,
+          "away_score": 0,
+          "scoreline": "0 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 18,
+          "overload": null,
+          "time_str": "18'",
+          "is_home": true,
+          "team": "Ipswich Town",
+          "player_name": "Emersonn",
+          "player_id": 1320949,
+          "assist": null,
+          "home_score": 0,
+          "away_score": 1,
+          "scoreline": "0 - 1",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 26,
+          "overload": null,
+          "time_str": "26'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "João Gomes",
+          "player_id": 1174672,
+          "assist": "Pau Torres",
+          "home_score": 1,
+          "away_score": 1,
+          "scoreline": "1 - 1",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 56,
+          "overload": null,
+          "time_str": "56'",
+          "is_home": true,
+          "team": "Ipswich Town",
+          "player_name": "Leif Davis",
+          "player_id": 980381,
+          "assist": "Julio Enciso",
+          "home_score": 1,
+          "away_score": 2,
+          "scoreline": "1 - 2",
+          "is_own_goal": false,
+          "is_penalty": false
+        }
+      ],
+      "cards": [
+        {
+          "type": "Card",
+          "minute": 1,
+          "overload": null,
+          "time_str": "1'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "Boubacar Kamara",
+          "player_id": 816325,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 9,
+          "overload": null,
+          "time_str": "9'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "Alysson Edward",
+          "player_id": 1656860,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 38,
+          "overload": null,
+          "time_str": "38'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "João Gomes",
+          "player_id": 1174672,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 55,
+          "overload": null,
+          "time_str": "55'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "John McGinn",
+          "player_id": 356406,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 69,
+          "overload": null,
+          "time_str": "69'",
+          "is_home": true,
+          "team": "Ipswich Town",
+          "player_name": "Emersonn",
+          "player_id": 1320949,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 84,
+          "overload": null,
+          "time_str": "84'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "Matty Cash",
+          "player_id": 729731,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Ipswich Town",
+          "player_name": "Saša Lukić",
+          "player_id": 556972,
+          "card": "Yellow",
+          "card_description": null
+        }
+      ],
+      "substitutions": [
+        {
+          "type": "Substitution",
+          "minute": 68,
+          "overload": 0,
+          "time_str": "68'",
+          "is_home": true,
+          "team": "Ipswich Town",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Florentino",
+          "player_out": "Exequiel Palacios",
+          "player_in_id": "793255",
+          "player_out_id": "693599"
+        },
+        {
+          "type": "Substitution",
+          "minute": 68,
+          "overload": 0,
+          "time_str": "68'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Matty Cash",
+          "player_out": "Taylor Harwood-Bellis",
+          "player_in_id": "729731",
+          "player_out_id": "966021"
+        },
+        {
+          "type": "Substitution",
+          "minute": 68,
+          "overload": 0,
+          "time_str": "68'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Ibrahim Mbaye",
+          "player_out": "Alysson Edward",
+          "player_in_id": "1593857",
+          "player_out_id": "1656860"
+        },
+        {
+          "type": "Substitution",
+          "minute": 74,
+          "overload": 0,
+          "time_str": "74'",
+          "is_home": true,
+          "team": "Ipswich Town",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Jaden Philogene-Bidace",
+          "player_out": "Jack Clarke",
+          "player_in_id": "1089645",
+          "player_out_id": "914402"
+        },
+        {
+          "type": "Substitution",
+          "minute": 74,
+          "overload": 0,
+          "time_str": "74'",
+          "is_home": true,
+          "team": "Ipswich Town",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Zian Flemming",
+          "player_out": "Emersonn",
+          "player_in_id": "873559",
+          "player_out_id": "1320949"
+        },
+        {
+          "type": "Substitution",
+          "minute": 78,
+          "overload": 0,
+          "time_str": "78'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Leon Goretzka",
+          "player_out": "John McGinn",
+          "player_in_id": "343748",
+          "player_out_id": "356406"
+        },
+        {
+          "type": "Substitution",
+          "minute": 78,
+          "overload": 0,
+          "time_str": "78'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Ross Barkley",
+          "player_out": "João Gomes",
+          "player_in_id": "215384",
+          "player_out_id": "1174672"
+        },
+        {
+          "type": "Substitution",
+          "minute": 83,
+          "overload": 0,
+          "time_str": "83'",
+          "is_home": false,
+          "team": "Aston Villa",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Brian Madjo",
+          "player_out": "Nicolas Jackson",
+          "player_in_id": "1729841",
+          "player_out_id": "1197347"
+        }
+      ]
     }
   },
   "player_events": {
@@ -56988,6 +58582,15 @@
           "time_str": "83'",
           "replaced": "Jack Rudoni",
           "team": "Coventry City"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 77,
+          "time_str": "77'",
+          "replaced": "Gustavo Hamer",
+          "team": "Coventry City"
         }
       ],
       "substitutions_off": [
@@ -57402,6 +59005,15 @@
           "time_str": "78'",
           "replaced": "Sidiki Cherif",
           "team": "Coventry City"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 63,
+          "time_str": "63'",
+          "replaced": "Sidiki Cherif",
+          "team": "Coventry City"
         }
       ],
       "substitutions_off": [
@@ -57543,6 +59155,15 @@
           "time_str": "86'",
           "replaced_by": "Gustavo Hamer",
           "team": "Coventry City"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 63,
+          "time_str": "63'",
+          "replaced_by": "Yann Gboho",
+          "team": "Coventry City"
         }
       ]
     },
@@ -57602,6 +59223,15 @@
           "minute": 70,
           "time_str": "70'",
           "replaced": "Yann Gboho",
+          "team": "Coventry City"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 64,
+          "time_str": "64'",
+          "replaced": "Tatsuhiro Sakamoto",
           "team": "Coventry City"
         }
       ],
@@ -58123,7 +59753,17 @@
           "team": "Coventry City"
         }
       ],
-      "substitutions_off": []
+      "substitutions_off": [
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 77,
+          "time_str": "77'",
+          "replaced_by": "Victor Torp",
+          "team": "Coventry City"
+        }
+      ]
     },
     "Loum Tchaouna": {
       "goals": [],
@@ -58394,6 +60034,15 @@
           "minute": 65,
           "time_str": "65'",
           "replaced_by": "Noussair Mazraoui",
+          "team": "Manchester United"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 70,
+          "time_str": "70'",
+          "replaced_by": "Shea Lacey",
           "team": "Manchester United"
         }
       ]
@@ -58965,6 +60614,15 @@
           "time_str": "65'",
           "replaced_by": "Mason Mount",
           "team": "Manchester United"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 83,
+          "time_str": "83'",
+          "replaced_by": "Mason Mount",
+          "team": "Manchester United"
         }
       ]
     },
@@ -59354,6 +61012,15 @@
           "time_str": "66'",
           "replaced": "Amad Diallo",
           "team": "Manchester United"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 70,
+          "time_str": "70'",
+          "replaced": "Patrick Dorgu",
+          "team": "Manchester United"
         }
       ],
       "substitutions_off": []
@@ -59392,6 +61059,15 @@
           "minute": 46,
           "time_str": "46'",
           "replaced": "Youri Tielemans",
+          "team": "Manchester United"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 63,
+          "time_str": "63'",
+          "replaced": "Joshua Zirkzee",
           "team": "Manchester United"
         }
       ],
@@ -61171,9 +62847,32 @@
           "is_own_goal": false,
           "is_home": false,
           "score_after": "1 - 0"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 18,
+          "time_str": "18'",
+          "assist": null,
+          "team": "Ipswich Town",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": true,
+          "score_after": "0 - 1"
         }
       ],
-      "cards": [],
+      "cards": [
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 69,
+          "time_str": "69'",
+          "card": "Yellow",
+          "team": "Ipswich Town"
+        }
+      ],
       "substitutions_on": [
         {
           "match_id": "5795524",
@@ -61273,6 +62972,15 @@
           "match": "Ipswich Town vs AFC Bournemouth",
           "minute": 54,
           "time_str": "54'",
+          "replaced_by": "Zian Flemming",
+          "team": "Ipswich Town"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 74,
+          "time_str": "74'",
           "replaced_by": "Zian Flemming",
           "team": "Ipswich Town"
         }
@@ -61548,6 +63256,15 @@
           "match": "Everton vs Ipswich Town",
           "minute": 66,
           "time_str": "66'",
+          "replaced_by": "Jaden Philogene-Bidace",
+          "team": "Ipswich Town"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 74,
+          "time_str": "74'",
           "replaced_by": "Jaden Philogene-Bidace",
           "team": "Ipswich Town"
         }
@@ -62849,6 +64566,15 @@
           "time_str": "86'",
           "replaced": "Ao Tanaka",
           "team": "Leeds United"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 70,
+          "time_str": "70'",
+          "replaced": "Ao Tanaka",
+          "team": "Leeds United"
         }
       ],
       "substitutions_off": [
@@ -63019,6 +64745,19 @@
           "is_own_goal": false,
           "is_home": false,
           "score_after": "1 - 1"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 40,
+          "time_str": "40'",
+          "assist": "Sean Longstaff",
+          "team": "Leeds United",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": true,
+          "score_after": "0 - 0"
         }
       ],
       "cards": [
@@ -63076,6 +64815,15 @@
           "match": "Sunderland vs Leeds United",
           "minute": 85,
           "time_str": "85'",
+          "replaced_by": "Lukas Nmecha",
+          "team": "Leeds United"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 77,
+          "time_str": "77'",
           "replaced_by": "Lukas Nmecha",
           "team": "Leeds United"
         }
@@ -63547,6 +65295,15 @@
           "time_str": "73'",
           "replaced_by": "Brenden Aaronson",
           "team": "Leeds United"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 70,
+          "time_str": "70'",
+          "replaced_by": "Brenden Aaronson",
+          "team": "Leeds United"
         }
       ]
     },
@@ -63615,6 +65372,15 @@
           "match": "Chelsea vs Leeds United",
           "minute": 90,
           "time_str": "90+1'",
+          "replaced": "Sean Longstaff",
+          "team": "Leeds United"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 70,
+          "time_str": "70'",
           "replaced": "Sean Longstaff",
           "team": "Leeds United"
         }
@@ -63900,7 +65666,34 @@
       ]
     },
     "Sean Longstaff": {
-      "goals": [],
+      "goals": [
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 45,
+          "time_str": "45'",
+          "assist": "Ethan Ampadu",
+          "team": "Leeds United",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": true,
+          "score_after": "1 - 0"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 66,
+          "time_str": "66'",
+          "assist": "Gabriel Gudmundsson",
+          "team": "Leeds United",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": true,
+          "score_after": "2 - 0"
+        }
+      ],
       "cards": [
         {
           "match_id": "5795511",
@@ -63986,6 +65779,15 @@
           "time_str": "90+1'",
           "replaced_by": "Harry Wilson",
           "team": "Leeds United"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 70,
+          "time_str": "70'",
+          "replaced_by": "Harry Wilson",
+          "team": "Leeds United"
         }
       ]
     },
@@ -64058,6 +65860,15 @@
           "match": "Chelsea vs Leeds United",
           "minute": 73,
           "time_str": "73'",
+          "replaced": "Noah Okafor",
+          "team": "Leeds United"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 70,
+          "time_str": "70'",
           "replaced": "Noah Okafor",
           "team": "Leeds United"
         }
@@ -65006,6 +66817,15 @@
           "time_str": "74'",
           "replaced": "Yehor Yarmoliuk",
           "team": "Brentford"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 70,
+          "time_str": "70'",
+          "replaced": "Mikkel Damsgaard",
+          "team": "Brentford"
         }
       ],
       "substitutions_off": [
@@ -65157,6 +66977,15 @@
           "time_str": "81'",
           "replaced_by": "Fábio Carvalho",
           "team": "Brentford"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 87,
+          "time_str": "87'",
+          "replaced_by": "Malick Diouf",
+          "team": "Brentford"
         }
       ]
     },
@@ -65277,6 +67106,15 @@
           "minute": 66,
           "time_str": "66'",
           "replaced_by": "Kevin Schade",
+          "team": "Brentford"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 87,
+          "time_str": "87'",
+          "replaced_by": "Fábio Carvalho",
           "team": "Brentford"
         }
       ]
@@ -65729,6 +67567,15 @@
           "time_str": "87'",
           "replaced_by": "Fábio Carvalho",
           "team": "Brentford"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 70,
+          "time_str": "70'",
+          "replaced_by": "Mathias Jensen",
+          "team": "Brentford"
         }
       ]
     },
@@ -65832,7 +67679,34 @@
       ]
     },
     "Callum Wilson": {
-      "goals": [],
+      "goals": [
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 19,
+          "time_str": "19'",
+          "assist": "Dango Ouattara",
+          "team": "Brentford",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": false,
+          "score_after": "0 - 0"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 32,
+          "time_str": "32'",
+          "assist": "Dango Ouattara",
+          "team": "Brentford",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": false,
+          "score_after": "0 - 1"
+        }
+      ],
       "cards": [
         {
           "match_id": "5795466",
@@ -65909,7 +67783,17 @@
           "team": "Brentford"
         }
       ],
-      "substitutions_off": []
+      "substitutions_off": [
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 53,
+          "time_str": "53'",
+          "replaced_by": "Kevin Schade",
+          "team": "Brentford"
+        }
+      ]
     },
     "Igor Thiago": {
       "goals": [
@@ -66516,7 +68400,21 @@
       ]
     },
     "João Gomes": {
-      "goals": [],
+      "goals": [
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 26,
+          "time_str": "26'",
+          "assist": "Pau Torres",
+          "team": "Aston Villa",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": false,
+          "score_after": "1 - 1"
+        }
+      ],
       "cards": [
         {
           "match_id": "5795369",
@@ -66542,6 +68440,15 @@
           "match": "Newcastle United vs Aston Villa",
           "minute": 25,
           "time_str": "25'",
+          "card": "Yellow",
+          "team": "Aston Villa"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 38,
+          "time_str": "38'",
           "card": "Yellow",
           "team": "Aston Villa"
         }
@@ -66592,6 +68499,15 @@
           "minute": 82,
           "time_str": "82'",
           "replaced_by": "Leon Goretzka",
+          "team": "Aston Villa"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 78,
+          "time_str": "78'",
+          "replaced_by": "Ross Barkley",
           "team": "Aston Villa"
         }
       ]
@@ -66754,6 +68670,15 @@
           "time_str": "81'",
           "card": "Yellow",
           "team": "Aston Villa"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 55,
+          "time_str": "55'",
+          "card": "Yellow",
+          "team": "Aston Villa"
         }
       ],
       "substitutions_on": [
@@ -66821,6 +68746,15 @@
           "time_str": "71'",
           "replaced_by": "George Hemmings",
           "team": "Aston Villa"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 78,
+          "time_str": "78'",
+          "replaced_by": "Leon Goretzka",
+          "team": "Aston Villa"
         }
       ]
     },
@@ -66871,6 +68805,15 @@
           "time_str": "76'",
           "card": "Yellow",
           "team": "Aston Villa"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 84,
+          "time_str": "84'",
+          "card": "Yellow",
+          "team": "Aston Villa"
         }
       ],
       "substitutions_on": [
@@ -66881,6 +68824,15 @@
           "minute": 46,
           "time_str": "46'",
           "replaced": "Aaron Wan-Bissaka",
+          "team": "Aston Villa"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 68,
+          "time_str": "68'",
+          "replaced": "Taylor Harwood-Bellis",
           "team": "Aston Villa"
         }
       ],
@@ -67233,6 +69185,15 @@
           "time_str": "73'",
           "replaced": "Leon Goretzka",
           "team": "Aston Villa"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 78,
+          "time_str": "78'",
+          "replaced": "João Gomes",
+          "team": "Aston Villa"
         }
       ],
       "substitutions_off": [
@@ -67554,6 +69515,19 @@
           "is_own_goal": false,
           "is_home": false,
           "score_after": "0 - 0"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 16,
+          "time_str": "16'",
+          "assist": "Johan Manzambi",
+          "team": "Aston Villa",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": false,
+          "score_after": "0 - 0"
         }
       ],
       "cards": [
@@ -67572,6 +69546,15 @@
           "match": "Newcastle United vs Aston Villa",
           "minute": 28,
           "time_str": "28'",
+          "card": "Yellow",
+          "team": "Aston Villa"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 9,
+          "time_str": "9'",
           "card": "Yellow",
           "team": "Aston Villa"
         }
@@ -67658,6 +69641,15 @@
           "minute": 71,
           "time_str": "71'",
           "replaced_by": "Ross Barkley",
+          "team": "Aston Villa"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 68,
+          "time_str": "68'",
+          "replaced_by": "Ibrahim Mbaye",
           "team": "Aston Villa"
         }
       ]
@@ -76195,6 +78187,15 @@
           "time_str": "86'",
           "replaced_by": "Loum Tchaouna",
           "team": "Coventry City"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 64,
+          "time_str": "64'",
+          "replaced_by": "Brandon Thomas-Asante",
+          "team": "Coventry City"
         }
       ]
     },
@@ -77568,6 +79569,19 @@
           "is_own_goal": false,
           "is_home": false,
           "score_after": "2 - 1"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 90,
+          "time_str": "90+1'",
+          "assist": "Michael Kayode",
+          "team": "Brentford",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": false,
+          "score_after": "0 - 3"
         }
       ],
       "cards": [
@@ -77607,6 +79621,15 @@
           "minute": 66,
           "time_str": "66'",
           "replaced": "Dango Ouattara",
+          "team": "Brentford"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 53,
+          "time_str": "53'",
+          "replaced": "Callum Wilson",
           "team": "Brentford"
         }
       ],
@@ -77663,6 +79686,19 @@
           "is_own_goal": false,
           "is_home": false,
           "score_after": "2 - 1"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 82,
+          "time_str": "82'",
+          "assist": "Dango Ouattara",
+          "team": "Brentford",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": false,
+          "score_after": "0 - 2"
         }
       ],
       "cards": [
@@ -77918,6 +79954,15 @@
           "time_str": "86'",
           "replaced_by": "Anton Stach",
           "team": "Leeds United"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 70,
+          "time_str": "70'",
+          "replaced_by": "Anton Stach",
+          "team": "Leeds United"
         }
       ]
     },
@@ -78031,6 +80076,15 @@
           "time_str": "65'",
           "replaced": "Gabriel Gudmundsson",
           "team": "Leeds United"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 77,
+          "time_str": "77'",
+          "replaced": "Dominic Calvert-Lewin",
+          "team": "Leeds United"
         }
       ],
       "substitutions_off": [
@@ -78139,6 +80193,15 @@
           "match": "Chelsea vs Leeds United",
           "minute": 68,
           "time_str": "68'",
+          "card": "Yellow",
+          "team": "Leeds United"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 56,
+          "time_str": "56'",
           "card": "Yellow",
           "team": "Leeds United"
         }
@@ -78361,6 +80424,19 @@
           "is_own_goal": true,
           "is_home": false,
           "score_after": "0 - 1"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 56,
+          "time_str": "56'",
+          "assist": "Julio Enciso",
+          "team": "Ipswich Town",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": true,
+          "score_after": "1 - 2"
         }
       ],
       "cards": [
@@ -78617,7 +80693,17 @@
           "team": "Manchester United"
         }
       ],
-      "substitutions_on": [],
+      "substitutions_on": [
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 46,
+          "time_str": "46'",
+          "replaced": "Amad Diallo",
+          "team": "Manchester United"
+        }
+      ],
       "substitutions_off": [
         {
           "match_id": "5795512",
@@ -78725,6 +80811,15 @@
           "time_str": "56'",
           "replaced_by": "Florentino",
           "team": "Ipswich Town"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 68,
+          "time_str": "68'",
+          "replaced_by": "Florentino",
+          "team": "Ipswich Town"
         }
       ]
     },
@@ -78766,7 +80861,17 @@
           "team": "Manchester United"
         }
       ],
-      "substitutions_on": [],
+      "substitutions_on": [
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 46,
+          "time_str": "46'",
+          "replaced": "Lisandro Martínez",
+          "team": "Manchester United"
+        }
+      ],
       "substitutions_off": [
         {
           "match_id": "5795432",
@@ -78816,6 +80921,15 @@
           "minute": 8,
           "time_str": "8'",
           "card": "Red",
+          "team": "Manchester United"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 49,
+          "time_str": "49'",
+          "card": "Yellow",
           "team": "Manchester United"
         }
       ],
@@ -79265,6 +81379,15 @@
           "time_str": "73'",
           "replaced_by": "Brian Madjo",
           "team": "Aston Villa"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 83,
+          "time_str": "83'",
+          "replaced_by": "Brian Madjo",
+          "team": "Aston Villa"
         }
       ]
     },
@@ -79701,6 +81824,15 @@
           "match": "Ipswich Town vs AFC Bournemouth",
           "minute": 54,
           "time_str": "54'",
+          "replaced": "Emersonn",
+          "team": "Ipswich Town"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 74,
+          "time_str": "74'",
           "replaced": "Emersonn",
           "team": "Ipswich Town"
         }
@@ -80823,6 +82955,15 @@
           "time_str": "73'",
           "replaced_by": "Caleb Yirenkyi",
           "team": "Coventry City"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 63,
+          "time_str": "63'",
+          "replaced_by": "Matt Grimes",
+          "team": "Coventry City"
         }
       ]
     },
@@ -80849,6 +82990,15 @@
           "match": "Tottenham Hotspur vs Coventry City",
           "minute": 45,
           "time_str": "45'",
+          "card": "Yellow",
+          "team": "Coventry City"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 46,
+          "time_str": "46'",
           "card": "Yellow",
           "team": "Coventry City"
         }
@@ -81468,6 +83618,15 @@
           "time_str": "65'",
           "card": "Yellow",
           "team": "Manchester United"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 86,
+          "time_str": "86'",
+          "card": "Yellow",
+          "team": "Manchester United"
         }
       ],
       "substitutions_on": [
@@ -81780,6 +83939,15 @@
           "time_str": "74'",
           "replaced": "Keane Lewis-Potter",
           "team": "Brentford"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 87,
+          "time_str": "87'",
+          "replaced": "Jaidon Anthony",
+          "team": "Brentford"
         }
       ],
       "substitutions_off": []
@@ -81858,6 +84026,15 @@
           "minute": 60,
           "time_str": "60'",
           "replaced": "Emiliano Buendía",
+          "team": "Aston Villa"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 68,
+          "time_str": "68'",
+          "replaced": "Alysson Edward",
           "team": "Aston Villa"
         }
       ],
@@ -82149,6 +84326,15 @@
           "time_str": "70'",
           "card": "Yellow",
           "team": "Ipswich Town"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 90,
+          "time_str": "90'",
+          "card": "Yellow",
+          "team": "Ipswich Town"
         }
       ],
       "substitutions_on": [],
@@ -82208,6 +84394,15 @@
           "match": "Everton vs Ipswich Town",
           "minute": 66,
           "time_str": "66'",
+          "replaced": "Jack Clarke",
+          "team": "Ipswich Town"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 74,
+          "time_str": "74'",
           "replaced": "Jack Clarke",
           "team": "Ipswich Town"
         }
@@ -82337,6 +84532,15 @@
           "match": "Tottenham Hotspur vs Ipswich Town",
           "minute": 56,
           "time_str": "56'",
+          "replaced": "Exequiel Palacios",
+          "team": "Ipswich Town"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 68,
+          "time_str": "68'",
           "replaced": "Exequiel Palacios",
           "team": "Ipswich Town"
         }
@@ -82914,6 +85118,15 @@
           "time_str": "67'",
           "replaced_by": "Taiwo Awoniyi",
           "team": "Coventry City"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 63,
+          "time_str": "63'",
+          "replaced_by": "Ellis Simms",
+          "team": "Coventry City"
         }
       ]
     },
@@ -83060,6 +85273,15 @@
           "minute": 86,
           "time_str": "86'",
           "replaced": "Victor Torp",
+          "team": "Coventry City"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 63,
+          "time_str": "63'",
+          "replaced": "Frank Onyeka",
           "team": "Coventry City"
         }
       ],
@@ -83226,7 +85448,17 @@
           "team": "Manchester United"
         }
       ],
-      "substitutions_off": []
+      "substitutions_off": [
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 63,
+          "time_str": "63'",
+          "replaced_by": "Matheus Cunha",
+          "team": "Manchester United"
+        }
+      ]
     },
     "Amar Dedić": {
       "goals": [],
@@ -83330,6 +85562,15 @@
           "time_str": "90+1'",
           "replaced": "Gabriel Gudmundsson",
           "team": "Leeds United"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 83,
+          "time_str": "83'",
+          "replaced": "Gabriel Gudmundsson",
+          "team": "Leeds United"
         }
       ],
       "substitutions_off": []
@@ -83402,6 +85643,15 @@
           "time_str": "90+1'",
           "replaced_by": "Melvin Bard",
           "team": "Leeds United"
+        },
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 83,
+          "time_str": "83'",
+          "replaced_by": "Melvin Bard",
+          "team": "Leeds United"
         }
       ]
     },
@@ -83434,7 +85684,17 @@
           "score_after": "3 - 0"
         }
       ],
-      "cards": [],
+      "cards": [
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 90,
+          "time_str": "90+3'",
+          "card": "Yellow",
+          "team": "Brentford"
+        }
+      ],
       "substitutions_on": [
         {
           "match_id": "5795456",
@@ -83452,6 +85712,15 @@
           "minute": 81,
           "time_str": "81'",
           "replaced": "Jaidon Anthony",
+          "team": "Brentford"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 87,
+          "time_str": "87'",
+          "replaced": "Dango Ouattara",
           "team": "Brentford"
         }
       ],
@@ -83597,7 +85866,17 @@
     },
     "Boubacar Kamara": {
       "goals": [],
-      "cards": [],
+      "cards": [
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 1,
+          "time_str": "1'",
+          "card": "Yellow",
+          "team": "Aston Villa"
+        }
+      ],
       "substitutions_on": [],
       "substitutions_off": [
         {
@@ -84157,6 +86436,15 @@
           "time_str": "63'",
           "card": "YellowRed",
           "team": "Manchester United"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 35,
+          "time_str": "35'",
+          "card": "Yellow",
+          "team": "Manchester United"
         }
       ],
       "substitutions_on": [
@@ -84178,6 +86466,15 @@
           "minute": 46,
           "time_str": "46'",
           "replaced_by": "Noussair Mazraoui",
+          "team": "Manchester United"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 46,
+          "time_str": "46'",
+          "replaced_by": "Luke Shaw",
           "team": "Manchester United"
         }
       ]
@@ -84228,6 +86525,15 @@
           "match": "Liverpool vs Manchester United",
           "minute": 65,
           "time_str": "65'",
+          "replaced": "Youri Tielemans",
+          "team": "Manchester United"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 83,
+          "time_str": "83'",
           "replaced": "Youri Tielemans",
           "team": "Manchester United"
         }
@@ -84714,6 +87020,15 @@
           "minute": 66,
           "time_str": "66'",
           "replaced_by": "Shea Lacey",
+          "team": "Manchester United"
+        },
+        {
+          "match_id": "5795532",
+          "gameweek": 12,
+          "match": "Manchester United vs Brentford",
+          "minute": 46,
+          "time_str": "46'",
+          "replaced_by": "Bryan Mbeumo",
           "team": "Manchester United"
         }
       ]
@@ -85354,6 +87669,15 @@
           "time_str": "82'",
           "replaced": "João Gomes",
           "team": "Aston Villa"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 78,
+          "time_str": "78'",
+          "replaced": "John McGinn",
+          "team": "Aston Villa"
         }
       ],
       "substitutions_off": [
@@ -85833,6 +88157,15 @@
           "time_str": "73'",
           "replaced": "Nicolas Jackson",
           "team": "Aston Villa"
+        },
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 83,
+          "time_str": "83'",
+          "replaced": "Nicolas Jackson",
+          "team": "Aston Villa"
         }
       ],
       "substitutions_off": []
@@ -85966,7 +88299,17 @@
         }
       ],
       "cards": [],
-      "substitutions_on": [],
+      "substitutions_on": [
+        {
+          "match_id": "5795531",
+          "gameweek": 12,
+          "match": "Leeds United vs Coventry City",
+          "minute": 63,
+          "time_str": "63'",
+          "replaced": "Jack Rudoni",
+          "team": "Coventry City"
+        }
+      ],
       "substitutions_off": [
         {
           "match_id": "5795499",
@@ -86414,6 +88757,22 @@
       ],
       "substitutions_on": [],
       "substitutions_off": []
+    },
+    "Taylor Harwood-Bellis": {
+      "goals": [],
+      "cards": [],
+      "substitutions_on": [],
+      "substitutions_off": [
+        {
+          "match_id": "5795530",
+          "gameweek": 12,
+          "match": "Ipswich Town vs Aston Villa",
+          "minute": 68,
+          "time_str": "68'",
+          "replaced_by": "Matty Cash",
+          "team": "Aston Villa"
+        }
+      ]
     }
   }
 }
