@@ -1,6 +1,6 @@
 {
-  "_cached_at": "2026-11-29T09:56:06Z",
-  "total_finished_matches": 114,
+  "_cached_at": "2026-11-30T04:01:40Z",
+  "total_finished_matches": 120,
   "matches": {
     "5795363": {
       "match_id": "5795363",
@@ -58059,6 +58059,3448 @@
           "player_out_id": "1197347"
         }
       ]
+    },
+    "5795528": {
+      "match_id": "5795528",
+      "round": 12,
+      "gameweek": 12,
+      "home_team": "Everton",
+      "away_team": "Liverpool",
+      "score": "1 - 1",
+      "kickoff_time": "2026-11-29T12:00:00Z",
+      "events_count": 19,
+      "events": [
+        {
+          "type": "Goal",
+          "minute": 5,
+          "overload": null,
+          "time_str": "5'",
+          "is_home": false,
+          "team": "Liverpool",
+          "player_name": "Dominik Szoboszlai",
+          "player_id": 846005,
+          "assist": "Florian Wirtz",
+          "home_score": 0,
+          "away_score": 0,
+          "scoreline": "0 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 25,
+          "overload": null,
+          "time_str": "25'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Jeremie Frimpong",
+          "player_id": 966018,
+          "assist": null,
+          "home_score": 0,
+          "away_score": 1,
+          "scoreline": "0 - 1",
+          "is_own_goal": true,
+          "is_penalty": false
+        },
+        {
+          "type": "Comment",
+          "minute": 26,
+          "overload": null,
+          "time_str": "26'",
+          "is_home": false,
+          "team": "Liverpool",
+          "player_name": " ",
+          "player_id": 0
+        },
+        {
+          "type": "AddedTime",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Half",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 59,
+          "overload": 0,
+          "time_str": "59'",
+          "is_home": false,
+          "team": "Liverpool",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Trey Nyoni",
+          "player_out": "Rio Ngumoha",
+          "player_in_id": "1436258",
+          "player_out_id": "1597668"
+        },
+        {
+          "type": "Card",
+          "minute": 70,
+          "overload": null,
+          "time_str": "70'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Jack Grealish",
+          "player_id": 312765,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 73,
+          "overload": 0,
+          "time_str": "73'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Harrison Armstrong",
+          "player_out": "Hayden Hackney",
+          "player_in_id": "1559637",
+          "player_out_id": "982394"
+        },
+        {
+          "type": "Substitution",
+          "minute": 74,
+          "overload": 0,
+          "time_str": "74'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Tyrique George",
+          "player_out": "Tyler Dibling",
+          "player_in_id": "1424875",
+          "player_out_id": "1292833"
+        },
+        {
+          "type": "Substitution",
+          "minute": 74,
+          "overload": 0,
+          "time_str": "74'",
+          "is_home": false,
+          "team": "Liverpool",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Víctor Muñoz",
+          "player_out": "Bradley Barcola",
+          "player_in_id": "1553105",
+          "player_out_id": "1297165"
+        },
+        {
+          "type": "Substitution",
+          "minute": 74,
+          "overload": 0,
+          "time_str": "74'",
+          "is_home": false,
+          "team": "Liverpool",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Ronald Araujo",
+          "player_out": "Jeremie Frimpong",
+          "player_in_id": "921253",
+          "player_out_id": "966018"
+        },
+        {
+          "type": "Card",
+          "minute": 78,
+          "overload": null,
+          "time_str": "78'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Vitaliy Mykolenko",
+          "player_id": 874025,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 88,
+          "overload": null,
+          "time_str": "88'",
+          "is_home": false,
+          "team": "Liverpool",
+          "player_name": "Trey Nyoni",
+          "player_id": 1436258,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 89,
+          "overload": 0,
+          "time_str": "89'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Charly Alcaraz",
+          "player_out": "Kiernan Dewsbury-Hall",
+          "player_in_id": "1128965",
+          "player_out_id": "886016"
+        },
+        {
+          "type": "Substitution",
+          "minute": 89,
+          "overload": 0,
+          "time_str": "89'",
+          "is_home": false,
+          "team": "Liverpool",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Lewis Koumas",
+          "player_out": "Florian Wirtz",
+          "player_in_id": "1364042",
+          "player_out_id": "1152455"
+        },
+        {
+          "type": "Substitution",
+          "minute": 89,
+          "overload": 0,
+          "time_str": "89'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Brennan Johnson",
+          "player_out": "Jack Grealish",
+          "player_in_id": "1076756",
+          "player_out_id": "312765"
+        },
+        {
+          "type": "AddedTime",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 90,
+          "overload": 3,
+          "time_str": "90+3'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Merlin Röhl",
+          "player_out": "Thierno Barry",
+          "player_in_id": "1210384",
+          "player_out_id": "1398392"
+        },
+        {
+          "type": "Half",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Unknown",
+          "player_id": null
+        }
+      ],
+      "goals": [
+        {
+          "type": "Goal",
+          "minute": 5,
+          "overload": null,
+          "time_str": "5'",
+          "is_home": false,
+          "team": "Liverpool",
+          "player_name": "Dominik Szoboszlai",
+          "player_id": 846005,
+          "assist": "Florian Wirtz",
+          "home_score": 0,
+          "away_score": 0,
+          "scoreline": "0 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 25,
+          "overload": null,
+          "time_str": "25'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Jeremie Frimpong",
+          "player_id": 966018,
+          "assist": null,
+          "home_score": 0,
+          "away_score": 1,
+          "scoreline": "0 - 1",
+          "is_own_goal": true,
+          "is_penalty": false
+        }
+      ],
+      "cards": [
+        {
+          "type": "Card",
+          "minute": 70,
+          "overload": null,
+          "time_str": "70'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Jack Grealish",
+          "player_id": 312765,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 78,
+          "overload": null,
+          "time_str": "78'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Vitaliy Mykolenko",
+          "player_id": 874025,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 88,
+          "overload": null,
+          "time_str": "88'",
+          "is_home": false,
+          "team": "Liverpool",
+          "player_name": "Trey Nyoni",
+          "player_id": 1436258,
+          "card": "Yellow",
+          "card_description": null
+        }
+      ],
+      "substitutions": [
+        {
+          "type": "Substitution",
+          "minute": 59,
+          "overload": 0,
+          "time_str": "59'",
+          "is_home": false,
+          "team": "Liverpool",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Trey Nyoni",
+          "player_out": "Rio Ngumoha",
+          "player_in_id": "1436258",
+          "player_out_id": "1597668"
+        },
+        {
+          "type": "Substitution",
+          "minute": 73,
+          "overload": 0,
+          "time_str": "73'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Harrison Armstrong",
+          "player_out": "Hayden Hackney",
+          "player_in_id": "1559637",
+          "player_out_id": "982394"
+        },
+        {
+          "type": "Substitution",
+          "minute": 74,
+          "overload": 0,
+          "time_str": "74'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Tyrique George",
+          "player_out": "Tyler Dibling",
+          "player_in_id": "1424875",
+          "player_out_id": "1292833"
+        },
+        {
+          "type": "Substitution",
+          "minute": 74,
+          "overload": 0,
+          "time_str": "74'",
+          "is_home": false,
+          "team": "Liverpool",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Víctor Muñoz",
+          "player_out": "Bradley Barcola",
+          "player_in_id": "1553105",
+          "player_out_id": "1297165"
+        },
+        {
+          "type": "Substitution",
+          "minute": 74,
+          "overload": 0,
+          "time_str": "74'",
+          "is_home": false,
+          "team": "Liverpool",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Ronald Araujo",
+          "player_out": "Jeremie Frimpong",
+          "player_in_id": "921253",
+          "player_out_id": "966018"
+        },
+        {
+          "type": "Substitution",
+          "minute": 89,
+          "overload": 0,
+          "time_str": "89'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Charly Alcaraz",
+          "player_out": "Kiernan Dewsbury-Hall",
+          "player_in_id": "1128965",
+          "player_out_id": "886016"
+        },
+        {
+          "type": "Substitution",
+          "minute": 89,
+          "overload": 0,
+          "time_str": "89'",
+          "is_home": false,
+          "team": "Liverpool",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Lewis Koumas",
+          "player_out": "Florian Wirtz",
+          "player_in_id": "1364042",
+          "player_out_id": "1152455"
+        },
+        {
+          "type": "Substitution",
+          "minute": 89,
+          "overload": 0,
+          "time_str": "89'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Brennan Johnson",
+          "player_out": "Jack Grealish",
+          "player_in_id": "1076756",
+          "player_out_id": "312765"
+        },
+        {
+          "type": "Substitution",
+          "minute": 90,
+          "overload": 3,
+          "time_str": "90+3'",
+          "is_home": true,
+          "team": "Everton",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Merlin Röhl",
+          "player_out": "Thierno Barry",
+          "player_in_id": "1210384",
+          "player_out_id": "1398392"
+        }
+      ]
+    },
+    "5795526": {
+      "match_id": "5795526",
+      "round": 12,
+      "gameweek": 12,
+      "home_team": "Brighton & Hove Albion",
+      "away_team": "Newcastle United",
+      "score": "0 - 1",
+      "kickoff_time": "2026-11-29T14:05:00Z",
+      "events_count": 22,
+      "events": [
+        {
+          "type": "Goal",
+          "minute": 8,
+          "overload": null,
+          "time_str": "8'",
+          "is_home": false,
+          "team": "Newcastle United",
+          "player_name": "Harvey Barnes",
+          "player_id": 760359,
+          "assist": null,
+          "home_score": 0,
+          "away_score": 0,
+          "scoreline": "0 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Card",
+          "minute": 25,
+          "overload": null,
+          "time_str": "25'",
+          "is_home": false,
+          "team": "Newcastle United",
+          "player_name": "Lewis Miley",
+          "player_id": 1296763,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 44,
+          "overload": 0,
+          "time_str": "44'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Pascal Struijk",
+          "player_out": "Luka Vušković",
+          "player_in_id": "796974",
+          "player_out_id": "1413996"
+        },
+        {
+          "type": "AddedTime",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Card",
+          "minute": 45,
+          "overload": 2,
+          "time_str": "45+2'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Olivier Boscagli",
+          "player_id": 613715,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Half",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 46,
+          "overload": 0,
+          "time_str": "46'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Mats Wieffer",
+          "player_out": "Olivier Boscagli",
+          "player_in_id": "970243",
+          "player_out_id": "613715"
+        },
+        {
+          "type": "Card",
+          "minute": 57,
+          "overload": null,
+          "time_str": "57'",
+          "is_home": false,
+          "team": "Newcastle United",
+          "player_name": "Anthony Elanga",
+          "player_id": 1050166,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 60,
+          "overload": null,
+          "time_str": "60'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Pascal Struijk",
+          "player_id": 796974,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 60,
+          "overload": null,
+          "time_str": "60'",
+          "is_home": false,
+          "team": "Newcastle United",
+          "player_name": "Jacob Ramsey",
+          "player_id": 1021929,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 61,
+          "overload": null,
+          "time_str": "61'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Fabian Hürzeler",
+          "player_id": 208516,
+          "card": "Yellow",
+          "card_description": {
+            "localizedKey": "coach",
+            "defaultText": "Coach"
+          }
+        },
+        {
+          "type": "Substitution",
+          "minute": 67,
+          "overload": 0,
+          "time_str": "67'",
+          "is_home": false,
+          "team": "Newcastle United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Yoane Wissa",
+          "player_out": "William Osula",
+          "player_in_id": "666857",
+          "player_out_id": "1258092"
+        },
+        {
+          "type": "Substitution",
+          "minute": 67,
+          "overload": 0,
+          "time_str": "67'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Charalampos Kostoulas",
+          "player_out": "Ferdi Kadıoğlu",
+          "player_in_id": "1561249",
+          "player_out_id": "774448"
+        },
+        {
+          "type": "Substitution",
+          "minute": 67,
+          "overload": 0,
+          "time_str": "67'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Yankuba Minteh",
+          "player_out": "Diego Gómez",
+          "player_in_id": "1400227",
+          "player_out_id": "1354561"
+        },
+        {
+          "type": "Card",
+          "minute": 68,
+          "overload": null,
+          "time_str": "68'",
+          "is_home": false,
+          "team": "Newcastle United",
+          "player_name": "Yoane Wissa",
+          "player_id": 666857,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 71,
+          "overload": 0,
+          "time_str": "71'",
+          "is_home": false,
+          "team": "Newcastle United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Jacob Murphy",
+          "player_out": "Joseph Willock",
+          "player_in_id": "521148",
+          "player_out_id": "860975"
+        },
+        {
+          "type": "Substitution",
+          "minute": 78,
+          "overload": 0,
+          "time_str": "78'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Ibrahim Osman",
+          "player_out": "Mats Wieffer",
+          "player_in_id": "1215410",
+          "player_out_id": "970243"
+        },
+        {
+          "type": "Substitution",
+          "minute": 84,
+          "overload": 0,
+          "time_str": "84'",
+          "is_home": false,
+          "team": "Newcastle United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Aladji Bamba",
+          "player_out": "Jacob Ramsey",
+          "player_in_id": "1695681",
+          "player_out_id": "1021929"
+        },
+        {
+          "type": "Substitution",
+          "minute": 84,
+          "overload": 0,
+          "time_str": "84'",
+          "is_home": false,
+          "team": "Newcastle United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Amar Dedić",
+          "player_out": "Valentino Livramento",
+          "player_in_id": "958010",
+          "player_out_id": "1107910"
+        },
+        {
+          "type": "AddedTime",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Card",
+          "minute": 90,
+          "overload": 1,
+          "time_str": "90+1'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Charalampos Kostoulas",
+          "player_id": 1561249,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Half",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Unknown",
+          "player_id": null
+        }
+      ],
+      "goals": [
+        {
+          "type": "Goal",
+          "minute": 8,
+          "overload": null,
+          "time_str": "8'",
+          "is_home": false,
+          "team": "Newcastle United",
+          "player_name": "Harvey Barnes",
+          "player_id": 760359,
+          "assist": null,
+          "home_score": 0,
+          "away_score": 0,
+          "scoreline": "0 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        }
+      ],
+      "cards": [
+        {
+          "type": "Card",
+          "minute": 25,
+          "overload": null,
+          "time_str": "25'",
+          "is_home": false,
+          "team": "Newcastle United",
+          "player_name": "Lewis Miley",
+          "player_id": 1296763,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 45,
+          "overload": 2,
+          "time_str": "45+2'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Olivier Boscagli",
+          "player_id": 613715,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 57,
+          "overload": null,
+          "time_str": "57'",
+          "is_home": false,
+          "team": "Newcastle United",
+          "player_name": "Anthony Elanga",
+          "player_id": 1050166,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 60,
+          "overload": null,
+          "time_str": "60'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Pascal Struijk",
+          "player_id": 796974,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 60,
+          "overload": null,
+          "time_str": "60'",
+          "is_home": false,
+          "team": "Newcastle United",
+          "player_name": "Jacob Ramsey",
+          "player_id": 1021929,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 61,
+          "overload": null,
+          "time_str": "61'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Fabian Hürzeler",
+          "player_id": 208516,
+          "card": "Yellow",
+          "card_description": {
+            "localizedKey": "coach",
+            "defaultText": "Coach"
+          }
+        },
+        {
+          "type": "Card",
+          "minute": 68,
+          "overload": null,
+          "time_str": "68'",
+          "is_home": false,
+          "team": "Newcastle United",
+          "player_name": "Yoane Wissa",
+          "player_id": 666857,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 90,
+          "overload": 1,
+          "time_str": "90+1'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Charalampos Kostoulas",
+          "player_id": 1561249,
+          "card": "Yellow",
+          "card_description": null
+        }
+      ],
+      "substitutions": [
+        {
+          "type": "Substitution",
+          "minute": 44,
+          "overload": 0,
+          "time_str": "44'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Pascal Struijk",
+          "player_out": "Luka Vušković",
+          "player_in_id": "796974",
+          "player_out_id": "1413996"
+        },
+        {
+          "type": "Substitution",
+          "minute": 46,
+          "overload": 0,
+          "time_str": "46'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Mats Wieffer",
+          "player_out": "Olivier Boscagli",
+          "player_in_id": "970243",
+          "player_out_id": "613715"
+        },
+        {
+          "type": "Substitution",
+          "minute": 67,
+          "overload": 0,
+          "time_str": "67'",
+          "is_home": false,
+          "team": "Newcastle United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Yoane Wissa",
+          "player_out": "William Osula",
+          "player_in_id": "666857",
+          "player_out_id": "1258092"
+        },
+        {
+          "type": "Substitution",
+          "minute": 67,
+          "overload": 0,
+          "time_str": "67'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Charalampos Kostoulas",
+          "player_out": "Ferdi Kadıoğlu",
+          "player_in_id": "1561249",
+          "player_out_id": "774448"
+        },
+        {
+          "type": "Substitution",
+          "minute": 67,
+          "overload": 0,
+          "time_str": "67'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Yankuba Minteh",
+          "player_out": "Diego Gómez",
+          "player_in_id": "1400227",
+          "player_out_id": "1354561"
+        },
+        {
+          "type": "Substitution",
+          "minute": 71,
+          "overload": 0,
+          "time_str": "71'",
+          "is_home": false,
+          "team": "Newcastle United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Jacob Murphy",
+          "player_out": "Joseph Willock",
+          "player_in_id": "521148",
+          "player_out_id": "860975"
+        },
+        {
+          "type": "Substitution",
+          "minute": 78,
+          "overload": 0,
+          "time_str": "78'",
+          "is_home": true,
+          "team": "Brighton & Hove Albion",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Ibrahim Osman",
+          "player_out": "Mats Wieffer",
+          "player_in_id": "1215410",
+          "player_out_id": "970243"
+        },
+        {
+          "type": "Substitution",
+          "minute": 84,
+          "overload": 0,
+          "time_str": "84'",
+          "is_home": false,
+          "team": "Newcastle United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Aladji Bamba",
+          "player_out": "Jacob Ramsey",
+          "player_in_id": "1695681",
+          "player_out_id": "1021929"
+        },
+        {
+          "type": "Substitution",
+          "minute": 84,
+          "overload": 0,
+          "time_str": "84'",
+          "is_home": false,
+          "team": "Newcastle United",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Amar Dedić",
+          "player_out": "Valentino Livramento",
+          "player_in_id": "958010",
+          "player_out_id": "1107910"
+        }
+      ]
+    },
+    "5795527": {
+      "match_id": "5795527",
+      "round": 12,
+      "gameweek": 12,
+      "home_team": "Crystal Palace",
+      "away_team": "Hull City",
+      "score": "2 - 3",
+      "kickoff_time": "2026-11-29T14:05:00Z",
+      "events_count": 26,
+      "events": [
+        {
+          "type": "Card",
+          "minute": 33,
+          "overload": null,
+          "time_str": "33'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Brooke Norton-Cuffy",
+          "player_id": 1214915,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Goal",
+          "minute": 38,
+          "overload": null,
+          "time_str": "38'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Oli McBurnie",
+          "player_id": 509151,
+          "assist": "Regan Slater",
+          "home_score": 0,
+          "away_score": 0,
+          "scoreline": "0 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Comment",
+          "minute": 40,
+          "overload": null,
+          "time_str": "40'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": " ",
+          "player_id": 0
+        },
+        {
+          "type": "AddedTime",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Half",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 46,
+          "overload": 0,
+          "time_str": "46'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Quinten Timber",
+          "player_out": "Jefferson Lerma",
+          "player_in_id": "970563",
+          "player_out_id": "466672"
+        },
+        {
+          "type": "Goal",
+          "minute": 48,
+          "overload": null,
+          "time_str": "48'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Sorba Thomas",
+          "player_id": 812982,
+          "assist": null,
+          "home_score": 0,
+          "away_score": 1,
+          "scoreline": "0 - 1",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Card",
+          "minute": 61,
+          "overload": null,
+          "time_str": "61'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Nobel Mendy",
+          "player_id": 1428427,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 63,
+          "overload": null,
+          "time_str": "63'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Sorba Thomas",
+          "player_id": 812982,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 71,
+          "overload": 0,
+          "time_str": "71'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Anan Khalaili",
+          "player_out": "Óscar Mingueza",
+          "player_in_id": "1477878",
+          "player_out_id": "952095"
+        },
+        {
+          "type": "Substitution",
+          "minute": 72,
+          "overload": 0,
+          "time_str": "72'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Darío Osorio",
+          "player_out": "Dwight McNeil",
+          "player_in_id": "1329007",
+          "player_out_id": "939542"
+        },
+        {
+          "type": "Substitution",
+          "minute": 72,
+          "overload": 0,
+          "time_str": "72'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Edward Nketiah",
+          "player_out": "Daichi Kamada",
+          "player_in_id": "860920",
+          "player_out_id": "621515"
+        },
+        {
+          "type": "Substitution",
+          "minute": 77,
+          "overload": 0,
+          "time_str": "77'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Matt Crooks",
+          "player_out": "Lucas Gourna-Douath",
+          "player_in_id": "280507",
+          "player_out_id": "1137106"
+        },
+        {
+          "type": "Substitution",
+          "minute": 77,
+          "overload": 0,
+          "time_str": "77'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Ryan Giles",
+          "player_out": "Sorba Thomas",
+          "player_in_id": "933635",
+          "player_out_id": "812982"
+        },
+        {
+          "type": "Goal",
+          "minute": 80,
+          "overload": null,
+          "time_str": "80'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Regan Slater",
+          "player_id": 807930,
+          "assist": "Oli McBurnie",
+          "home_score": 0,
+          "away_score": 2,
+          "scoreline": "0 - 2",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Substitution",
+          "minute": 82,
+          "overload": 0,
+          "time_str": "82'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Zavier Gozo",
+          "player_out": "Evann Guessand",
+          "player_in_id": "1455818",
+          "player_out_id": "1087966"
+        },
+        {
+          "type": "Substitution",
+          "minute": 84,
+          "overload": 0,
+          "time_str": "84'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Mohamed-Ali Cho",
+          "player_out": "Mohamed Belloumi",
+          "player_in_id": "1180718",
+          "player_out_id": "1231090"
+        },
+        {
+          "type": "Substitution",
+          "minute": 84,
+          "overload": 0,
+          "time_str": "84'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Ilyas Ansah",
+          "player_out": "Oli McBurnie",
+          "player_in_id": "1515977",
+          "player_out_id": "509151"
+        },
+        {
+          "type": "Substitution",
+          "minute": 87,
+          "overload": 0,
+          "time_str": "87'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Christos Mouzakitis",
+          "player_out": "Regan Slater",
+          "player_in_id": "1574198",
+          "player_out_id": "807930"
+        },
+        {
+          "type": "Goal",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Jørgen Strand Larsen",
+          "player_id": 821100,
+          "assist": "Quinten Timber",
+          "home_score": 0,
+          "away_score": 3,
+          "scoreline": "0 - 3",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "AddedTime",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Card",
+          "minute": 90,
+          "overload": 1,
+          "time_str": "90+1'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "John Egan",
+          "player_id": 295062,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 90,
+          "overload": 2,
+          "time_str": "90+2'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Anan Khalaili",
+          "player_id": 1477878,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Goal",
+          "minute": 90,
+          "overload": 5,
+          "time_str": "90+5'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Adam Wharton",
+          "player_id": 1296650,
+          "assist": null,
+          "home_score": 1,
+          "away_score": 3,
+          "scoreline": "1 - 3",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Comment",
+          "minute": 90,
+          "overload": 7,
+          "time_str": "90+7'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": " ",
+          "player_id": 0
+        },
+        {
+          "type": "Half",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Unknown",
+          "player_id": null
+        }
+      ],
+      "goals": [
+        {
+          "type": "Goal",
+          "minute": 38,
+          "overload": null,
+          "time_str": "38'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Oli McBurnie",
+          "player_id": 509151,
+          "assist": "Regan Slater",
+          "home_score": 0,
+          "away_score": 0,
+          "scoreline": "0 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 48,
+          "overload": null,
+          "time_str": "48'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Sorba Thomas",
+          "player_id": 812982,
+          "assist": null,
+          "home_score": 0,
+          "away_score": 1,
+          "scoreline": "0 - 1",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 80,
+          "overload": null,
+          "time_str": "80'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Regan Slater",
+          "player_id": 807930,
+          "assist": "Oli McBurnie",
+          "home_score": 0,
+          "away_score": 2,
+          "scoreline": "0 - 2",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Jørgen Strand Larsen",
+          "player_id": 821100,
+          "assist": "Quinten Timber",
+          "home_score": 0,
+          "away_score": 3,
+          "scoreline": "0 - 3",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 90,
+          "overload": 5,
+          "time_str": "90+5'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Adam Wharton",
+          "player_id": 1296650,
+          "assist": null,
+          "home_score": 1,
+          "away_score": 3,
+          "scoreline": "1 - 3",
+          "is_own_goal": false,
+          "is_penalty": false
+        }
+      ],
+      "cards": [
+        {
+          "type": "Card",
+          "minute": 33,
+          "overload": null,
+          "time_str": "33'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Brooke Norton-Cuffy",
+          "player_id": 1214915,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 61,
+          "overload": null,
+          "time_str": "61'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Nobel Mendy",
+          "player_id": 1428427,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 63,
+          "overload": null,
+          "time_str": "63'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Sorba Thomas",
+          "player_id": 812982,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 90,
+          "overload": 1,
+          "time_str": "90+1'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "John Egan",
+          "player_id": 295062,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 90,
+          "overload": 2,
+          "time_str": "90+2'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Anan Khalaili",
+          "player_id": 1477878,
+          "card": "Yellow",
+          "card_description": null
+        }
+      ],
+      "substitutions": [
+        {
+          "type": "Substitution",
+          "minute": 46,
+          "overload": 0,
+          "time_str": "46'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Quinten Timber",
+          "player_out": "Jefferson Lerma",
+          "player_in_id": "970563",
+          "player_out_id": "466672"
+        },
+        {
+          "type": "Substitution",
+          "minute": 71,
+          "overload": 0,
+          "time_str": "71'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Anan Khalaili",
+          "player_out": "Óscar Mingueza",
+          "player_in_id": "1477878",
+          "player_out_id": "952095"
+        },
+        {
+          "type": "Substitution",
+          "minute": 72,
+          "overload": 0,
+          "time_str": "72'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Darío Osorio",
+          "player_out": "Dwight McNeil",
+          "player_in_id": "1329007",
+          "player_out_id": "939542"
+        },
+        {
+          "type": "Substitution",
+          "minute": 72,
+          "overload": 0,
+          "time_str": "72'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Edward Nketiah",
+          "player_out": "Daichi Kamada",
+          "player_in_id": "860920",
+          "player_out_id": "621515"
+        },
+        {
+          "type": "Substitution",
+          "minute": 77,
+          "overload": 0,
+          "time_str": "77'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Matt Crooks",
+          "player_out": "Lucas Gourna-Douath",
+          "player_in_id": "280507",
+          "player_out_id": "1137106"
+        },
+        {
+          "type": "Substitution",
+          "minute": 77,
+          "overload": 0,
+          "time_str": "77'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Ryan Giles",
+          "player_out": "Sorba Thomas",
+          "player_in_id": "933635",
+          "player_out_id": "812982"
+        },
+        {
+          "type": "Substitution",
+          "minute": 82,
+          "overload": 0,
+          "time_str": "82'",
+          "is_home": true,
+          "team": "Crystal Palace",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Zavier Gozo",
+          "player_out": "Evann Guessand",
+          "player_in_id": "1455818",
+          "player_out_id": "1087966"
+        },
+        {
+          "type": "Substitution",
+          "minute": 84,
+          "overload": 0,
+          "time_str": "84'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Mohamed-Ali Cho",
+          "player_out": "Mohamed Belloumi",
+          "player_in_id": "1180718",
+          "player_out_id": "1231090"
+        },
+        {
+          "type": "Substitution",
+          "minute": 84,
+          "overload": 0,
+          "time_str": "84'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Ilyas Ansah",
+          "player_out": "Oli McBurnie",
+          "player_in_id": "1515977",
+          "player_out_id": "509151"
+        },
+        {
+          "type": "Substitution",
+          "minute": 87,
+          "overload": 0,
+          "time_str": "87'",
+          "is_home": false,
+          "team": "Hull City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Christos Mouzakitis",
+          "player_out": "Regan Slater",
+          "player_in_id": "1574198",
+          "player_out_id": "807930"
+        }
+      ]
+    },
+    "5795529": {
+      "match_id": "5795529",
+      "round": 12,
+      "gameweek": 12,
+      "home_team": "Fulham",
+      "away_team": "AFC Bournemouth",
+      "score": "1 - 2",
+      "kickoff_time": "2026-11-29T14:05:00Z",
+      "events_count": 26,
+      "events": [
+        {
+          "type": "Goal",
+          "minute": 21,
+          "overload": null,
+          "time_str": "21'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Marcus Tavernier",
+          "player_id": 789630,
+          "assist": "Evanilson",
+          "home_score": 0,
+          "away_score": 0,
+          "scoreline": "0 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 28,
+          "overload": null,
+          "time_str": "28'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Rodrigo Muniz",
+          "player_id": 1128945,
+          "assist": null,
+          "home_score": 0,
+          "away_score": 1,
+          "scoreline": "0 - 1",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Card",
+          "minute": 31,
+          "overload": null,
+          "time_str": "31'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Tyler Adams",
+          "player_id": 729769,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 38,
+          "overload": null,
+          "time_str": "38'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Shea Charles",
+          "player_id": 1281452,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 41,
+          "overload": null,
+          "time_str": "41'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Ryan Sessegnon",
+          "player_id": 773991,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "AddedTime",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Half",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "VAR",
+          "minute": 50,
+          "overload": null,
+          "time_str": "50'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Junior Kroupi",
+          "player_id": 1460534
+        },
+        {
+          "type": "Card",
+          "minute": 52,
+          "overload": null,
+          "time_str": "52'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Junior Kroupi",
+          "player_id": 1460534,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 60,
+          "overload": 0,
+          "time_str": "60'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Hugo Larsson",
+          "player_out": "Gonzalo García",
+          "player_in_id": "1339269",
+          "player_out_id": "1413847"
+        },
+        {
+          "type": "Substitution",
+          "minute": 60,
+          "overload": 0,
+          "time_str": "60'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Antonee Robinson",
+          "player_out": "Ryan Sessegnon",
+          "player_in_id": "662428",
+          "player_out_id": "773991"
+        },
+        {
+          "type": "Substitution",
+          "minute": 60,
+          "overload": 0,
+          "time_str": "60'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Justin Kluivert",
+          "player_out": "Junior Kroupi",
+          "player_in_id": "794253",
+          "player_out_id": "1460534"
+        },
+        {
+          "type": "Substitution",
+          "minute": 60,
+          "overload": 0,
+          "time_str": "60'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Alex Scott",
+          "player_out": "Ryan Christie",
+          "player_in_id": "1233655",
+          "player_out_id": "439369"
+        },
+        {
+          "type": "Goal",
+          "minute": 62,
+          "overload": null,
+          "time_str": "62'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Justin Kluivert",
+          "player_id": 794253,
+          "assist": "Alex Scott",
+          "home_score": 1,
+          "away_score": 1,
+          "scoreline": "1 - 1",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Card",
+          "minute": 66,
+          "overload": null,
+          "time_str": "66'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Adrien Truffert",
+          "player_id": 1177358,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 75,
+          "overload": 0,
+          "time_str": "75'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Timothy Castagne",
+          "player_out": "Kenny Tete",
+          "player_in_id": "465750",
+          "player_out_id": "469804"
+        },
+        {
+          "type": "Substitution",
+          "minute": 75,
+          "overload": 0,
+          "time_str": "75'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "César Palacios",
+          "player_out": "Alex Iwobi",
+          "player_in_id": "1403691",
+          "player_out_id": "604785"
+        },
+        {
+          "type": "Substitution",
+          "minute": 77,
+          "overload": 0,
+          "time_str": "77'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Bafodé Diakité",
+          "player_out": "Adam Smith",
+          "player_in_id": "979752",
+          "player_out_id": "160447"
+        },
+        {
+          "type": "Substitution",
+          "minute": 77,
+          "overload": 0,
+          "time_str": "77'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "David Brooks",
+          "player_out": "Rayan",
+          "player_in_id": "674014",
+          "player_out_id": "1478295"
+        },
+        {
+          "type": "Substitution",
+          "minute": 79,
+          "overload": 0,
+          "time_str": "79'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Tom Cairney",
+          "player_out": "Shea Charles",
+          "player_in_id": "182962",
+          "player_out_id": "1281452"
+        },
+        {
+          "type": "Card",
+          "minute": 80,
+          "overload": null,
+          "time_str": "80'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Justin Kluivert",
+          "player_id": 794253,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 85,
+          "overload": 0,
+          "time_str": "85'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Álvaro Rodríguez",
+          "player_out": "Evanilson",
+          "player_in_id": "1327406",
+          "player_out_id": "1098096"
+        },
+        {
+          "type": "AddedTime",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Card",
+          "minute": 90,
+          "overload": 6,
+          "time_str": "90+6'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Justin Kluivert",
+          "player_id": 794253,
+          "card": "YellowRed",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 90,
+          "overload": 6,
+          "time_str": "90+6'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Marco Rose",
+          "player_id": 27493,
+          "card": "Yellow",
+          "card_description": {
+            "localizedKey": "coach",
+            "defaultText": "Coach"
+          }
+        },
+        {
+          "type": "Half",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Unknown",
+          "player_id": null
+        }
+      ],
+      "goals": [
+        {
+          "type": "Goal",
+          "minute": 21,
+          "overload": null,
+          "time_str": "21'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Marcus Tavernier",
+          "player_id": 789630,
+          "assist": "Evanilson",
+          "home_score": 0,
+          "away_score": 0,
+          "scoreline": "0 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 28,
+          "overload": null,
+          "time_str": "28'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Rodrigo Muniz",
+          "player_id": 1128945,
+          "assist": null,
+          "home_score": 0,
+          "away_score": 1,
+          "scoreline": "0 - 1",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 62,
+          "overload": null,
+          "time_str": "62'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Justin Kluivert",
+          "player_id": 794253,
+          "assist": "Alex Scott",
+          "home_score": 1,
+          "away_score": 1,
+          "scoreline": "1 - 1",
+          "is_own_goal": false,
+          "is_penalty": false
+        }
+      ],
+      "cards": [
+        {
+          "type": "Card",
+          "minute": 31,
+          "overload": null,
+          "time_str": "31'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Tyler Adams",
+          "player_id": 729769,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 38,
+          "overload": null,
+          "time_str": "38'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Shea Charles",
+          "player_id": 1281452,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 41,
+          "overload": null,
+          "time_str": "41'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Ryan Sessegnon",
+          "player_id": 773991,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 52,
+          "overload": null,
+          "time_str": "52'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Junior Kroupi",
+          "player_id": 1460534,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 66,
+          "overload": null,
+          "time_str": "66'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Adrien Truffert",
+          "player_id": 1177358,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 80,
+          "overload": null,
+          "time_str": "80'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Justin Kluivert",
+          "player_id": 794253,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 90,
+          "overload": 6,
+          "time_str": "90+6'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Justin Kluivert",
+          "player_id": 794253,
+          "card": "YellowRed",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 90,
+          "overload": 6,
+          "time_str": "90+6'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Marco Rose",
+          "player_id": 27493,
+          "card": "Yellow",
+          "card_description": {
+            "localizedKey": "coach",
+            "defaultText": "Coach"
+          }
+        }
+      ],
+      "substitutions": [
+        {
+          "type": "Substitution",
+          "minute": 60,
+          "overload": 0,
+          "time_str": "60'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Hugo Larsson",
+          "player_out": "Gonzalo García",
+          "player_in_id": "1339269",
+          "player_out_id": "1413847"
+        },
+        {
+          "type": "Substitution",
+          "minute": 60,
+          "overload": 0,
+          "time_str": "60'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Antonee Robinson",
+          "player_out": "Ryan Sessegnon",
+          "player_in_id": "662428",
+          "player_out_id": "773991"
+        },
+        {
+          "type": "Substitution",
+          "minute": 60,
+          "overload": 0,
+          "time_str": "60'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Justin Kluivert",
+          "player_out": "Junior Kroupi",
+          "player_in_id": "794253",
+          "player_out_id": "1460534"
+        },
+        {
+          "type": "Substitution",
+          "minute": 60,
+          "overload": 0,
+          "time_str": "60'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Alex Scott",
+          "player_out": "Ryan Christie",
+          "player_in_id": "1233655",
+          "player_out_id": "439369"
+        },
+        {
+          "type": "Substitution",
+          "minute": 75,
+          "overload": 0,
+          "time_str": "75'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Timothy Castagne",
+          "player_out": "Kenny Tete",
+          "player_in_id": "465750",
+          "player_out_id": "469804"
+        },
+        {
+          "type": "Substitution",
+          "minute": 75,
+          "overload": 0,
+          "time_str": "75'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "César Palacios",
+          "player_out": "Alex Iwobi",
+          "player_in_id": "1403691",
+          "player_out_id": "604785"
+        },
+        {
+          "type": "Substitution",
+          "minute": 77,
+          "overload": 0,
+          "time_str": "77'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Bafodé Diakité",
+          "player_out": "Adam Smith",
+          "player_in_id": "979752",
+          "player_out_id": "160447"
+        },
+        {
+          "type": "Substitution",
+          "minute": 77,
+          "overload": 0,
+          "time_str": "77'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "David Brooks",
+          "player_out": "Rayan",
+          "player_in_id": "674014",
+          "player_out_id": "1478295"
+        },
+        {
+          "type": "Substitution",
+          "minute": 79,
+          "overload": 0,
+          "time_str": "79'",
+          "is_home": true,
+          "team": "Fulham",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Tom Cairney",
+          "player_out": "Shea Charles",
+          "player_in_id": "182962",
+          "player_out_id": "1281452"
+        },
+        {
+          "type": "Substitution",
+          "minute": 85,
+          "overload": 0,
+          "time_str": "85'",
+          "is_home": false,
+          "team": "AFC Bournemouth",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Álvaro Rodríguez",
+          "player_out": "Evanilson",
+          "player_in_id": "1327406",
+          "player_out_id": "1098096"
+        }
+      ]
+    },
+    "5795534": {
+      "match_id": "5795534",
+      "round": 12,
+      "gameweek": 12,
+      "home_team": "Sunderland",
+      "away_team": "Tottenham Hotspur",
+      "score": "0 - 2",
+      "kickoff_time": "2026-11-29T14:05:00Z",
+      "events_count": 22,
+      "events": [
+        {
+          "type": "VAR",
+          "minute": 10,
+          "overload": null,
+          "time_str": "10'",
+          "is_home": true,
+          "team": "Sunderland",
+          "player_name": "Thomas Meunier",
+          "player_id": 277771
+        },
+        {
+          "type": "Card",
+          "minute": 12,
+          "overload": null,
+          "time_str": "12'",
+          "is_home": true,
+          "team": "Sunderland",
+          "player_name": "Thomas Meunier",
+          "player_id": 277771,
+          "card": "Red",
+          "card_description": null
+        },
+        {
+          "type": "Comment",
+          "minute": 12,
+          "overload": null,
+          "time_str": "12'",
+          "is_home": false,
+          "team": "Tottenham Hotspur",
+          "player_name": " ",
+          "player_id": 277771
+        },
+        {
+          "type": "Card",
+          "minute": 23,
+          "overload": null,
+          "time_str": "23'",
+          "is_home": false,
+          "team": "Tottenham Hotspur",
+          "player_name": "Micky van de Ven",
+          "player_id": 1097466,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Goal",
+          "minute": 35,
+          "overload": null,
+          "time_str": "35'",
+          "is_home": false,
+          "team": "Tottenham Hotspur",
+          "player_name": "James Maddison",
+          "player_id": 493165,
+          "assist": "Andrew Robertson",
+          "home_score": 0,
+          "away_score": 0,
+          "scoreline": "0 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "AddedTime",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Sunderland",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Half",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Sunderland",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Card",
+          "minute": 61,
+          "overload": null,
+          "time_str": "61'",
+          "is_home": false,
+          "team": "Tottenham Hotspur",
+          "player_name": "Rodrigo Bentancur",
+          "player_id": 620618,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 64,
+          "overload": null,
+          "time_str": "64'",
+          "is_home": true,
+          "team": "Sunderland",
+          "player_name": "Enzo Le Fée",
+          "player_id": 1049999,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 66,
+          "overload": null,
+          "time_str": "66'",
+          "is_home": true,
+          "team": "Sunderland",
+          "player_name": "Trai Hume",
+          "player_id": 1067763,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 69,
+          "overload": 0,
+          "time_str": "69'",
+          "is_home": true,
+          "team": "Sunderland",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Chris Rigg",
+          "player_out": "Enzo Le Fée",
+          "player_in_id": "1327319",
+          "player_out_id": "1049999"
+        },
+        {
+          "type": "Goal",
+          "minute": 70,
+          "overload": null,
+          "time_str": "70'",
+          "is_home": false,
+          "team": "Tottenham Hotspur",
+          "player_name": "James Maddison",
+          "player_id": 493165,
+          "assist": null,
+          "home_score": 0,
+          "away_score": 1,
+          "scoreline": "0 - 1",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Substitution",
+          "minute": 71,
+          "overload": 0,
+          "time_str": "71'",
+          "is_home": false,
+          "team": "Tottenham Hotspur",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Conor Gallagher",
+          "player_out": "James Maddison",
+          "player_in_id": "966027",
+          "player_out_id": "493165"
+        },
+        {
+          "type": "Substitution",
+          "minute": 71,
+          "overload": 0,
+          "time_str": "71'",
+          "is_home": false,
+          "team": "Tottenham Hotspur",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Lucá Williams-Barnett",
+          "player_out": "Omar Marmoush",
+          "player_in_id": "1636112",
+          "player_out_id": "839204"
+        },
+        {
+          "type": "Substitution",
+          "minute": 76,
+          "overload": 0,
+          "time_str": "76'",
+          "is_home": false,
+          "team": "Tottenham Hotspur",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Dejan Kulusevski",
+          "player_out": "Mohammed Kudus",
+          "player_in_id": "935379",
+          "player_out_id": "891743"
+        },
+        {
+          "type": "Substitution",
+          "minute": 76,
+          "overload": 0,
+          "time_str": "76'",
+          "is_home": true,
+          "team": "Sunderland",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Nilson Angulo",
+          "player_out": "Wilson Isidor",
+          "player_in_id": "1287010",
+          "player_out_id": "887703"
+        },
+        {
+          "type": "Substitution",
+          "minute": 76,
+          "overload": 0,
+          "time_str": "76'",
+          "is_home": true,
+          "team": "Sunderland",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Malick Fofana",
+          "player_out": "Chemsdine Talbi",
+          "player_in_id": "1364069",
+          "player_out_id": "1368654"
+        },
+        {
+          "type": "Substitution",
+          "minute": 82,
+          "overload": 0,
+          "time_str": "82'",
+          "is_home": true,
+          "team": "Sunderland",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Jocelin Ta Bi",
+          "player_out": "Noah Sadiki",
+          "player_in_id": "1690655",
+          "player_out_id": "1359649"
+        },
+        {
+          "type": "AddedTime",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Sunderland",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 90,
+          "overload": 1,
+          "time_str": "90+1'",
+          "is_home": false,
+          "team": "Tottenham Hotspur",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Mateus Fernandes",
+          "player_out": "Sandro Tonali",
+          "player_in_id": "1356312",
+          "player_out_id": "867414"
+        },
+        {
+          "type": "Substitution",
+          "minute": 90,
+          "overload": 1,
+          "time_str": "90+1'",
+          "is_home": false,
+          "team": "Tottenham Hotspur",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Destiny Udogie",
+          "player_out": "Andrew Robertson",
+          "player_in_id": "1052898",
+          "player_out_id": "357880"
+        },
+        {
+          "type": "Half",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Sunderland",
+          "player_name": "Unknown",
+          "player_id": null
+        }
+      ],
+      "goals": [
+        {
+          "type": "Goal",
+          "minute": 35,
+          "overload": null,
+          "time_str": "35'",
+          "is_home": false,
+          "team": "Tottenham Hotspur",
+          "player_name": "James Maddison",
+          "player_id": 493165,
+          "assist": "Andrew Robertson",
+          "home_score": 0,
+          "away_score": 0,
+          "scoreline": "0 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 70,
+          "overload": null,
+          "time_str": "70'",
+          "is_home": false,
+          "team": "Tottenham Hotspur",
+          "player_name": "James Maddison",
+          "player_id": 493165,
+          "assist": null,
+          "home_score": 0,
+          "away_score": 1,
+          "scoreline": "0 - 1",
+          "is_own_goal": false,
+          "is_penalty": false
+        }
+      ],
+      "cards": [
+        {
+          "type": "Card",
+          "minute": 12,
+          "overload": null,
+          "time_str": "12'",
+          "is_home": true,
+          "team": "Sunderland",
+          "player_name": "Thomas Meunier",
+          "player_id": 277771,
+          "card": "Red",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 23,
+          "overload": null,
+          "time_str": "23'",
+          "is_home": false,
+          "team": "Tottenham Hotspur",
+          "player_name": "Micky van de Ven",
+          "player_id": 1097466,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 61,
+          "overload": null,
+          "time_str": "61'",
+          "is_home": false,
+          "team": "Tottenham Hotspur",
+          "player_name": "Rodrigo Bentancur",
+          "player_id": 620618,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 64,
+          "overload": null,
+          "time_str": "64'",
+          "is_home": true,
+          "team": "Sunderland",
+          "player_name": "Enzo Le Fée",
+          "player_id": 1049999,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 66,
+          "overload": null,
+          "time_str": "66'",
+          "is_home": true,
+          "team": "Sunderland",
+          "player_name": "Trai Hume",
+          "player_id": 1067763,
+          "card": "Yellow",
+          "card_description": null
+        }
+      ],
+      "substitutions": [
+        {
+          "type": "Substitution",
+          "minute": 69,
+          "overload": 0,
+          "time_str": "69'",
+          "is_home": true,
+          "team": "Sunderland",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Chris Rigg",
+          "player_out": "Enzo Le Fée",
+          "player_in_id": "1327319",
+          "player_out_id": "1049999"
+        },
+        {
+          "type": "Substitution",
+          "minute": 71,
+          "overload": 0,
+          "time_str": "71'",
+          "is_home": false,
+          "team": "Tottenham Hotspur",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Conor Gallagher",
+          "player_out": "James Maddison",
+          "player_in_id": "966027",
+          "player_out_id": "493165"
+        },
+        {
+          "type": "Substitution",
+          "minute": 71,
+          "overload": 0,
+          "time_str": "71'",
+          "is_home": false,
+          "team": "Tottenham Hotspur",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Lucá Williams-Barnett",
+          "player_out": "Omar Marmoush",
+          "player_in_id": "1636112",
+          "player_out_id": "839204"
+        },
+        {
+          "type": "Substitution",
+          "minute": 76,
+          "overload": 0,
+          "time_str": "76'",
+          "is_home": false,
+          "team": "Tottenham Hotspur",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Dejan Kulusevski",
+          "player_out": "Mohammed Kudus",
+          "player_in_id": "935379",
+          "player_out_id": "891743"
+        },
+        {
+          "type": "Substitution",
+          "minute": 76,
+          "overload": 0,
+          "time_str": "76'",
+          "is_home": true,
+          "team": "Sunderland",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Nilson Angulo",
+          "player_out": "Wilson Isidor",
+          "player_in_id": "1287010",
+          "player_out_id": "887703"
+        },
+        {
+          "type": "Substitution",
+          "minute": 76,
+          "overload": 0,
+          "time_str": "76'",
+          "is_home": true,
+          "team": "Sunderland",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Malick Fofana",
+          "player_out": "Chemsdine Talbi",
+          "player_in_id": "1364069",
+          "player_out_id": "1368654"
+        },
+        {
+          "type": "Substitution",
+          "minute": 82,
+          "overload": 0,
+          "time_str": "82'",
+          "is_home": true,
+          "team": "Sunderland",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Jocelin Ta Bi",
+          "player_out": "Noah Sadiki",
+          "player_in_id": "1690655",
+          "player_out_id": "1359649"
+        },
+        {
+          "type": "Substitution",
+          "minute": 90,
+          "overload": 1,
+          "time_str": "90+1'",
+          "is_home": false,
+          "team": "Tottenham Hotspur",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Mateus Fernandes",
+          "player_out": "Sandro Tonali",
+          "player_in_id": "1356312",
+          "player_out_id": "867414"
+        },
+        {
+          "type": "Substitution",
+          "minute": 90,
+          "overload": 1,
+          "time_str": "90+1'",
+          "is_home": false,
+          "team": "Tottenham Hotspur",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Destiny Udogie",
+          "player_out": "Andrew Robertson",
+          "player_in_id": "1052898",
+          "player_out_id": "357880"
+        }
+      ]
+    },
+    "5795525": {
+      "match_id": "5795525",
+      "round": 12,
+      "gameweek": 12,
+      "home_team": "Arsenal",
+      "away_team": "Manchester City",
+      "score": "2 - 2",
+      "kickoff_time": "2026-11-29T16:30:00Z",
+      "events_count": 27,
+      "events": [
+        {
+          "type": "Card",
+          "minute": 12,
+          "overload": null,
+          "time_str": "12'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Riccardo Calafiori",
+          "player_id": 1105912,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 13,
+          "overload": null,
+          "time_str": "13'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Mikel Merino",
+          "player_id": 574645,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 14,
+          "overload": null,
+          "time_str": "14'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Mikel Arteta",
+          "player_id": 24011,
+          "card": "Yellow",
+          "card_description": {
+            "localizedKey": "coach",
+            "defaultText": "Coach"
+          }
+        },
+        {
+          "type": "Card",
+          "minute": 23,
+          "overload": null,
+          "time_str": "23'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": "Enzo Fernández",
+          "player_id": 1137705,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Goal",
+          "minute": 34,
+          "overload": null,
+          "time_str": "34'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": "Erling Haaland",
+          "player_id": 737066,
+          "assist": "Joško Gvardiol",
+          "home_score": 0,
+          "away_score": 0,
+          "scoreline": "0 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Card",
+          "minute": 39,
+          "overload": null,
+          "time_str": "39'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": "Iliman Ndiaye",
+          "player_id": 965764,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Goal",
+          "minute": 40,
+          "overload": null,
+          "time_str": "40'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Kai Havertz",
+          "player_id": 749736,
+          "assist": "Mikel Merino",
+          "home_score": 0,
+          "away_score": 1,
+          "scoreline": "0 - 1",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "AddedTime",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Card",
+          "minute": 45,
+          "overload": 2,
+          "time_str": "45+2'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Bruno Guimarães",
+          "player_id": 850354,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Half",
+          "minute": 45,
+          "overload": null,
+          "time_str": "45'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Substitution",
+          "minute": 46,
+          "overload": 0,
+          "time_str": "46'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Piero Hincapié",
+          "player_out": "Riccardo Calafiori",
+          "player_in_id": "1137667",
+          "player_out_id": "1105912"
+        },
+        {
+          "type": "Goal",
+          "minute": 48,
+          "overload": null,
+          "time_str": "48'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": "Enzo Fernández",
+          "player_id": 1137705,
+          "assist": "Ayyoub Bouaddi",
+          "home_score": 1,
+          "away_score": 1,
+          "scoreline": "1 - 1",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Substitution",
+          "minute": 58,
+          "overload": 0,
+          "time_str": "58'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Myles Lewis-Skelly",
+          "player_out": "Mikel Merino",
+          "player_in_id": "1406436",
+          "player_out_id": "574645"
+        },
+        {
+          "type": "Substitution",
+          "minute": 58,
+          "overload": 0,
+          "time_str": "58'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Eberechi Eze",
+          "player_out": "Christos Tzolis",
+          "player_in_id": "818975",
+          "player_out_id": "1157237"
+        },
+        {
+          "type": "Substitution",
+          "minute": 58,
+          "overload": 0,
+          "time_str": "58'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Viktor Gyökeres",
+          "player_out": "Martin Ødegaard",
+          "player_in_id": "664500",
+          "player_out_id": "534670"
+        },
+        {
+          "type": "Substitution",
+          "minute": 67,
+          "overload": 0,
+          "time_str": "67'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Nico O'Reilly",
+          "player_out": "Enzo Fernández",
+          "player_in_id": "1300526",
+          "player_out_id": "1137705"
+        },
+        {
+          "type": "Substitution",
+          "minute": 67,
+          "overload": 0,
+          "time_str": "67'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Phil Foden",
+          "player_out": "Jérémy Doku",
+          "player_in_id": "815006",
+          "player_out_id": "942368"
+        },
+        {
+          "type": "Substitution",
+          "minute": 77,
+          "overload": 0,
+          "time_str": "77'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Mateo Kovačić",
+          "player_out": "Iliman Ndiaye",
+          "player_in_id": "239219",
+          "player_out_id": "965764"
+        },
+        {
+          "type": "Substitution",
+          "minute": 80,
+          "overload": 0,
+          "time_str": "80'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Max Dowman",
+          "player_out": "Noni Madueke",
+          "player_in_id": "1635773",
+          "player_out_id": "1084981"
+        },
+        {
+          "type": "Goal",
+          "minute": 83,
+          "overload": null,
+          "time_str": "83'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Jurriën Timber",
+          "player_id": 942381,
+          "assist": null,
+          "home_score": 1,
+          "away_score": 2,
+          "scoreline": "1 - 2",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Comment",
+          "minute": 87,
+          "overload": null,
+          "time_str": "87'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": " ",
+          "player_id": 0
+        },
+        {
+          "type": "Card",
+          "minute": 89,
+          "overload": null,
+          "time_str": "89'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": "Gianluigi Donnarumma",
+          "player_id": 618878,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Jurriën Timber",
+          "player_id": 942381,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "AddedTime",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Unknown",
+          "player_id": null
+        },
+        {
+          "type": "Card",
+          "minute": 90,
+          "overload": 6,
+          "time_str": "90+6'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": "Marc Guéhi",
+          "player_id": 844425,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Comment",
+          "minute": 90,
+          "overload": 8,
+          "time_str": "90+8'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": " ",
+          "player_id": 0
+        },
+        {
+          "type": "Half",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Unknown",
+          "player_id": null
+        }
+      ],
+      "goals": [
+        {
+          "type": "Goal",
+          "minute": 34,
+          "overload": null,
+          "time_str": "34'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": "Erling Haaland",
+          "player_id": 737066,
+          "assist": "Joško Gvardiol",
+          "home_score": 0,
+          "away_score": 0,
+          "scoreline": "0 - 0",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 40,
+          "overload": null,
+          "time_str": "40'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Kai Havertz",
+          "player_id": 749736,
+          "assist": "Mikel Merino",
+          "home_score": 0,
+          "away_score": 1,
+          "scoreline": "0 - 1",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 48,
+          "overload": null,
+          "time_str": "48'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": "Enzo Fernández",
+          "player_id": 1137705,
+          "assist": "Ayyoub Bouaddi",
+          "home_score": 1,
+          "away_score": 1,
+          "scoreline": "1 - 1",
+          "is_own_goal": false,
+          "is_penalty": false
+        },
+        {
+          "type": "Goal",
+          "minute": 83,
+          "overload": null,
+          "time_str": "83'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Jurriën Timber",
+          "player_id": 942381,
+          "assist": null,
+          "home_score": 1,
+          "away_score": 2,
+          "scoreline": "1 - 2",
+          "is_own_goal": false,
+          "is_penalty": false
+        }
+      ],
+      "cards": [
+        {
+          "type": "Card",
+          "minute": 12,
+          "overload": null,
+          "time_str": "12'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Riccardo Calafiori",
+          "player_id": 1105912,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 13,
+          "overload": null,
+          "time_str": "13'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Mikel Merino",
+          "player_id": 574645,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 14,
+          "overload": null,
+          "time_str": "14'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Mikel Arteta",
+          "player_id": 24011,
+          "card": "Yellow",
+          "card_description": {
+            "localizedKey": "coach",
+            "defaultText": "Coach"
+          }
+        },
+        {
+          "type": "Card",
+          "minute": 23,
+          "overload": null,
+          "time_str": "23'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": "Enzo Fernández",
+          "player_id": 1137705,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 39,
+          "overload": null,
+          "time_str": "39'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": "Iliman Ndiaye",
+          "player_id": 965764,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 45,
+          "overload": 2,
+          "time_str": "45+2'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Bruno Guimarães",
+          "player_id": 850354,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 89,
+          "overload": null,
+          "time_str": "89'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": "Gianluigi Donnarumma",
+          "player_id": 618878,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 90,
+          "overload": null,
+          "time_str": "90'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Jurriën Timber",
+          "player_id": 942381,
+          "card": "Yellow",
+          "card_description": null
+        },
+        {
+          "type": "Card",
+          "minute": 90,
+          "overload": 6,
+          "time_str": "90+6'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": "Marc Guéhi",
+          "player_id": 844425,
+          "card": "Yellow",
+          "card_description": null
+        }
+      ],
+      "substitutions": [
+        {
+          "type": "Substitution",
+          "minute": 46,
+          "overload": 0,
+          "time_str": "46'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Piero Hincapié",
+          "player_out": "Riccardo Calafiori",
+          "player_in_id": "1137667",
+          "player_out_id": "1105912"
+        },
+        {
+          "type": "Substitution",
+          "minute": 58,
+          "overload": 0,
+          "time_str": "58'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Myles Lewis-Skelly",
+          "player_out": "Mikel Merino",
+          "player_in_id": "1406436",
+          "player_out_id": "574645"
+        },
+        {
+          "type": "Substitution",
+          "minute": 58,
+          "overload": 0,
+          "time_str": "58'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Eberechi Eze",
+          "player_out": "Christos Tzolis",
+          "player_in_id": "818975",
+          "player_out_id": "1157237"
+        },
+        {
+          "type": "Substitution",
+          "minute": 58,
+          "overload": 0,
+          "time_str": "58'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Viktor Gyökeres",
+          "player_out": "Martin Ødegaard",
+          "player_in_id": "664500",
+          "player_out_id": "534670"
+        },
+        {
+          "type": "Substitution",
+          "minute": 67,
+          "overload": 0,
+          "time_str": "67'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Nico O'Reilly",
+          "player_out": "Enzo Fernández",
+          "player_in_id": "1300526",
+          "player_out_id": "1137705"
+        },
+        {
+          "type": "Substitution",
+          "minute": 67,
+          "overload": 0,
+          "time_str": "67'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Phil Foden",
+          "player_out": "Jérémy Doku",
+          "player_in_id": "815006",
+          "player_out_id": "942368"
+        },
+        {
+          "type": "Substitution",
+          "minute": 77,
+          "overload": 0,
+          "time_str": "77'",
+          "is_home": false,
+          "team": "Manchester City",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Mateo Kovačić",
+          "player_out": "Iliman Ndiaye",
+          "player_in_id": "239219",
+          "player_out_id": "965764"
+        },
+        {
+          "type": "Substitution",
+          "minute": 80,
+          "overload": 0,
+          "time_str": "80'",
+          "is_home": true,
+          "team": "Arsenal",
+          "player_name": "Unknown",
+          "player_id": null,
+          "player_in": "Max Dowman",
+          "player_out": "Noni Madueke",
+          "player_in_id": "1635773",
+          "player_out_id": "1084981"
+        }
+      ]
     }
   },
   "player_events": {
@@ -58102,6 +61544,19 @@
           "is_own_goal": false,
           "is_home": false,
           "score_after": "0 - 0"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 40,
+          "time_str": "40'",
+          "assist": "Mikel Merino",
+          "team": "Arsenal",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": true,
+          "score_after": "0 - 1"
         }
       ],
       "cards": [
@@ -58382,6 +61837,15 @@
           "minute": 90,
           "time_str": "90+4'",
           "replaced_by": "Mikel Merino",
+          "team": "Arsenal"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 58,
+          "time_str": "58'",
+          "replaced_by": "Viktor Gyökeres",
           "team": "Arsenal"
         }
       ]
@@ -58851,7 +62315,17 @@
           "team": "Arsenal"
         }
       ],
-      "substitutions_off": []
+      "substitutions_off": [
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 80,
+          "time_str": "80'",
+          "replaced_by": "Max Dowman",
+          "team": "Arsenal"
+        }
+      ]
     },
     "Taiwo Awoniyi": {
       "goals": [
@@ -59327,6 +62801,15 @@
           "time_str": "69'",
           "replaced": "Christos Tzolis",
           "team": "Arsenal"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 58,
+          "time_str": "58'",
+          "replaced": "Christos Tzolis",
+          "team": "Arsenal"
         }
       ],
       "substitutions_off": [
@@ -59446,6 +62929,15 @@
           "time_str": "69'",
           "replaced_by": "Eberechi Eze",
           "team": "Arsenal"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 58,
+          "time_str": "58'",
+          "replaced_by": "Eberechi Eze",
+          "team": "Arsenal"
         }
       ]
     },
@@ -59458,6 +62950,15 @@
           "match": "Arsenal vs Chelsea",
           "minute": 90,
           "time_str": "90+5'",
+          "card": "Yellow",
+          "team": "Arsenal"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 13,
+          "time_str": "13'",
           "card": "Yellow",
           "team": "Arsenal"
         }
@@ -59563,6 +63064,15 @@
           "time_str": "68'",
           "replaced_by": "Bruno Guimarães",
           "team": "Arsenal"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 58,
+          "time_str": "58'",
+          "replaced_by": "Myles Lewis-Skelly",
+          "team": "Arsenal"
         }
       ]
     },
@@ -59614,6 +63124,15 @@
           "time_str": "69'",
           "replaced": "Riccardo Calafiori",
           "team": "Arsenal"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 46,
+          "time_str": "46'",
+          "replaced": "Riccardo Calafiori",
+          "team": "Arsenal"
         }
       ],
       "substitutions_off": []
@@ -59634,7 +63153,17 @@
           "score_after": "0 - 1"
         }
       ],
-      "cards": [],
+      "cards": [
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 12,
+          "time_str": "12'",
+          "card": "Yellow",
+          "team": "Arsenal"
+        }
+      ],
       "substitutions_on": [
         {
           "match_id": "5795485",
@@ -59680,6 +63209,15 @@
           "match": "Arsenal vs Hull City",
           "minute": 69,
           "time_str": "69'",
+          "replaced_by": "Piero Hincapié",
+          "team": "Arsenal"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 46,
+          "time_str": "46'",
           "replaced_by": "Piero Hincapié",
           "team": "Arsenal"
         }
@@ -59910,6 +63448,15 @@
           "time_str": "37'",
           "card": "Yellow",
           "team": "Hull City"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 61,
+          "time_str": "61'",
+          "card": "Yellow",
+          "team": "Hull City"
         }
       ],
       "substitutions_on": [],
@@ -60104,6 +63651,15 @@
           "minute": 46,
           "time_str": "46'",
           "replaced": "John Egan",
+          "team": "Hull City"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 77,
+          "time_str": "77'",
+          "replaced": "Lucas Gourna-Douath",
           "team": "Hull City"
         }
       ],
@@ -61184,6 +64740,15 @@
           "time_str": "67'",
           "replaced": "Elliot Stroud",
           "team": "Hull City"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 77,
+          "time_str": "77'",
+          "replaced": "Sorba Thomas",
+          "team": "Hull City"
         }
       ],
       "substitutions_off": [
@@ -61305,6 +64870,15 @@
           "minute": 69,
           "time_str": "69'",
           "replaced_by": "Hayden Hackney",
+          "team": "Everton"
+        },
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 89,
+          "time_str": "89'",
+          "replaced_by": "Charly Alcaraz",
           "team": "Everton"
         }
       ]
@@ -61437,6 +65011,15 @@
           "time_str": "69'",
           "replaced_by": "Brennan Johnson",
           "team": "Everton"
+        },
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 90,
+          "time_str": "90+3'",
+          "replaced_by": "Merlin Röhl",
+          "team": "Everton"
         }
       ]
     },
@@ -61522,6 +65105,15 @@
           "time_str": "88'",
           "replaced_by": "Jefferson Lerma",
           "team": "Crystal Palace"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 72,
+          "time_str": "72'",
+          "replaced_by": "Edward Nketiah",
+          "team": "Crystal Palace"
         }
       ]
     },
@@ -61559,6 +65151,15 @@
           "time_str": "79'",
           "card": "Yellow",
           "team": "Crystal Palace"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 90,
+          "time_str": "90+2'",
+          "card": "Yellow",
+          "team": "Crystal Palace"
         }
       ],
       "substitutions_on": [
@@ -61586,6 +65187,15 @@
           "match": "Crystal Palace vs Liverpool",
           "minute": 87,
           "time_str": "87'",
+          "replaced": "Óscar Mingueza",
+          "team": "Crystal Palace"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 71,
+          "time_str": "71'",
           "replaced": "Óscar Mingueza",
           "team": "Crystal Palace"
         }
@@ -61943,6 +65553,15 @@
           "time_str": "79'",
           "replaced": "Jørgen Strand Larsen",
           "team": "Crystal Palace"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 72,
+          "time_str": "72'",
+          "replaced": "Daichi Kamada",
+          "team": "Crystal Palace"
         }
       ],
       "substitutions_off": [
@@ -62007,7 +65626,17 @@
           "team": "Crystal Palace"
         }
       ],
-      "substitutions_off": []
+      "substitutions_off": [
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 82,
+          "time_str": "82'",
+          "replaced_by": "Zavier Gozo",
+          "team": "Crystal Palace"
+        }
+      ]
     },
     "Dwight McNeil": {
       "goals": [
@@ -62100,6 +65729,15 @@
           "time_str": "89'",
           "replaced_by": "Darío Osorio",
           "team": "Crystal Palace"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 72,
+          "time_str": "72'",
+          "replaced_by": "Darío Osorio",
+          "team": "Crystal Palace"
         }
       ]
     },
@@ -62130,6 +65768,19 @@
           "is_own_goal": false,
           "is_home": false,
           "score_after": "2 - 1"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 90,
+          "time_str": "90'",
+          "assist": "Quinten Timber",
+          "team": "Crystal Palace",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": true,
+          "score_after": "0 - 3"
         }
       ],
       "cards": [],
@@ -62516,6 +66167,15 @@
           "time_str": "79'",
           "replaced_by": "James Garner",
           "team": "Everton"
+        },
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 73,
+          "time_str": "73'",
+          "replaced_by": "Harrison Armstrong",
+          "team": "Everton"
         }
       ]
     },
@@ -62594,6 +66254,15 @@
           "minute": 69,
           "time_str": "69'",
           "replaced": "Thierno Barry",
+          "team": "Everton"
+        },
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 89,
+          "time_str": "89'",
+          "replaced": "Jack Grealish",
           "team": "Everton"
         }
       ],
@@ -62698,6 +66367,15 @@
           "minute": 55,
           "time_str": "55'",
           "replaced": "Ainsley Maitland-Niles",
+          "team": "Everton"
+        },
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 74,
+          "time_str": "74'",
+          "replaced": "Tyler Dibling",
           "team": "Everton"
         }
       ],
@@ -62815,6 +66493,15 @@
           "minute": 90,
           "time_str": "90'",
           "replaced": "Tyrique George",
+          "team": "Everton"
+        },
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 89,
+          "time_str": "89'",
+          "replaced": "Kiernan Dewsbury-Hall",
           "team": "Everton"
         }
       ],
@@ -63047,6 +66734,15 @@
           "match": "Aston Villa vs Sunderland",
           "minute": 77,
           "time_str": "77'",
+          "replaced": "Wilson Isidor",
+          "team": "Sunderland"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 76,
+          "time_str": "76'",
           "replaced": "Wilson Isidor",
           "team": "Sunderland"
         }
@@ -63380,6 +67076,15 @@
           "minute": 88,
           "time_str": "88'",
           "replaced_by": "Nilson Angulo",
+          "team": "Sunderland"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 76,
+          "time_str": "76'",
+          "replaced_by": "Malick Fofana",
           "team": "Sunderland"
         }
       ]
@@ -63791,6 +67496,15 @@
           "time_str": "77'",
           "replaced_by": "Nilson Angulo",
           "team": "Sunderland"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 76,
+          "time_str": "76'",
+          "replaced_by": "Nilson Angulo",
+          "team": "Sunderland"
         }
       ]
     },
@@ -64052,6 +67766,15 @@
           "time_str": "88'",
           "replaced": "Enzo Le Fée",
           "team": "Sunderland"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 69,
+          "time_str": "69'",
+          "replaced": "Enzo Le Fée",
+          "team": "Sunderland"
         }
       ],
       "substitutions_off": [
@@ -64084,6 +67807,15 @@
           "match": "Aston Villa vs Sunderland",
           "minute": 38,
           "time_str": "38'",
+          "card": "Yellow",
+          "team": "Sunderland"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 66,
+          "time_str": "66'",
           "card": "Yellow",
           "team": "Sunderland"
         }
@@ -64224,7 +67956,17 @@
           "score_after": "0 - 0"
         }
       ],
-      "cards": [],
+      "cards": [
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 64,
+          "time_str": "64'",
+          "card": "Yellow",
+          "team": "Sunderland"
+        }
+      ],
       "substitutions_on": [],
       "substitutions_off": [
         {
@@ -64269,6 +68011,15 @@
           "match": "Sunderland vs Chelsea",
           "minute": 88,
           "time_str": "88'",
+          "replaced_by": "Chris Rigg",
+          "team": "Sunderland"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 69,
+          "time_str": "69'",
           "replaced_by": "Chris Rigg",
           "team": "Sunderland"
         }
@@ -66427,6 +70178,15 @@
           "time_str": "65'",
           "replaced": "Pedro Porro",
           "team": "Tottenham Hotspur"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 71,
+          "time_str": "71'",
+          "replaced": "James Maddison",
+          "team": "Tottenham Hotspur"
         }
       ],
       "substitutions_off": [
@@ -66469,6 +70229,15 @@
           "minute": 78,
           "time_str": "78'",
           "card": "Red",
+          "team": "Tottenham Hotspur"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 61,
+          "time_str": "61'",
+          "card": "Yellow",
           "team": "Tottenham Hotspur"
         }
       ],
@@ -66641,6 +70410,15 @@
           "minute": 71,
           "time_str": "71'",
           "replaced": "Tosin Adarabioyo",
+          "team": "Tottenham Hotspur"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 90,
+          "time_str": "90+1'",
+          "replaced": "Sandro Tonali",
           "team": "Tottenham Hotspur"
         }
       ],
@@ -67275,6 +71053,32 @@
           "is_own_goal": false,
           "is_home": true,
           "score_after": "0 - 0"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 35,
+          "time_str": "35'",
+          "assist": "Andrew Robertson",
+          "team": "Tottenham Hotspur",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": false,
+          "score_after": "0 - 0"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 70,
+          "time_str": "70'",
+          "assist": null,
+          "team": "Tottenham Hotspur",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": false,
+          "score_after": "0 - 1"
         }
       ],
       "cards": [
@@ -67352,6 +71156,15 @@
           "minute": 64,
           "time_str": "64'",
           "replaced_by": "Lucas Bergvall",
+          "team": "Tottenham Hotspur"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 71,
+          "time_str": "71'",
+          "replaced_by": "Conor Gallagher",
           "team": "Tottenham Hotspur"
         }
       ]
@@ -67922,6 +71735,15 @@
           "match": "Tottenham Hotspur vs Crystal Palace",
           "minute": 77,
           "time_str": "77'",
+          "replaced": "Andrew Robertson",
+          "team": "Tottenham Hotspur"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 90,
+          "time_str": "90+1'",
           "replaced": "Andrew Robertson",
           "team": "Tottenham Hotspur"
         }
@@ -68908,6 +72730,15 @@
           "time_str": "33'",
           "card": "Yellow",
           "team": "Brighton & Hove Albion"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 90,
+          "time_str": "90+1'",
+          "card": "Yellow",
+          "team": "Brighton & Hove Albion"
         }
       ],
       "substitutions_on": [
@@ -68927,6 +72758,15 @@
           "minute": 67,
           "time_str": "67'",
           "replaced": "Georginio Rutter",
+          "team": "Brighton & Hove Albion"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 67,
+          "time_str": "67'",
+          "replaced": "Ferdi Kadıoğlu",
           "team": "Brighton & Hove Albion"
         }
       ],
@@ -69343,6 +73183,15 @@
           "time_str": "46'",
           "replaced": "Chema Andrés",
           "team": "Brighton & Hove Albion"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 46,
+          "time_str": "46'",
+          "replaced": "Olivier Boscagli",
+          "team": "Brighton & Hove Albion"
         }
       ],
       "substitutions_off": [
@@ -69362,6 +73211,15 @@
           "minute": 80,
           "time_str": "80'",
           "replaced_by": "Costinha",
+          "team": "Brighton & Hove Albion"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 78,
+          "time_str": "78'",
+          "replaced_by": "Ibrahim Osman",
           "team": "Brighton & Hove Albion"
         }
       ]
@@ -69404,6 +73262,15 @@
           "minute": 90,
           "time_str": "90+4'",
           "replaced": "Chema Andrés",
+          "team": "Brighton & Hove Albion"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 78,
+          "time_str": "78'",
+          "replaced": "Mats Wieffer",
           "team": "Brighton & Hove Albion"
         }
       ],
@@ -69864,6 +73731,15 @@
           "time_str": "80'",
           "replaced_by": "Ferdi Kadıoğlu",
           "team": "Brighton & Hove Albion"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 67,
+          "time_str": "67'",
+          "replaced_by": "Yankuba Minteh",
+          "team": "Brighton & Hove Albion"
         }
       ]
     },
@@ -70089,6 +73965,19 @@
           "is_own_goal": false,
           "is_home": false,
           "score_after": "0 - 1"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 21,
+          "time_str": "21'",
+          "assist": "Evanilson",
+          "team": "AFC Bournemouth",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": false,
+          "score_after": "0 - 0"
         }
       ],
       "cards": [
@@ -70210,6 +74099,15 @@
           "match": "Aston Villa vs Manchester City",
           "minute": 32,
           "time_str": "32'",
+          "card": "Yellow",
+          "team": "Manchester City"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 90,
+          "time_str": "90+6'",
           "card": "Yellow",
           "team": "Manchester City"
         }
@@ -70412,6 +74310,15 @@
           "time_str": "85'",
           "replaced_by": "Álvaro Rodriguez",
           "team": "AFC Bournemouth"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 85,
+          "time_str": "85'",
+          "replaced_by": "Álvaro Rodríguez",
+          "team": "AFC Bournemouth"
         }
       ]
     },
@@ -70486,6 +74393,15 @@
           "minute": 78,
           "time_str": "78'",
           "replaced": "Enzo Fernández",
+          "team": "Manchester City"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 67,
+          "time_str": "67'",
+          "replaced": "Jérémy Doku",
           "team": "Manchester City"
         }
       ],
@@ -70921,6 +74837,15 @@
           "time_str": "46'",
           "replaced": "Joško Gvardiol",
           "team": "Manchester City"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 67,
+          "time_str": "67'",
+          "replaced": "Enzo Fernández",
+          "team": "Manchester City"
         }
       ],
       "substitutions_off": [
@@ -71023,6 +74948,19 @@
           "is_own_goal": false,
           "is_home": true,
           "score_after": "1 - 0"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 62,
+          "time_str": "62'",
+          "assist": "Alex Scott",
+          "team": "AFC Bournemouth",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": false,
+          "score_after": "1 - 1"
         }
       ],
       "cards": [
@@ -71034,6 +74972,24 @@
           "time_str": "66'",
           "card": "Yellow",
           "team": "AFC Bournemouth"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 80,
+          "time_str": "80'",
+          "card": "Yellow",
+          "team": "AFC Bournemouth"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 90,
+          "time_str": "90+6'",
+          "card": "YellowRed",
+          "team": "AFC Bournemouth"
         }
       ],
       "substitutions_on": [
@@ -71044,6 +75000,15 @@
           "minute": 62,
           "time_str": "62'",
           "replaced": "Lewis Cook",
+          "team": "AFC Bournemouth"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 60,
+          "time_str": "60'",
+          "replaced": "Junior Kroupi",
           "team": "AFC Bournemouth"
         }
       ],
@@ -71183,6 +75148,15 @@
           "match": "AFC Bournemouth vs Leeds United",
           "minute": 74,
           "time_str": "74'",
+          "card": "Yellow",
+          "team": "AFC Bournemouth"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 31,
+          "time_str": "31'",
           "card": "Yellow",
           "team": "AFC Bournemouth"
         }
@@ -71383,7 +75357,17 @@
     },
     "Jack Grealish": {
       "goals": [],
-      "cards": [],
+      "cards": [
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 70,
+          "time_str": "70'",
+          "card": "Yellow",
+          "team": "Everton"
+        }
+      ],
       "substitutions_on": [
         {
           "match_id": "5795370",
@@ -71447,6 +75431,15 @@
           "match": "Everton vs Chelsea",
           "minute": 85,
           "time_str": "85'",
+          "replaced_by": "Brennan Johnson",
+          "team": "Everton"
+        },
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 89,
+          "time_str": "89'",
           "replaced_by": "Brennan Johnson",
           "team": "Everton"
         }
@@ -71621,6 +75614,15 @@
           "time_str": "90'",
           "replaced_by": "Ben Gannon-Doak",
           "team": "AFC Bournemouth"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 77,
+          "time_str": "77'",
+          "replaced_by": "David Brooks",
+          "team": "AFC Bournemouth"
         }
       ]
     },
@@ -71660,6 +75662,15 @@
           "match": "Newcastle United vs AFC Bournemouth",
           "minute": 28,
           "time_str": "28'",
+          "card": "Yellow",
+          "team": "Newcastle United"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 57,
+          "time_str": "57'",
           "card": "Yellow",
           "team": "Newcastle United"
         }
@@ -71921,6 +75932,15 @@
           "time_str": "83'",
           "replaced_by": "Yoane Wissa",
           "team": "Newcastle United"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 71,
+          "time_str": "71'",
+          "replaced_by": "Jacob Murphy",
+          "team": "Newcastle United"
         }
       ]
     },
@@ -71950,6 +75970,19 @@
           "is_penalty": false,
           "is_own_goal": false,
           "is_home": true,
+          "score_after": "0 - 0"
+        },
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 5,
+          "time_str": "5'",
+          "assist": "Florian Wirtz",
+          "team": "Liverpool",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": false,
           "score_after": "0 - 0"
         }
       ],
@@ -72048,6 +76081,15 @@
           "time_str": "55'",
           "card": "Yellow",
           "team": "Newcastle United"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 68,
+          "time_str": "68'",
+          "card": "Yellow",
+          "team": "Newcastle United"
         }
       ],
       "substitutions_on": [
@@ -72076,6 +76118,15 @@
           "minute": 83,
           "time_str": "83'",
           "replaced": "Joseph Willock",
+          "team": "Newcastle United"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 67,
+          "time_str": "67'",
+          "replaced": "William Osula",
           "team": "Newcastle United"
         }
       ],
@@ -72145,7 +76196,21 @@
       ]
     },
     "Jeremie Frimpong": {
-      "goals": [],
+      "goals": [
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 25,
+          "time_str": "25'",
+          "assist": null,
+          "team": "Everton",
+          "is_penalty": false,
+          "is_own_goal": true,
+          "is_home": true,
+          "score_after": "0 - 1"
+        }
+      ],
       "cards": [
         {
           "match_id": "5795371",
@@ -72213,6 +76278,15 @@
           "time_str": "52'",
           "replaced_by": "Rio Ngumoha",
           "team": "Liverpool"
+        },
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 74,
+          "time_str": "74'",
+          "replaced_by": "Ronald Araujo",
+          "team": "Liverpool"
         }
       ]
     },
@@ -72239,6 +76313,15 @@
           "match": "Newcastle United vs Liverpool",
           "minute": 34,
           "time_str": "34'",
+          "card": "Yellow",
+          "team": "Newcastle United"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 25,
+          "time_str": "25'",
           "card": "Yellow",
           "team": "Newcastle United"
         }
@@ -72336,6 +76419,15 @@
           "time_str": "90+8'",
           "card": "YellowRed",
           "team": "Newcastle United"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 60,
+          "time_str": "60'",
+          "card": "Yellow",
+          "team": "Newcastle United"
         }
       ],
       "substitutions_on": [
@@ -72394,7 +76486,17 @@
           "team": "Newcastle United"
         }
       ],
-      "substitutions_off": []
+      "substitutions_off": [
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 84,
+          "time_str": "84'",
+          "replaced_by": "Aladji Bamba",
+          "team": "Newcastle United"
+        }
+      ]
     },
     "Jacob Murphy": {
       "goals": [
@@ -72476,6 +76578,15 @@
           "minute": 76,
           "time_str": "76'",
           "replaced": "Anthony Elanga",
+          "team": "Newcastle United"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 71,
+          "time_str": "71'",
+          "replaced": "Joseph Willock",
           "team": "Newcastle United"
         }
       ],
@@ -72722,6 +76833,15 @@
           "time_str": "85'",
           "replaced_by": "Anthony Elanga",
           "team": "Newcastle United"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 67,
+          "time_str": "67'",
+          "replaced_by": "Yoane Wissa",
+          "team": "Newcastle United"
         }
       ]
     },
@@ -72924,6 +77044,15 @@
           "time_str": "81'",
           "replaced_by": "Lewis Koumas",
           "team": "Liverpool"
+        },
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 89,
+          "time_str": "89'",
+          "replaced_by": "Lewis Koumas",
+          "team": "Liverpool"
         }
       ]
     },
@@ -73032,6 +77161,15 @@
           "match": "Liverpool vs Manchester United",
           "minute": 72,
           "time_str": "72'",
+          "replaced": "Bradley Barcola",
+          "team": "Liverpool"
+        },
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 74,
+          "time_str": "74'",
           "replaced": "Bradley Barcola",
           "team": "Liverpool"
         }
@@ -73166,6 +77304,15 @@
           "time_str": "78'",
           "replaced_by": "Jeremie Frimpong",
           "team": "Liverpool"
+        },
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 59,
+          "time_str": "59'",
+          "replaced_by": "Trey Nyoni",
+          "team": "Liverpool"
         }
       ]
     },
@@ -73217,6 +77364,15 @@
           "minute": 77,
           "time_str": "77'",
           "replaced": "Jérémy Jacquet",
+          "team": "Liverpool"
+        },
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 74,
+          "time_str": "74'",
+          "replaced": "Jeremie Frimpong",
           "team": "Liverpool"
         }
       ],
@@ -73360,6 +77516,15 @@
           "time_str": "87'",
           "replaced": "Joseph Willock",
           "team": "Newcastle United"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 84,
+          "time_str": "84'",
+          "replaced": "Jacob Ramsey",
+          "team": "Newcastle United"
         }
       ],
       "substitutions_off": []
@@ -73438,6 +77603,15 @@
           "minute": 85,
           "time_str": "85'",
           "replaced": "Alexander Isak",
+          "team": "Liverpool"
+        },
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 89,
+          "time_str": "89'",
+          "replaced": "Florian Wirtz",
           "team": "Liverpool"
         }
       ],
@@ -74165,6 +78339,15 @@
           "time_str": "65'",
           "replaced_by": "Rodrigo Muniz",
           "team": "Fulham"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 60,
+          "time_str": "60'",
+          "replaced_by": "Hugo Larsson",
+          "team": "Fulham"
         }
       ]
     },
@@ -74408,7 +78591,17 @@
           "team": "Fulham"
         }
       ],
-      "substitutions_on": [],
+      "substitutions_on": [
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 75,
+          "time_str": "75'",
+          "replaced": "Kenny Tete",
+          "team": "Fulham"
+        }
+      ],
       "substitutions_off": [
         {
           "match_id": "5795433",
@@ -74462,6 +78655,19 @@
           "is_own_goal": false,
           "is_home": true,
           "score_after": "0 - 0"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 48,
+          "time_str": "48'",
+          "assist": "Ayyoub Bouaddi",
+          "team": "Manchester City",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": false,
+          "score_after": "1 - 1"
         }
       ],
       "cards": [
@@ -74471,6 +78677,15 @@
           "match": "Manchester United vs Manchester City",
           "minute": 80,
           "time_str": "80'",
+          "card": "Yellow",
+          "team": "Manchester City"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 23,
+          "time_str": "23'",
           "card": "Yellow",
           "team": "Manchester City"
         }
@@ -74548,6 +78763,15 @@
           "minute": 78,
           "time_str": "78'",
           "replaced_by": "Phil Foden",
+          "team": "Manchester City"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 67,
+          "time_str": "67'",
+          "replaced_by": "Nico O'Reilly",
           "team": "Manchester City"
         }
       ]
@@ -74695,6 +78919,15 @@
           "time_str": "44'",
           "card": "Yellow",
           "team": "Fulham"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 38,
+          "time_str": "38'",
+          "card": "Yellow",
+          "team": "Fulham"
         }
       ],
       "substitutions_on": [
@@ -74734,6 +78967,15 @@
           "minute": 71,
           "time_str": "71'",
           "replaced_by": "Manuel Ángel",
+          "team": "Fulham"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 79,
+          "time_str": "79'",
+          "replaced_by": "Tom Cairney",
           "team": "Fulham"
         }
       ]
@@ -74991,6 +79233,15 @@
           "time_str": "83'",
           "replaced": "Ryan Sessegnon",
           "team": "Fulham"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 75,
+          "time_str": "75'",
+          "replaced": "Alex Iwobi",
+          "team": "Fulham"
         }
       ],
       "substitutions_off": [
@@ -75047,6 +79298,15 @@
           "minute": 90,
           "time_str": "90+4'",
           "card": "Red",
+          "team": "Fulham"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 41,
+          "time_str": "41'",
+          "card": "Yellow",
           "team": "Fulham"
         }
       ],
@@ -75105,6 +79365,15 @@
           "minute": 83,
           "time_str": "83'",
           "replaced_by": "César Palacios",
+          "team": "Fulham"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 60,
+          "time_str": "60'",
+          "replaced_by": "Antonee Robinson",
           "team": "Fulham"
         }
       ]
@@ -75454,6 +79723,19 @@
           "is_own_goal": false,
           "is_home": false,
           "score_after": "0 - 0"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 28,
+          "time_str": "28'",
+          "assist": null,
+          "team": "Fulham",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": true,
+          "score_after": "0 - 1"
         }
       ],
       "cards": [
@@ -75574,6 +79856,15 @@
           "minute": 70,
           "time_str": "70'",
           "replaced": "Alex Iwobi",
+          "team": "Fulham"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 60,
+          "time_str": "60'",
+          "replaced": "Ryan Sessegnon",
           "team": "Fulham"
         }
       ],
@@ -75885,6 +80176,19 @@
           "is_own_goal": false,
           "is_home": false,
           "score_after": "1 - 0"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 34,
+          "time_str": "34'",
+          "assist": "Joško Gvardiol",
+          "team": "Manchester City",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": false,
+          "score_after": "0 - 0"
         }
       ],
       "cards": [],
@@ -75926,6 +80230,15 @@
           "time_str": "76'",
           "card": "Yellow",
           "team": "Manchester City"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 89,
+          "time_str": "89'",
+          "card": "Yellow",
+          "team": "Manchester City"
         }
       ],
       "substitutions_on": [],
@@ -75951,6 +80264,15 @@
           "minute": 84,
           "time_str": "84'",
           "replaced": "Jørgen Strand Larsen",
+          "team": "Crystal Palace"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 82,
+          "time_str": "82'",
+          "replaced": "Evann Guessand",
           "team": "Crystal Palace"
         }
       ],
@@ -76033,6 +80355,15 @@
           "time_str": "87'",
           "replaced_by": "Anan Khalaili",
           "team": "Crystal Palace"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 71,
+          "time_str": "71'",
+          "replaced_by": "Anan Khalaili",
+          "team": "Crystal Palace"
         }
       ]
     },
@@ -76047,6 +80378,15 @@
           "minute": 75,
           "time_str": "75'",
           "replaced": "Joško Gvardiol",
+          "team": "Manchester City"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 77,
+          "time_str": "77'",
+          "replaced": "Iliman Ndiaye",
           "team": "Manchester City"
         }
       ],
@@ -76863,7 +81203,17 @@
     },
     "Trey Nyoni": {
       "goals": [],
-      "cards": [],
+      "cards": [
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 88,
+          "time_str": "88'",
+          "card": "Yellow",
+          "team": "Liverpool"
+        }
+      ],
       "substitutions_on": [
         {
           "match_id": "5795431",
@@ -76935,6 +81285,15 @@
           "minute": 72,
           "time_str": "72'",
           "replaced": "Alexis Mac Allister",
+          "team": "Liverpool"
+        },
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 59,
+          "time_str": "59'",
+          "replaced": "Rio Ngumoha",
           "team": "Liverpool"
         }
       ],
@@ -77062,6 +81421,15 @@
           "match": "AFC Bournemouth vs Nottingham Forest",
           "minute": 69,
           "time_str": "69'",
+          "replaced": "Ryan Christie",
+          "team": "AFC Bournemouth"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 60,
+          "time_str": "60'",
           "replaced": "Ryan Christie",
           "team": "AFC Bournemouth"
         }
@@ -77230,6 +81598,15 @@
           "time_str": "87'",
           "replaced_by": "Bafodé Diakité",
           "team": "AFC Bournemouth"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 77,
+          "time_str": "77'",
+          "replaced_by": "Bafodé Diakité",
+          "team": "AFC Bournemouth"
         }
       ]
     },
@@ -77343,6 +81720,15 @@
           "time_str": "75'",
           "replaced": "Marcus Tavernier",
           "team": "AFC Bournemouth"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 77,
+          "time_str": "77'",
+          "replaced": "Rayan",
+          "team": "AFC Bournemouth"
         }
       ],
       "substitutions_off": [
@@ -77388,7 +81774,17 @@
           "team": "Everton"
         }
       ],
-      "substitutions_on": [],
+      "substitutions_on": [
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 73,
+          "time_str": "73'",
+          "replaced": "Hayden Hackney",
+          "team": "Everton"
+        }
+      ],
       "substitutions_off": [
         {
           "match_id": "5795425",
@@ -77554,7 +81950,17 @@
           "team": "Everton"
         }
       ],
-      "substitutions_on": [],
+      "substitutions_on": [
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 90,
+          "time_str": "90+3'",
+          "replaced": "Thierno Barry",
+          "team": "Everton"
+        }
+      ],
       "substitutions_off": [
         {
           "match_id": "5795425",
@@ -77708,11 +82114,34 @@
           "time_str": "69'",
           "replaced_by": "Alex Scott",
           "team": "AFC Bournemouth"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 60,
+          "time_str": "60'",
+          "replaced_by": "Alex Scott",
+          "team": "AFC Bournemouth"
         }
       ]
     },
     "Regan Slater": {
-      "goals": [],
+      "goals": [
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 80,
+          "time_str": "80'",
+          "assist": "Oli McBurnie",
+          "team": "Hull City",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": false,
+          "score_after": "0 - 2"
+        }
+      ],
       "cards": [
         {
           "match_id": "5795428",
@@ -77770,6 +82199,15 @@
           "time_str": "90'",
           "replaced_by": "Joe Gelhardt",
           "team": "Hull City"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 87,
+          "time_str": "87'",
+          "replaced_by": "Christos Mouzakitis",
+          "team": "Hull City"
         }
       ]
     },
@@ -77826,6 +82264,19 @@
           "is_own_goal": false,
           "is_home": true,
           "score_after": "1 - 0"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 38,
+          "time_str": "38'",
+          "assist": "Regan Slater",
+          "team": "Hull City",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": false,
+          "score_after": "0 - 0"
         }
       ],
       "cards": [
@@ -77884,6 +82335,15 @@
           "minute": 86,
           "time_str": "86'",
           "replaced_by": "Robinio Vaz",
+          "team": "Hull City"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 84,
+          "time_str": "84'",
+          "replaced_by": "Ilyas Ansah",
           "team": "Hull City"
         }
       ]
@@ -77972,6 +82432,15 @@
           "minute": 82,
           "time_str": "82'",
           "replaced_by": "Jens Hjertø-Dahl",
+          "team": "Hull City"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 77,
+          "time_str": "77'",
+          "replaced_by": "Matt Crooks",
           "team": "Hull City"
         }
       ]
@@ -78321,6 +82790,15 @@
           "time_str": "60'",
           "replaced": "Elliot Stroud",
           "team": "Hull City"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 84,
+          "time_str": "84'",
+          "replaced": "Mohamed Belloumi",
+          "team": "Hull City"
         }
       ],
       "substitutions_off": [
@@ -78453,6 +82931,15 @@
           "time_str": "86'",
           "replaced_by": "Joe Gelhardt",
           "team": "Hull City"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 84,
+          "time_str": "84'",
+          "replaced_by": "Mohamed-Ali Cho",
+          "team": "Hull City"
         }
       ]
     },
@@ -78483,6 +82970,15 @@
           "match": "Leeds United vs Tottenham Hotspur",
           "minute": 15,
           "time_str": "15'",
+          "card": "Yellow",
+          "team": "Tottenham Hotspur"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 23,
+          "time_str": "23'",
           "card": "Yellow",
           "team": "Tottenham Hotspur"
         }
@@ -78716,6 +83212,15 @@
           "time_str": "83'",
           "replaced_by": "Luca Williams-Barnett",
           "team": "Tottenham Hotspur"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 76,
+          "time_str": "76'",
+          "replaced_by": "Dejan Kulusevski",
+          "team": "Tottenham Hotspur"
         }
       ]
     },
@@ -78863,6 +83368,15 @@
           "time_str": "77'",
           "replaced_by": "Destiny Udogie",
           "team": "Tottenham Hotspur"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 90,
+          "time_str": "90+1'",
+          "replaced_by": "Destiny Udogie",
+          "team": "Tottenham Hotspur"
         }
       ]
     },
@@ -78913,6 +83427,15 @@
           "minute": 84,
           "time_str": "84'",
           "replaced_by": "Conor Gallagher",
+          "team": "Tottenham Hotspur"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 90,
+          "time_str": "90+1'",
+          "replaced_by": "Mateus Fernandes",
           "team": "Tottenham Hotspur"
         }
       ]
@@ -79042,6 +83565,19 @@
           "is_own_goal": false,
           "is_home": true,
           "score_after": "0 - 1"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 8,
+          "time_str": "8'",
+          "assist": null,
+          "team": "Newcastle United",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": false,
+          "score_after": "0 - 0"
         }
       ],
       "cards": [
@@ -79245,6 +83781,15 @@
           "time_str": "27'",
           "card": "Yellow",
           "team": "Brighton & Hove Albion"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 45,
+          "time_str": "45+2'",
+          "card": "Yellow",
+          "team": "Brighton & Hove Albion"
         }
       ],
       "substitutions_on": [],
@@ -79310,6 +83855,15 @@
           "minute": 67,
           "time_str": "67'",
           "replaced_by": "Yankuba Minteh",
+          "team": "Brighton & Hove Albion"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 46,
+          "time_str": "46'",
+          "replaced_by": "Mats Wieffer",
           "team": "Brighton & Hove Albion"
         }
       ]
@@ -80994,7 +85548,17 @@
           "score_after": "1 - 1"
         }
       ],
-      "cards": [],
+      "cards": [
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 45,
+          "time_str": "45+2'",
+          "card": "Yellow",
+          "team": "Arsenal"
+        }
+      ],
       "substitutions_on": [
         {
           "match_id": "5795426",
@@ -81120,6 +85684,15 @@
           "minute": 70,
           "time_str": "70'",
           "replaced": "Bruno Guimarães",
+          "team": "Arsenal"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 58,
+          "time_str": "58'",
+          "replaced": "Mikel Merino",
           "team": "Arsenal"
         }
       ],
@@ -81702,6 +86275,15 @@
           "time_str": "72'",
           "replaced_by": "Víctor Muñoz",
           "team": "Liverpool"
+        },
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 74,
+          "time_str": "74'",
+          "replaced_by": "Víctor Muñoz",
+          "team": "Liverpool"
         }
       ]
     },
@@ -81948,6 +86530,15 @@
           "time_str": "42'",
           "card": "Yellow",
           "team": "AFC Bournemouth"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 66,
+          "time_str": "66'",
+          "card": "Yellow",
+          "team": "AFC Bournemouth"
         }
       ],
       "substitutions_on": [],
@@ -82058,7 +86649,17 @@
           "team": "Newcastle United"
         }
       ],
-      "substitutions_off": []
+      "substitutions_off": [
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 84,
+          "time_str": "84'",
+          "replaced_by": "Amar Dedić",
+          "team": "Newcastle United"
+        }
+      ]
     },
     "Lewis Hall": {
       "goals": [
@@ -82150,6 +86751,15 @@
           "time_str": "75'",
           "replaced_by": "Malick Fofana",
           "team": "Sunderland"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 82,
+          "time_str": "82'",
+          "replaced_by": "Jocelin Ta Bi",
+          "team": "Sunderland"
         }
       ]
     },
@@ -82224,6 +86834,15 @@
           "minute": 50,
           "time_str": "50'",
           "card": "Yellow",
+          "team": "Sunderland"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 12,
+          "time_str": "12'",
+          "card": "Red",
           "team": "Sunderland"
         }
       ],
@@ -82325,6 +86944,15 @@
           "time_str": "75'",
           "replaced": "Noah Sadiki",
           "team": "Sunderland"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 76,
+          "time_str": "76'",
+          "replaced": "Chemsdine Talbi",
+          "team": "Sunderland"
         }
       ],
       "substitutions_off": []
@@ -82364,6 +86992,15 @@
           "match": "Coventry City vs Brighton & Hove Albion",
           "minute": 78,
           "time_str": "78'",
+          "replaced_by": "Pascal Struijk",
+          "team": "Brighton & Hove Albion"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 44,
+          "time_str": "44'",
           "replaced_by": "Pascal Struijk",
           "team": "Brighton & Hove Albion"
         }
@@ -82420,6 +87057,15 @@
           "time_str": "6'",
           "replaced_by": "Costinha",
           "team": "Brighton & Hove Albion"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 67,
+          "time_str": "67'",
+          "replaced_by": "Charalampos Kostoulas",
+          "team": "Brighton & Hove Albion"
         }
       ]
     },
@@ -82443,6 +87089,15 @@
           "time_str": "57'",
           "card": "Red",
           "team": "Brighton & Hove Albion"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 60,
+          "time_str": "60'",
+          "card": "Yellow",
+          "team": "Brighton & Hove Albion"
         }
       ],
       "substitutions_on": [
@@ -82461,6 +87116,15 @@
           "match": "Coventry City vs Brighton & Hove Albion",
           "minute": 78,
           "time_str": "78'",
+          "replaced": "Luka Vušković",
+          "team": "Brighton & Hove Albion"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 44,
+          "time_str": "44'",
           "replaced": "Luka Vušković",
           "team": "Brighton & Hove Albion"
         }
@@ -82614,7 +87278,17 @@
     "Quinten Timber": {
       "goals": [],
       "cards": [],
-      "substitutions_on": [],
+      "substitutions_on": [
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 46,
+          "time_str": "46'",
+          "replaced": "Jefferson Lerma",
+          "team": "Crystal Palace"
+        }
+      ],
       "substitutions_off": [
         {
           "match_id": "5795439",
@@ -82710,6 +87384,15 @@
           "minute": 70,
           "time_str": "70'",
           "replaced": "Joshua King",
+          "team": "Fulham"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 60,
+          "time_str": "60'",
+          "replaced": "Gonzalo García",
           "team": "Fulham"
         }
       ],
@@ -82816,6 +87499,15 @@
           "time_str": "70'",
           "replaced_by": "Antonee Robinson",
           "team": "Fulham"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 75,
+          "time_str": "75'",
+          "replaced_by": "César Palacios",
+          "team": "Fulham"
         }
       ]
     },
@@ -82865,6 +87557,15 @@
           "match": "Coventry City vs Crystal Palace",
           "minute": 89,
           "time_str": "89'",
+          "replaced": "Dwight McNeil",
+          "team": "Crystal Palace"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 72,
+          "time_str": "72'",
           "replaced": "Dwight McNeil",
           "team": "Crystal Palace"
         }
@@ -83018,7 +87719,17 @@
     },
     "Iliman Ndiaye": {
       "goals": [],
-      "cards": [],
+      "cards": [
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 39,
+          "time_str": "39'",
+          "card": "Yellow",
+          "team": "Manchester City"
+        }
+      ],
       "substitutions_on": [
         {
           "match_id": "5795452",
@@ -83083,6 +87794,15 @@
           "minute": 78,
           "time_str": "78'",
           "replaced_by": "Allan",
+          "team": "Manchester City"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 77,
+          "time_str": "77'",
+          "replaced_by": "Mateo Kovačić",
           "team": "Manchester City"
         }
       ]
@@ -83268,6 +87988,15 @@
           "time_str": "65'",
           "replaced_by": "Dejan Kulusevski",
           "team": "Tottenham Hotspur"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 71,
+          "time_str": "71'",
+          "replaced_by": "Lucá Williams-Barnett",
+          "team": "Tottenham Hotspur"
         }
       ]
     },
@@ -83298,8 +88027,32 @@
       ]
     },
     "Sorba Thomas": {
-      "goals": [],
-      "cards": [],
+      "goals": [
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 48,
+          "time_str": "48'",
+          "assist": null,
+          "team": "Hull City",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": false,
+          "score_after": "0 - 1"
+        }
+      ],
+      "cards": [
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 63,
+          "time_str": "63'",
+          "card": "Yellow",
+          "team": "Hull City"
+        }
+      ],
       "substitutions_on": [
         {
           "match_id": "5795440",
@@ -83356,6 +88109,15 @@
           "time_str": "68'",
           "replaced_by": "Joe Gelhardt",
           "team": "Hull City"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 77,
+          "time_str": "77'",
+          "replaced_by": "Ryan Giles",
+          "team": "Hull City"
         }
       ]
     },
@@ -83377,6 +88139,15 @@
           "match": "Arsenal vs Hull City",
           "minute": 61,
           "time_str": "61'",
+          "card": "Yellow",
+          "team": "Hull City"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 33,
+          "time_str": "33'",
           "card": "Yellow",
           "team": "Hull City"
         }
@@ -83753,6 +88524,15 @@
           "minute": 90,
           "time_str": "90+4'",
           "replaced": "Kai Havertz",
+          "team": "Arsenal"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 58,
+          "time_str": "58'",
+          "replaced": "Martin Ødegaard",
           "team": "Arsenal"
         }
       ],
@@ -84239,6 +89019,15 @@
           "time_str": "50'",
           "card": "Yellow",
           "team": "Hull City"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 90,
+          "time_str": "90+1'",
+          "card": "Yellow",
+          "team": "Hull City"
         }
       ],
       "substitutions_on": [],
@@ -84447,7 +89236,21 @@
       ]
     },
     "Adam Wharton": {
-      "goals": [],
+      "goals": [
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 90,
+          "time_str": "90+5'",
+          "assist": null,
+          "team": "Crystal Palace",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": true,
+          "score_after": "1 - 3"
+        }
+      ],
       "cards": [
         {
           "match_id": "5795460",
@@ -84694,6 +89497,15 @@
           "time_str": "72'",
           "replaced_by": "Honest Ahanor",
           "team": "Crystal Palace"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 46,
+          "time_str": "46'",
+          "replaced_by": "Quinten Timber",
+          "team": "Crystal Palace"
         }
       ]
     },
@@ -84748,7 +89560,17 @@
           "team": "Fulham"
         }
       ],
-      "substitutions_off": []
+      "substitutions_off": [
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 75,
+          "time_str": "75'",
+          "replaced_by": "Timothy Castagne",
+          "team": "Fulham"
+        }
+      ]
     },
     "Roberto De Zerbi": {
       "goals": [],
@@ -84917,6 +89739,15 @@
           "time_str": "64'",
           "card": "Yellow",
           "team": "Arsenal"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 14,
+          "time_str": "14'",
+          "card": "Yellow",
+          "team": "Arsenal"
         }
       ],
       "substitutions_on": [],
@@ -84949,7 +89780,21 @@
       ]
     },
     "Jurriën Timber": {
-      "goals": [],
+      "goals": [
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 83,
+          "time_str": "83'",
+          "assist": null,
+          "team": "Arsenal",
+          "is_penalty": false,
+          "is_own_goal": false,
+          "is_home": true,
+          "score_after": "1 - 2"
+        }
+      ],
       "cards": [
         {
           "match_id": "5795501",
@@ -84957,6 +89802,15 @@
           "match": "Liverpool vs Arsenal",
           "minute": 80,
           "time_str": "80'",
+          "card": "Yellow",
+          "team": "Arsenal"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 90,
+          "time_str": "90'",
           "card": "Yellow",
           "team": "Arsenal"
         }
@@ -85491,6 +90345,15 @@
           "time_str": "59'",
           "replaced": "Lewis Miley",
           "team": "Newcastle United"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 84,
+          "time_str": "84'",
+          "replaced": "Valentino Livramento",
+          "team": "Newcastle United"
         }
       ],
       "substitutions_off": [
@@ -85991,6 +90854,15 @@
           "time_str": "80'",
           "replaced": "Eberechi Eze",
           "team": "Arsenal"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 80,
+          "time_str": "80'",
+          "replaced": "Noni Madueke",
+          "team": "Arsenal"
         }
       ],
       "substitutions_off": []
@@ -86049,6 +90921,15 @@
           "time_str": "24'",
           "card": "Yellow",
           "team": "Everton"
+        },
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 78,
+          "time_str": "78'",
+          "card": "Yellow",
+          "team": "Everton"
         }
       ],
       "substitutions_on": [],
@@ -86104,6 +90985,15 @@
           "minute": 73,
           "time_str": "73'",
           "replaced_by": "Brennan Johnson",
+          "team": "Everton"
+        },
+        {
+          "match_id": "5795528",
+          "gameweek": 12,
+          "match": "Everton vs Liverpool",
+          "minute": 74,
+          "time_str": "74'",
+          "replaced_by": "Tyrique George",
           "team": "Everton"
         }
       ]
@@ -86389,6 +91279,15 @@
           "minute": 77,
           "time_str": "77'",
           "replaced_by": "Antoine Semenyo",
+          "team": "Manchester City"
+        },
+        {
+          "match_id": "5795525",
+          "gameweek": 12,
+          "match": "Arsenal vs Manchester City",
+          "minute": 67,
+          "time_str": "67'",
+          "replaced_by": "Phil Foden",
           "team": "Manchester City"
         }
       ]
@@ -86960,6 +91859,15 @@
           "minute": 73,
           "time_str": "73'",
           "replaced": "Nilson Angulo",
+          "team": "Sunderland"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 82,
+          "time_str": "82'",
+          "replaced": "Noah Sadiki",
           "team": "Sunderland"
         }
       ],
@@ -87586,6 +92494,15 @@
           "time_str": "83'",
           "replaced": "Rodrigo Muniz",
           "team": "Fulham"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 79,
+          "time_str": "79'",
+          "replaced": "Shea Charles",
+          "team": "Fulham"
         }
       ],
       "substitutions_off": []
@@ -87892,6 +92809,15 @@
           "time_str": "87'",
           "replaced": "Adam Smith",
           "team": "AFC Bournemouth"
+        },
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 77,
+          "time_str": "77'",
+          "replaced": "Adam Smith",
+          "team": "AFC Bournemouth"
         }
       ],
       "substitutions_off": []
@@ -88063,6 +92989,15 @@
           "time_str": "65'",
           "replaced": "Omar Marmoush",
           "team": "Tottenham Hotspur"
+        },
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 76,
+          "time_str": "76'",
+          "replaced": "Mohammed Kudus",
+          "team": "Tottenham Hotspur"
         }
       ],
       "substitutions_off": []
@@ -88197,7 +93132,17 @@
     },
     "Junior Kroupi": {
       "goals": [],
-      "cards": [],
+      "cards": [
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 52,
+          "time_str": "52'",
+          "card": "Yellow",
+          "team": "AFC Bournemouth"
+        }
+      ],
       "substitutions_on": [
         {
           "match_id": "5795493",
@@ -88236,7 +93181,17 @@
           "team": "AFC Bournemouth"
         }
       ],
-      "substitutions_off": []
+      "substitutions_off": [
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 60,
+          "time_str": "60'",
+          "replaced_by": "Justin Kluivert",
+          "team": "AFC Bournemouth"
+        }
+      ]
     },
     "Ryan Yates": {
       "goals": [],
@@ -88534,6 +93489,15 @@
           "time_str": "75'",
           "replaced": "Tim Iroegbunam",
           "team": "Hull City"
+        },
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 87,
+          "time_str": "87'",
+          "replaced": "Regan Slater",
+          "team": "Hull City"
         }
       ],
       "substitutions_off": []
@@ -88558,6 +93522,15 @@
           "minute": 67,
           "time_str": "67'",
           "replaced": "Olivier Boscagli",
+          "team": "Brighton & Hove Albion"
+        },
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 67,
+          "time_str": "67'",
+          "replaced": "Diego Gómez",
           "team": "Brighton & Hove Albion"
         }
       ],
@@ -88697,7 +93670,17 @@
           "team": "Tottenham Hotspur"
         }
       ],
-      "substitutions_on": [],
+      "substitutions_on": [
+        {
+          "match_id": "5795534",
+          "gameweek": 12,
+          "match": "Sunderland vs Tottenham Hotspur",
+          "minute": 71,
+          "time_str": "71'",
+          "replaced": "Omar Marmoush",
+          "team": "Tottenham Hotspur"
+        }
+      ],
       "substitutions_off": [
         {
           "match_id": "5795524",
@@ -88773,6 +93756,70 @@
           "team": "Aston Villa"
         }
       ]
+    },
+    "Fabian Hürzeler": {
+      "goals": [],
+      "cards": [
+        {
+          "match_id": "5795526",
+          "gameweek": 12,
+          "match": "Brighton & Hove Albion vs Newcastle United",
+          "minute": 61,
+          "time_str": "61'",
+          "card": "Yellow",
+          "team": "Brighton & Hove Albion"
+        }
+      ],
+      "substitutions_on": [],
+      "substitutions_off": []
+    },
+    "Ilyas Ansah": {
+      "goals": [],
+      "cards": [],
+      "substitutions_on": [
+        {
+          "match_id": "5795527",
+          "gameweek": 12,
+          "match": "Crystal Palace vs Hull City",
+          "minute": 84,
+          "time_str": "84'",
+          "replaced": "Oli McBurnie",
+          "team": "Hull City"
+        }
+      ],
+      "substitutions_off": []
+    },
+    "Marco Rose": {
+      "goals": [],
+      "cards": [
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 90,
+          "time_str": "90+6'",
+          "card": "Yellow",
+          "team": "AFC Bournemouth"
+        }
+      ],
+      "substitutions_on": [],
+      "substitutions_off": []
+    },
+    "Álvaro Rodríguez": {
+      "goals": [],
+      "cards": [],
+      "substitutions_on": [
+        {
+          "match_id": "5795529",
+          "gameweek": 12,
+          "match": "Fulham vs AFC Bournemouth",
+          "minute": 85,
+          "time_str": "85'",
+          "replaced": "Evanilson",
+          "team": "AFC Bournemouth"
+        }
+      ],
+      "substitutions_off": []
     }
   }
 }
