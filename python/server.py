@@ -21,6 +21,7 @@ from fpl_engine import extract_manager_id
 from gameweek_pipeline import GameweekPipeline
 from fotmob_details import fotmob_details
 from match_events_engine import match_events_engine
+from player_profile_engine import get_profile_engine
 
 logging.basicConfig(
     level=logging.INFO,
@@ -56,6 +57,7 @@ chat_engine = ChatFPLEngine(engine)
 auth_engine = AuthEngine(engine.fpl)
 pipeline = GameweekPipeline(engine, check_interval=300)
 pipeline.start_scheduler()
+profile_engine = get_profile_engine(engine)
 
 class FPLRequestHandler(SimpleHTTPRequestHandler):
     def end_headers(self):
@@ -227,6 +229,32 @@ class FPLRequestHandler(SimpleHTTPRequestHandler):
                 self.send_json_response(squad)
                 return
 
+            # API: Player Portfolio Profile (GW logs for this + past 3 seasons, price history)
+            elif path.startswith("/api/player/") and path.rstrip("/").endswith("/profile"):
+                try:
+                    p_id = int(path.rstrip("/").split("/")[-2])
+                    profile = profile_engine.build_profile(p_id)
+                    if profile:
+                        self.send_json_response({"success": True, **profile})
+                    else:
+                        self.send_json_response({"success": False, "error": "Player not found"}, 404)
+                except ValueError:
+                    self.send_json_response({"success": False, "error": "Invalid player id"}, 400)
+                return
+
+            # API: FotMob per-match stats for one fixture in a player's log
+            elif path.startswith("/api/player/") and path.rstrip("/").endswith("/match-stats"):
+                try:
+                    p_id = int(path.rstrip("/").split("/")[-2])
+                    query = parse_qs(parsed.query)
+                    season = (query.get("season") or [""])[0]
+                    fixture = int((query.get("fixture") or ["0"])[0])
+                    res = profile_engine.match_stats(p_id, season, fixture)
+                    self.send_json_response(res, 200 if res.get("success") else 404)
+                except ValueError:
+                    self.send_json_response({"success": False, "error": "Invalid parameters"}, 400)
+                return
+
             # API: Player Details (Shotmap, genuine FotMob heatmap coordinates, FDR, Multi-season history)
             elif path.startswith("/api/player/"):
                 try:
@@ -381,6 +409,8 @@ class FPLRequestHandler(SimpleHTTPRequestHandler):
             # Serve static frontend files
             if path == "/" or path == "":
                 file_path = os.path.join(STATIC_DIR, "index.html")
+            elif path == "/player" or path.startswith("/player/"):
+                file_path = os.path.join(STATIC_DIR, "player.html")
             else:
                 rel_path = path.lstrip("/")
                 file_path = os.path.join(STATIC_DIR, rel_path)

@@ -6661,3 +6661,13 @@ input[type=number] {
   color: var(--text-muted);
   margin-top: 2px;
 }
+
+
+/* Player modal → full profile page link */
+.m-full-profile-btn {
+  display: inline-flex; align-items: center; gap: 0.3rem; text-decoration: none;
+  padding: 0.45rem 0.8rem; border-radius: 10px; font-weight: 600; font-size: 0.85rem;
+  background: rgba(0, 255, 135, 0.12); color: var(--fpl-green) !important; border: 1px solid rgba(0, 255, 135, 0.4);
+  white-space: nowrap; margin-right: 0.6rem;
+}
+.m-full-profile-btn:hover { background: rgba(0, 255, 135, 0.2); }

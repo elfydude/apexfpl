@@ -2181,6 +2181,8 @@ async function openPlayerModal(pOrId) {
   if (!p) return;
 
   selectedPlayerForModal = p;
+  const fullProfileLink = document.getElementById("mFullProfileLink");
+  if (fullProfileLink) fullProfileLink.href = `/player/${p.id}`;
   renderPlayerModalContent(p);
 
   // Reset to first tab (Player Stats) when player is inspected
