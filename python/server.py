@@ -58,6 +58,7 @@ auth_engine = AuthEngine(engine.fpl)
 pipeline = GameweekPipeline(engine, check_interval=300)
 pipeline.start_scheduler()
 profile_engine = get_profile_engine(engine)
+profile_engine.start_background_harvest()
 
 class FPLRequestHandler(SimpleHTTPRequestHandler):
     def end_headers(self):

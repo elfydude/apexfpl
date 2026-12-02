@@ -1,4 +1,4 @@
-/* Apex FPL — Player Portfolio page */
+/* Apex FPL — Player Profile page */
 (() => {
   "use strict";
 
@@ -8,9 +8,8 @@
     profile: null,
     timeline: "current",       // current | last | past3 | all | last6 | season:<slug>
     metric: "total_points",
-    rolling: true,
+    fmStat: "FotMob rating",
     sort: "gw",
-    columns: new Set(["core", "attack"]),
     expanded: new Set(),       // "<slug>:<fixture>"
     matchCache: {},
     logLimit: 20,
@@ -24,55 +23,29 @@
   const fmtInt = (v) => Math.round(num(v)).toLocaleString();
   const fmtPrice = (v) => (v == null ? "–" : `£${fmt1(v)}m`);
   const fmtSigned = (v, f = fmt1) => (num(v) > 0 ? "+" : num(v) < 0 ? "−" : "±") + f(Math.abs(num(v)));
-  const fmtCompact = (v) => {
-    const a = Math.abs(num(v));
-    if (a >= 1e6) return (v / 1e6).toFixed(a >= 1e7 ? 1 : 2) + "M";
-    if (a >= 1e3) return (v / 1e3).toFixed(a >= 1e4 ? 0 : 1) + "k";
-    return String(Math.round(v));
-  };
+  const ordinal = (n) => { const s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
 
-  // ------------------------------------------------------------------ metric + column definitions
+  // ------------------------------------------------------------------ simple FPL metrics
   const sum = (key) => (rows) => rows.reduce((a, r) => a + num(r[key]), 0);
   const METRICS = [
     { key: "total_points", label: "Points", agg: sum("total_points"), fmt: fmtInt },
     { key: "minutes", label: "Minutes", agg: sum("minutes"), fmt: fmtInt },
     { key: "goals_scored", label: "Goals", agg: sum("goals_scored"), fmt: fmtInt },
     { key: "assists", label: "Assists", agg: sum("assists"), fmt: fmtInt },
-    { key: "ga", label: "G+A", agg: (r) => sum("goals_scored")(r) + sum("assists")(r), fmt: fmtInt },
-    { key: "expected_goals", label: "xG", agg: sum("expected_goals"), fmt: fmt2 },
-    { key: "expected_assists", label: "xA", agg: sum("expected_assists"), fmt: fmt2 },
-    { key: "expected_goal_involvements", label: "xGI", agg: sum("expected_goal_involvements"), fmt: fmt2 },
-    { key: "bps", label: "BPS", agg: sum("bps"), fmt: fmtInt },
-    { key: "bonus", label: "Bonus", agg: sum("bonus"), fmt: fmtInt },
-    { key: "ict_index", label: "ICT", agg: sum("ict_index"), fmt: fmt1 },
     { key: "clean_sheets", label: "Clean sheets", agg: sum("clean_sheets"), fmt: fmtInt },
-    { key: "goals_conceded", label: "Conceded", agg: sum("goals_conceded"), fmt: fmtInt },
     { key: "saves", label: "Saves", agg: sum("saves"), fmt: fmtInt, gkOnly: true },
-    { key: "defensive_contribution", label: "Def. contribution", agg: sum("defensive_contribution"), fmt: fmtInt },
-    { key: "selected", label: "Ownership", agg: (r) => num(r[0]?.selected), fmt: fmtCompact, noRolling: true },
-    { key: "transfers_balance", label: "Net transfers", agg: (r) => num(r[0]?.transfers_balance), fmt: (v) => (v > 0 ? "+" : "") + fmtCompact(v), noRolling: true },
+    { key: "bonus", label: "Bonus", agg: sum("bonus"), fmt: fmtInt },
   ];
   const metricByKey = Object.fromEntries(METRICS.map((m) => [m.key, m]));
 
-  const COLUMN_GROUPS = [
-    { key: "core", label: "Core", cols: [["minutes", "Min"], ["bonus", "Bonus"], ["bps", "BPS"]] },
-    { key: "attack", label: "Attacking", cols: [["goals_scored", "G"], ["assists", "A"], ["penalties_missed", "Pen miss"]] },
-    { key: "expected", label: "Expected", cols: [["expected_goals", "xG", fmt2], ["expected_assists", "xA", fmt2], ["expected_goal_involvements", "xGI", fmt2], ["expected_goals_conceded", "xGC", fmt2]] },
-    { key: "defence", label: "Defensive", cols: [["clean_sheets", "CS"], ["goals_conceded", "GC"], ["defensive_contribution", "DefCon"], ["tackles", "Tkl"], ["clearances_blocks_interceptions", "CBI"], ["recoveries", "Rec"], ["saves", "Sv"], ["penalties_saved", "Pen sv"]] },
-    { key: "discipline", label: "Discipline", cols: [["yellow_cards", "YC"], ["red_cards", "RC"], ["own_goals", "OG"]] },
-    { key: "ict", label: "ICT", cols: [["influence", "Inf", fmt1], ["creativity", "Cre", fmt1], ["threat", "Thr", fmt1], ["ict_index", "ICT", fmt1]] },
-    { key: "market", label: "Market", cols: [["price", "Price", fmtPrice], ["selected", "Owned", fmtCompact], ["transfers_balance", "Net tr.", (v) => (v > 0 ? "+" : "") + fmtCompact(v)]] },
-  ];
-
-  const FPL_BREAKDOWN = [
-    ["minutes", "Minutes"], ["goals_scored", "Goals"], ["assists", "Assists"], ["clean_sheets", "Clean sheet"],
-    ["goals_conceded", "Goals conceded"], ["saves", "Saves"], ["penalties_saved", "Penalties saved"], ["penalties_missed", "Penalties missed"],
-    ["yellow_cards", "Yellow cards"], ["red_cards", "Red cards"], ["own_goals", "Own goals"], ["bonus", "Bonus"], ["bps", "BPS"],
-    ["defensive_contribution", "Defensive contribution"], ["tackles", "Tackles"], ["clearances_blocks_interceptions", "CBI"], ["recoveries", "Recoveries"],
-    ["expected_goals", "xG", fmt2], ["expected_assists", "xA", fmt2], ["expected_goals_conceded", "xGC", fmt2],
-    ["influence", "Influence", fmt1], ["creativity", "Creativity", fmt1], ["threat", "Threat", fmt1], ["ict_index", "ICT index", fmt1],
-    ["price", "Price", fmtPrice], ["selected", "Selected by", fmtCompact], ["transfers_balance", "Net transfers", (v) => (v > 0 ? "+" : "") + fmtCompact(v)],
-  ];
+  /** Formats a FotMob stat value by its label. */
+  function fmtFm(label, v) {
+    if (v == null) return "–";
+    if (/ %$/.test(label)) return `${Math.round(v)}%`;
+    if (/rating/i.test(label)) return num(v).toFixed(1);
+    if (!Number.isInteger(v)) return Math.abs(v) >= 10 ? fmt1(v) : fmt2(v);
+    return fmtInt(v);
+  }
 
   // ------------------------------------------------------------------ boot
   function playerIdFromUrl() {
@@ -82,9 +55,18 @@
     return q ? parseInt(q, 10) : null;
   }
 
+  async function loadGameweek() {
+    try {
+      const res = await fetch("/api/gameweek");
+      const d = await res.json();
+      if (d && d.target_gameweek) $("navGwText").textContent = `Gameweek ${d.target_gameweek}`;
+    } catch (e) { /* header pill stays generic */ }
+  }
+
   async function load(id) {
     state.id = id;
     state.expanded.clear();
+    state.logLimit = 20;
     $("ppLoading").classList.remove("hidden");
     $("ppContent").classList.add("hidden");
     $("ppError").classList.add("hidden");
@@ -96,11 +78,14 @@
       const hasCurrent = data.seasons.some((s) => s.is_current && s.gameweeks.length);
       state.timeline = hasCurrent ? "current" : "last";
       const isGk = data.player.position === "GKP";
-      state.columns = new Set(isGk ? ["core", "defence"] : ["core", "attack"]);
       if (!metricByKey[state.metric] || (metricByKey[state.metric].gkOnly && !isGk)) state.metric = "total_points";
+      const cat = data.fotmob_catalog || [];
+      if (!cat.some((c) => c.label === state.fmStat)) state.fmStat = cat.length ? cat[0].label : null;
       renderAll();
       $("ppLoading").classList.add("hidden");
       $("ppContent").classList.remove("hidden");
+      // charts measure their container, so draw once visible
+      renderCharts();
     } catch (e) {
       $("ppLoading").classList.add("hidden");
       const err = $("ppError");
@@ -110,16 +95,12 @@
   }
 
   function renderAll() {
-    const p = state.profile.player;
-    document.title = `${p.web_name} — Player Profile | Apex FPL`;
+    document.title = `${state.profile.player.web_name} — Player Profile | Apex FPL`;
     renderHero();
+    renderPercentiles();
     renderTimelineBar();
     renderPeriod();
     renderSeasonTable();
-    const sources = state.profile.seasons.map((s) => s.source);
-    $("ppFootnote").textContent =
-      "Current-season data: official FPL API" + (sources[0] !== "fpl-live" ? " (cached copy)" : "") +
-      ". Previous seasons: FPL gameweek archive (vaastav/Fantasy-Premier-League). Match stats: FotMob.";
   }
 
   // ------------------------------------------------------------------ hero
@@ -140,7 +121,6 @@
       `<span class="tag">${esc(p.position || "")}</span>`,
       `<span class="tag tag-team">${esc(p.team_name || p.team_short || "")}</span>`,
     ];
-    if (p.squad_number) tags.push(`<span class="tag">#${esc(p.squad_number)}</span>`);
     if (p.status && p.status !== "a") tags.push(`<span class="tag pp-tag-warn">${p.status === "d" ? "Doubtful" : p.status === "i" ? "Injured" : p.status === "s" ? "Suspended" : "Unavailable"}</span>`);
     $("ppTags").innerHTML = tags.join("");
     const news = $("ppNews");
@@ -148,11 +128,8 @@
 
     const t = cur.totals || {};
     const kpis = [
-      { label: "Price", value: fmtPrice(p.cost), delta: p.cost_change_start, deltaFmt: (v) => `${fmtSigned(v)} since GW1` },
+      { label: "Price", value: fmtPrice(p.cost), delta: p.cost_change_start, deltaFmt: (v) => `${fmtSigned(v)} this season` },
       { label: `${cur.label} points`, value: fmtInt(t.total_points ?? p.total_points) },
-      { label: "Form", value: fmt1(p.form) },
-      { label: "Selected by", value: `${fmt1(p.selected_by_percent)}%` },
-      { label: "Points per £m", value: t.points_per_million != null ? fmt1(t.points_per_million) : "–" },
     ];
     $("ppHeroKpis").innerHTML = kpis.map((k) => `
       <div class="pp-kpi">
@@ -160,6 +137,26 @@
         <span class="pp-kpi-value">${k.value}</span>
         ${k.delta != null ? `<span class="pp-kpi-delta ${k.delta > 0 ? "up" : k.delta < 0 ? "down" : ""}">${k.delta > 0 ? "▲" : k.delta < 0 ? "▼" : "•"} ${esc(k.deltaFmt(k.delta))}</span>` : ""}
       </div>`).join("");
+  }
+
+  // ------------------------------------------------------------------ percentiles
+  function renderPercentiles() {
+    const pc = state.profile.percentiles || {};
+    const metrics = pc.metrics || [];
+    const posName = { GKP: "goalkeepers", DEF: "defenders", MID: "midfielders", FWD: "forwards" }[pc.position] || "players";
+    $("ppPctSub").textContent = metrics.length
+      ? `Against ${pc.pool_size} ${posName} this season with ${pc.min_minutes}+ minutes`
+      : "Not enough data yet this season.";
+    $("ppPctGrid").innerHTML = metrics.map((m) => {
+      const val = m.key === "selected_by_percent" ? `${fmt1(m.value)}%` : m.decimals === 0 ? fmtInt(m.value) : num(m.value).toFixed(m.decimals);
+      const tier = m.percentile >= 90 ? "elite" : m.percentile >= 70 ? "high" : m.percentile >= 40 ? "mid" : "low";
+      return `<div class="pp-pct-card">
+        <span class="pp-kpi-label">${esc(m.label)}</span>
+        <div class="pp-pct-top"><span class="pp-pct-value">${val}</span><span class="pp-pct-rank pp-tier-${tier}">${ordinal(m.percentile)}</span></div>
+        <div class="pp-pct-meter" role="img" aria-label="${ordinal(m.percentile)} percentile"><span class="pp-tier-${tier}" style="width:${Math.max(2, m.percentile)}%"></span></div>
+        <span class="pp-pct-sub">#${m.rank} of ${m.of}${m.percentile >= 50 ? ` · top ${Math.max(1, 100 - m.percentile)}%` : ""}</span>
+      </div>`;
+    }).join("");
   }
 
   // ------------------------------------------------------------------ timeline
@@ -170,7 +167,7 @@
     const opts = [];
     if (cur && cur.gameweeks.length) {
       opts.push({ key: "last6", label: "Last 6 GWs" });
-      opts.push({ key: "current", label: `This season` });
+      opts.push({ key: "current", label: "This season" });
     }
     if (past.length) opts.push({ key: "last", label: "Last season" });
     if (past.length > 1) opts.push({ key: "past3", label: `Past ${past.length} seasons` });
@@ -180,7 +177,7 @@
   }
 
   function selectedSeasons() {
-    const seasons = state.profile.seasons; // current first, then most-recent past
+    const seasons = state.profile.seasons;
     const cur = seasons.filter((s) => s.is_current);
     const past = seasons.filter((s) => !s.is_current);
     let list;
@@ -191,10 +188,10 @@
       case "all": list = [...cur, ...past]; break;
       default: list = seasons.filter((s) => `season:${s.slug}` === state.timeline);
     }
-    return [...list].sort((a, b) => a.slug.localeCompare(b.slug)); // chronological
+    return [...list].sort((a, b) => a.slug.localeCompare(b.slug));
   }
 
-  /** Per-gameweek buckets (DGWs merged), chronological across selected seasons. */
+  /** Per-gameweek buckets (double gameweeks merged), chronological across selected seasons. */
   function buildBuckets() {
     const buckets = [];
     for (const s of selectedSeasons()) {
@@ -203,17 +200,13 @@
         if (!byRound.has(r.round)) byRound.set(r.round, []);
         byRound.get(r.round).push(r);
       }
-      [...byRound.keys()].sort((a, b) => a - b).forEach((round) => {
-        buckets.push({ season: s, round, rows: byRound.get(round) });
-      });
+      [...byRound.keys()].sort((a, b) => a - b).forEach((round) => buckets.push({ season: s, round, rows: byRound.get(round) }));
     }
-    if (state.timeline === "last6") return buckets.slice(-6);
-    return buckets;
+    return state.timeline === "last6" ? buckets.slice(-6) : buckets;
   }
 
   function renderTimelineBar() {
-    const opts = timelineOptions();
-    $("ppTimeline").innerHTML = opts.map((o) =>
+    $("ppTimeline").innerHTML = timelineOptions().map((o) =>
       `<button role="tab" data-tl="${o.key}" class="${o.key === state.timeline ? "active" : ""} ${o.small ? "pp-seg-season" : ""}" aria-selected="${o.key === state.timeline}">${esc(o.label)}</button>`
     ).join("");
     $("ppTimeline").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
@@ -222,32 +215,24 @@
       state.logLimit = 20;
       renderTimelineBar();
       renderPeriod();
+      renderCharts();
     }));
     const seasons = selectedSeasons();
-    $("ppTimelineMeta").textContent = seasons.length
-      ? seasons.map((s) => `${s.label}${s.team_short ? " · " + s.team_short : ""}`).join("  →  ")
-      : "";
+    $("ppTimelineMeta").textContent = seasons.map((s) => `${s.label}${s.team_short ? " · " + s.team_short : ""}`).join("  →  ");
   }
 
   // ------------------------------------------------------------------ period summary
   function periodTotals(buckets) {
     const rows = buckets.flatMap((b) => b.rows);
     const t = {};
-    ["total_points", "minutes", "goals_scored", "assists", "clean_sheets", "bonus", "expected_goal_involvements", "saves", "defensive_contribution"].forEach((k) => (t[k] = sum(k)(rows)));
+    ["total_points", "minutes", "goals_scored", "assists", "clean_sheets", "bonus", "saves"].forEach((k) => (t[k] = sum(k)(rows)));
     t.apps = rows.filter((r) => num(r.minutes) > 0).length;
-    const played = buckets.filter((b) => b.rows.some((r) => num(r.minutes) > 0));
-    t.returns = played.filter((b) => sum("total_points")(b.rows) >= 5).length;
-    t.returnRate = played.length ? Math.round((t.returns / played.length) * 100) : 0;
-    t.blanks = played.filter((b) => sum("total_points")(b.rows) <= 2).length;
     t.per90 = t.minutes ? (t.total_points / t.minutes) * 90 : 0;
-    let best = null;
-    buckets.forEach((b) => { const pts = sum("total_points")(b.rows); if (!best || pts > best.pts) best = { pts, b }; });
-    t.best = best;
     const prices = buckets.map((b) => b.rows[0].price).filter((v) => v);
     t.priceStart = prices[0]; t.priceEnd = prices[prices.length - 1];
     t.priceMin = prices.length ? Math.min(...prices) : null; t.priceMax = prices.length ? Math.max(...prices) : null;
-    const avgPrice = prices.length ? prices.reduce((a, b) => a + b, 0) / prices.length : 0;
-    t.ppm = avgPrice ? t.total_points / avgPrice : 0;
+    const ratings = rows.map((r) => r.fm_rating).filter((v) => typeof v === "number");
+    t.avgRating = ratings.length ? ratings.reduce((a, b) => a + b, 0) / ratings.length : null;
     return t;
   }
 
@@ -255,34 +240,166 @@
     const buckets = buildBuckets();
     const t = periodTotals(buckets);
     const isGk = state.profile.player.position === "GKP";
-    const isDef = state.profile.player.position === "DEF";
     const tiles = [
-      ["Points", fmtInt(t.total_points), `${buckets.length} GWs`],
+      ["Points", fmtInt(t.total_points), `${buckets.length} gameweeks`],
       ["Appearances", fmtInt(t.apps), `${fmtInt(t.minutes)} mins`],
-      isGk ? ["Saves", fmtInt(t.saves), `${fmtInt(t.clean_sheets)} clean sheets`] : ["Goals", fmtInt(t.goals_scored), `${fmtInt(t.assists)} assists`],
-      isGk || isDef ? ["Clean sheets", fmtInt(t.clean_sheets), `${fmtInt(t.defensive_contribution)} def. contribution`] : ["xGI", fmt2(t.expected_goal_involvements), `${fmtInt(t.goals_scored + t.assists)} actual G+A`],
+      isGk ? ["Saves", fmtInt(t.saves), ""] : ["Goals", fmtInt(t.goals_scored), ""],
+      isGk ? ["Clean sheets", fmtInt(t.clean_sheets), ""] : ["Assists", fmtInt(t.assists), ""],
+      ["Points per 90", fmt2(t.per90), ""],
+      ["Avg FotMob rating", t.avgRating != null ? t.avgRating.toFixed(2) : "–", ""],
       ["Bonus", fmtInt(t.bonus), ""],
-      ["Points / 90", fmt2(t.per90), ""],
-      ["Return rate", `${t.returnRate}%`, `${t.returns} returns (5+ pts) · ${t.blanks} blanks`],
-      ["Best gameweek", t.best ? `${t.best.pts} pts` : "–", t.best ? `${t.best.b.season.label} GW${t.best.b.round} vs ${t.best.b.rows.map((r) => r.opponent_short).join(", ")}` : ""],
       ["Price change", t.priceStart != null ? fmtSigned(t.priceEnd - t.priceStart) : "–", t.priceStart != null ? `${fmtPrice(t.priceStart)} → ${fmtPrice(t.priceEnd)}` : ""],
-      ["Points per £m", fmt1(t.ppm), "on average price"],
     ];
     $("ppSummary").innerHTML = tiles.map(([l, v, s]) => `
-      <div class="pp-stat-tile"><span class="pp-stat-label">${esc(l)}</span><span class="pp-stat-value">${v}</span><span class="pp-stat-sub">${esc(s)}</span></div>`).join("");
-
+      <div class="pp-stat-tile"><span class="pp-stat-label">${esc(l)}</span><span class="pp-stat-value">${v}</span>${s ? `<span class="pp-stat-sub">${esc(s)}</span>` : ""}</div>`).join("");
     renderMetricChips();
-    renderMetricChart(buckets);
-    renderPriceChart(buckets, t);
-    renderColumnChips();
     renderLog(buckets);
   }
 
-  // ------------------------------------------------------------------ metric chart
+  function renderCharts() {
+    if (!state.profile || $("ppContent").classList.contains("hidden")) return;
+    const buckets = buildBuckets();
+    renderMetricChart(buckets);
+    renderPriceChart(buckets, periodTotals(buckets));
+    renderFotmob(buckets);
+  }
+
+  // ------------------------------------------------------------------ generic line chart
+  function niceScale(lo, hi, ticks = 4) {
+    if (hi === lo) { hi = lo + 1; }
+    const raw = (hi - lo) / ticks;
+    const exp = Math.pow(10, Math.floor(Math.log10(raw)));
+    const f = raw / exp;
+    const step = (f <= 1 ? 1 : f <= 2 ? 2 : f <= 5 ? 5 : 10) * exp;
+    return { lo: Math.floor(lo / step) * step, hi: Math.ceil(hi / step) * step, step };
+  }
+
+  /**
+   * opts: { n, series:[{values, cls, dots, name}], seasonOf(i)->{slug,label}, xLabel(i), fmt,
+   *         height, zeroBase, hollow(i), tooltip(i), onClick(i), ariaLabel }
+   */
+  function lineChart(el, opts) {
+    const width = Math.max(320, el.clientWidth || 900);
+    const height = opts.height || 260;
+    const m = { top: 18, right: 18, bottom: 32, left: 50 };
+    const pw = width - m.left - m.right, ph = height - m.top - m.bottom;
+    const n = opts.n;
+    const all = opts.series.flatMap((s) => s.values).filter((v) => v != null);
+    if (!n || !all.length) { el.innerHTML = `<div class="pp-empty">No data in this period.</div>`; return; }
+    let lo = Math.min(...all), hi = Math.max(...all);
+    if (opts.zeroBase !== false) lo = Math.min(0, lo);
+    if (opts.minSpan && hi - lo < opts.minSpan) hi = lo + opts.minSpan;
+    const sc = niceScale(lo, hi);
+    const y = (v) => m.top + ph - ((v - sc.lo) / (sc.hi - sc.lo)) * ph;
+    const step = n > 1 ? pw / (n - 1) : 0;
+    const x = (i) => (n > 1 ? m.left + step * i : m.left + pw / 2);
+
+    let svg = `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${esc(opts.ariaLabel || "")}">`;
+    for (let v = sc.lo; v <= sc.hi + sc.step / 1000; v += sc.step) {
+      svg += `<line x1="${m.left}" x2="${width - m.right}" y1="${y(v)}" y2="${y(v)}" class="pp-grid"/>`;
+      svg += `<text x="${m.left - 8}" y="${y(v) + 4}" class="pp-axis-label" text-anchor="end">${opts.fmt(v)}</text>`;
+    }
+    // season dividers + labels
+    const multi = new Set([...Array(n).keys()].map((i) => opts.seasonOf(i).slug)).size > 1;
+    for (let i = 0; i < n; i++) {
+      const s = opts.seasonOf(i);
+      const newSeason = i === 0 || opts.seasonOf(i - 1).slug !== s.slug;
+      if (newSeason && i > 0) {
+        const xx = (x(i - 1) + x(i)) / 2;
+        svg += `<line x1="${xx}" x2="${xx}" y1="${m.top}" y2="${m.top + ph}" class="pp-divider"/>`;
+      }
+      if (newSeason && multi) svg += `<text x="${(i === 0 ? x(0) : (x(i - 1) + x(i)) / 2) + 6}" y="${m.top + 11}" class="pp-season-label">${esc(s.label)}</text>`;
+    }
+    // x labels
+    const every = n <= 12 ? 1 : n <= 40 ? 2 : n <= 80 ? 5 : 10;
+    for (let i = 0; i < n; i++) {
+      if (i % every === 0) svg += `<text x="${x(i)}" y="${m.top + ph + 18}" class="pp-axis-label" text-anchor="middle">${esc(opts.xLabel(i))}</text>`;
+    }
+    // series (break at nulls and season boundaries)
+    opts.series.forEach((s) => {
+      let d = "";
+      s.values.forEach((v, i) => {
+        if (v == null) return;
+        const brk = i === 0 || s.values[i - 1] == null || opts.seasonOf(i - 1).slug !== opts.seasonOf(i).slug;
+        d += `${brk ? " M" : " L"}${x(i).toFixed(1)},${y(v).toFixed(1)}`;
+      });
+      if (s.area) {
+        // shaded area per continuous run
+        const runs = d.trim().split(" M").map((seg) => seg.replace(/^M/, ""));
+        runs.forEach((seg) => {
+          const pts = seg.trim().split(" L");
+          if (pts.length < 2) return;
+          const first = pts[0].split(",")[0], last = pts[pts.length - 1].split(",")[0];
+          svg += `<path class="${s.area}" d="M${first},${y(sc.lo)} L${pts.join(" L")} L${last},${y(sc.lo)} Z"/>`;
+        });
+      }
+      svg += `<path class="${s.cls}" d="${d}"/>`;
+      if (s.dots) s.values.forEach((v, i) => {
+        if (v == null) return;
+        const hollow = opts.hollow && opts.hollow(i);
+        svg += `<circle class="pp-pt ${hollow ? "hollow" : ""}" data-i="${i}" cx="${x(i)}" cy="${y(v)}" r="${n > 60 ? 2.5 : 4}"/>`;
+      });
+    });
+    if (sc.lo < 0) svg += `<line x1="${m.left}" x2="${width - m.right}" y1="${y(0)}" y2="${y(0)}" class="pp-axis"/>`;
+    svg += `<line class="pp-hover-line hidden" y1="${m.top}" y2="${m.top + ph}"/>`;
+    svg += `<circle class="pp-hover-dot hidden" r="5"/>`;
+    svg += `<rect class="pp-hit" x="${m.left - Math.max(6, step / 2)}" y="${m.top}" width="${pw + Math.max(12, step)}" height="${ph}"/>`;
+    svg += `</svg>`;
+    el.innerHTML = svg;
+
+    const main = opts.series[0].values;
+    bindHover(el, n, (px) => Math.max(0, Math.min(n - 1, Math.round(n > 1 ? (px - m.left) / step : 0))), x, (i) => (main[i] == null ? null : y(main[i])), opts.tooltip, opts.onClick);
+  }
+
+  function bindHover(el, n, idxFromPx, x, yOf, html, onClick) {
+    const svg = el.querySelector("svg");
+    const hit = svg.querySelector(".pp-hit");
+    const line = svg.querySelector(".pp-hover-line");
+    const dot = svg.querySelector(".pp-hover-dot");
+    const tt = $("ppTooltip");
+    const idxAt = (ev) => {
+      const rect = svg.getBoundingClientRect();
+      const scale = rect.width / svg.viewBox.baseVal.width || 1;
+      return idxFromPx((ev.clientX - rect.left) / scale);
+    };
+    const move = (ev) => {
+      const i = idxAt(ev);
+      line.setAttribute("x1", x(i)); line.setAttribute("x2", x(i)); line.classList.remove("hidden");
+      const yy = yOf(i);
+      if (yy != null) { dot.setAttribute("cx", x(i)); dot.setAttribute("cy", yy); dot.classList.remove("hidden"); } else dot.classList.add("hidden");
+      tt.innerHTML = html(i) + (onClick ? `<div class="pp-tt-hint">Click for match details</div>` : "");
+      tt.classList.remove("hidden");
+      const tw = tt.offsetWidth, th = tt.offsetHeight;
+      let left = ev.clientX + 14, top = ev.clientY - th - 12;
+      if (left + tw > window.innerWidth - 8) left = ev.clientX - tw - 14;
+      if (top < 8) top = ev.clientY + 16;
+      tt.style.left = `${left}px`; tt.style.top = `${top}px`;
+    };
+    const leave = () => { tt.classList.add("hidden"); line.classList.add("hidden"); dot.classList.add("hidden"); };
+    hit.addEventListener("mousemove", move);
+    hit.addEventListener("mouseleave", leave);
+    if (onClick) { hit.style.cursor = "pointer"; hit.addEventListener("click", (ev) => { leave(); onClick(idxAt(ev)); }); }
+  }
+
+  function legend(items) {
+    return items.map((it) => `<span class="pp-legend-item"><span class="pp-swatch ${it.cls}"></span>${esc(it.label)}</span>`).join("");
+  }
+
+  function openMatch(slug, fixture) {
+    const key = `${slug}:${fixture}`;
+    state.expanded.add(key);
+    state.logLimit = Infinity;
+    renderLog(buildBuckets());
+    const row = document.querySelector(`tr[data-key="${key}"]`);
+    if (row) row.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+
+  const oppText = (rows) => rows.map((r) => `${esc(r.opponent_short || "?")} (${r.was_home ? "H" : "A"})${r.score ? " " + esc(r.score) : ""}`).join(", ");
+
+  // ------------------------------------------------------------------ FPL metric chart
   function renderMetricChips() {
     const isGk = state.profile.player.position === "GKP";
-    const chips = METRICS.filter((m) => !m.gkOnly || isGk);
-    $("ppMetricChips").innerHTML = chips.map((m) =>
+    $("ppMetricChips").innerHTML = METRICS.filter((m) => !m.gkOnly || isGk).map((m) =>
       `<button class="pp-chip ${m.key === state.metric ? "active" : ""}" data-metric="${m.key}" aria-pressed="${m.key === state.metric}">${esc(m.label)}</button>`).join("");
     $("ppMetricChips").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
       state.metric = b.dataset.metric;
@@ -291,294 +408,226 @@
     }));
   }
 
-  function niceMax(v) {
-    if (v <= 0) return 1;
-    const exp = Math.pow(10, Math.floor(Math.log10(v)));
-    const f = v / exp;
-    const nf = f <= 1 ? 1 : f <= 2 ? 2 : f <= 2.5 ? 2.5 : f <= 5 ? 5 : 10;
-    return nf * exp;
-  }
-
-  function chartFrame(container, height) {
-    const width = Math.max(320, container.clientWidth || 800);
-    return { width, height, m: { top: 16, right: 16, bottom: 34, left: 48 } };
-  }
-
-  function seasonDividers(buckets, x, plotTop, plotBottom) {
-    let out = "";
-    buckets.forEach((b, i) => {
-      if (i > 0 && buckets[i - 1].season.slug !== b.season.slug) {
-        const xx = (x(i - 1) + x(i)) / 2;
-        out += `<line x1="${xx}" x2="${xx}" y1="${plotTop}" y2="${plotBottom}" class="pp-divider"/>`;
-      }
+  function rollingAvg(values, w = 4) {
+    return values.map((_, i) => {
+      if (i < w - 1) return null;
+      const win = values.slice(i - w + 1, i + 1);
+      return win.reduce((a, b) => a + b, 0) / w;
     });
-    // season labels at start of each run
-    const multi = new Set(buckets.map((b) => b.season.slug)).size > 1;
-    if (multi) {
-      buckets.forEach((b, i) => {
-        if (i === 0 || buckets[i - 1].season.slug !== b.season.slug) {
-          out += `<text x="${x(i) - 2}" y="${plotTop + 11}" class="pp-season-label">${esc(b.season.label)}</text>`;
-        }
-      });
-    }
-    return out;
-  }
-
-  function xTickLabels(buckets, x, y0) {
-    const n = buckets.length;
-    const every = n <= 12 ? 1 : n <= 40 ? 2 : n <= 80 ? 5 : 10;
-    return buckets.map((b, i) => (i % every === 0 || b.round === 1)
-      ? `<text x="${x(i)}" y="${y0 + 16}" class="pp-axis-label" text-anchor="middle">${b.round}</text>` : "").join("");
   }
 
   function renderMetricChart(buckets) {
-    const el = $("ppMetricChart");
     const metric = metricByKey[state.metric];
     $("ppMetricTitle").textContent = `${metric.label} by gameweek`;
     const values = buckets.map((b) => metric.agg(b.rows));
     const total = values.reduce((a, b) => a + b, 0);
-    $("ppMetricSub").textContent = buckets.length
-      ? (metric.noRolling ? `Latest: ${metric.fmt(values[values.length - 1])}` : `Total ${metric.fmt(total)} · average ${metric.fmt(total / Math.max(1, buckets.length))} per GW`)
-      : "";
-    if (!buckets.length) { el.innerHTML = `<div class="pp-empty">No gameweeks in this period.</div>`; return; }
-
-    const { width, height, m } = chartFrame(el, 280);
-    const pw = width - m.left - m.right, ph = height - m.top - m.bottom;
-    const minV = Math.min(0, ...values);
-    const maxV = niceMax(Math.max(...values, metric.key === "total_points" ? 10 : 1));
-    const lo = minV < 0 ? -niceMax(-minV) : 0;
-    const y = (v) => m.top + ph - ((v - lo) / (maxV - lo)) * ph;
-    const step = pw / buckets.length;
-    const x = (i) => m.left + step * i + step / 2;
-    const bw = Math.max(2, Math.min(28, step - 2));
-
-    let svg = `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${esc(metric.label)} per gameweek">`;
-    const ticks = 4;
-    for (let i = 0; i <= ticks; i++) {
-      const v = lo + ((maxV - lo) * i) / ticks;
-      svg += `<line x1="${m.left}" x2="${width - m.right}" y1="${y(v)}" y2="${y(v)}" class="pp-grid"/>`;
-      svg += `<text x="${m.left - 8}" y="${y(v) + 4}" class="pp-axis-label" text-anchor="end">${metric.fmt(v)}</text>`;
-    }
-    svg += seasonDividers(buckets, x, m.top, m.top + ph);
-    const y0 = y(0);
-    values.forEach((v, i) => {
-      const top = Math.min(y(v), y0), h = Math.max(v === 0 ? 0 : 1.5, Math.abs(y(v) - y0));
-      const played = buckets[i].rows.some((r) => num(r.minutes) > 0);
-      const cls = !played ? "pp-bar pp-bar-dnp" : v < 0 ? "pp-bar pp-bar-neg" : "pp-bar";
-      const r = Math.min(4, bw / 2, h);
-      // rounded data-end, square baseline
-      if (v >= 0) svg += `<path class="${cls}" data-i="${i}" d="M${x(i) - bw / 2},${y0} V${top + r} Q${x(i) - bw / 2},${top} ${x(i) - bw / 2 + r},${top} H${x(i) + bw / 2 - r} Q${x(i) + bw / 2},${top} ${x(i) + bw / 2},${top + r} V${y0} Z"/>`;
-      else svg += `<rect class="${cls}" data-i="${i}" x="${x(i) - bw / 2}" y="${top}" width="${bw}" height="${h}"/>`;
-      if (!played && v === 0 && metric.key === "total_points") svg += `<circle cx="${x(i)}" cy="${y0 - 3}" r="1.5" class="pp-dnp-dot"/>`;
+    $("ppMetricSub").textContent = buckets.length ? `Total ${metric.fmt(total)} · ${fmt2(total / buckets.length)} per gameweek` : "";
+    const avg = rollingAvg(values);
+    const showAvg = values.length >= 6;
+    $("ppMetricLegend").innerHTML = legend([{ cls: "sw-main", label: metric.label }, ...(showAvg ? [{ cls: "sw-avg", label: "4-GW average" }] : [])]);
+    lineChart($("ppMetricChart"), {
+      n: buckets.length,
+      series: [{ values, cls: "pp-line-main", dots: true, area: "pp-area-main" }, ...(showAvg ? [{ values: avg, cls: "pp-line-avg" }] : [])],
+      seasonOf: (i) => buckets[i].season,
+      xLabel: (i) => buckets[i].round,
+      fmt: metric.fmt,
+      minSpan: metric.key === "total_points" ? 10 : metric.key === "minutes" ? 90 : 1,
+      hollow: (i) => !buckets[i].rows.some((r) => num(r.minutes) > 0),
+      ariaLabel: `${metric.label} per gameweek`,
+      tooltip: (i) => {
+        const b = buckets[i];
+        const played = b.rows.some((r) => num(r.minutes) > 0);
+        return `<div class="pp-tt-head">${esc(b.season.label)} · GW${b.round}</div>
+          <div class="pp-tt-sub">vs ${oppText(b.rows)}</div>
+          <div class="pp-tt-row"><span>${esc(metric.label)}</span><b>${metric.fmt(values[i])}</b></div>
+          ${metric.key !== "total_points" ? `<div class="pp-tt-row"><span>Points</span><b>${fmtInt(sum("total_points")(b.rows))}</b></div>` : ""}
+          ${showAvg && avg[i] != null ? `<div class="pp-tt-row"><span>4-GW average</span><b>${fmt1(avg[i])}</b></div>` : ""}
+          ${played ? "" : `<div class="pp-tt-sub">Did not play</div>`}`;
+      },
+      onClick: (i) => openMatch(buckets[i].season.slug, buckets[i].rows[0].fixture),
     });
-    if (state.rolling && !metric.noRolling && values.length >= 4) {
-      const pts = values.map((_, i) => {
-        const win = values.slice(Math.max(0, i - 3), i + 1);
-        return [x(i), y(win.reduce((a, b) => a + b, 0) / win.length)];
-      }).slice(3);
-      svg += `<path class="pp-rolling" d="M${pts.map((p) => p.join(",")).join(" L")}"/>`;
-    }
-    svg += `<line x1="${m.left}" x2="${width - m.right}" y1="${y0}" y2="${y0}" class="pp-axis"/>`;
-    svg += xTickLabels(buckets, x, m.top + ph);
-    svg += `<text x="${width - m.right}" y="${height - 2}" class="pp-axis-label" text-anchor="end">Gameweek</text>`;
-    svg += `<line class="pp-hover-line hidden" y1="${m.top}" y2="${m.top + ph}"/>`;
-    svg += `<rect class="pp-hit" x="${m.left}" y="${m.top}" width="${pw}" height="${ph}"/>`;
-    svg += `</svg>`;
-    el.innerHTML = svg;
-
-    bindHover(el, buckets, x, step, m, (i) => {
-      const b = buckets[i];
-      const opp = b.rows.map((r) => `${esc(r.opponent_short || "?")} (${r.was_home ? "H" : "A"})${r.score ? " " + esc(r.score) : ""}`).join(", ");
-      const extra = metric.key !== "total_points" ? `<div class="pp-tt-row"><span>Points</span><b>${fmtInt(sum("total_points")(b.rows))}</b></div>` : "";
-      return `<div class="pp-tt-head">${esc(b.season.label)} · GW${b.round}</div>
-        <div class="pp-tt-sub">vs ${opp}</div>
-        <div class="pp-tt-row"><span>${esc(metric.label)}</span><b>${metric.fmt(values[i])}</b></div>${extra}
-        <div class="pp-tt-row"><span>Minutes</span><b>${fmtInt(sum("minutes")(b.rows))}</b></div>
-        <div class="pp-tt-hint">Click to open match</div>`;
-    }, (i) => {
-      const b = buckets[i];
-      const key = `${b.season.slug}:${b.rows[0].fixture}`;
-      state.expanded.add(key);
-      renderLog(buckets);
-      const row = document.querySelector(`tr[data-key="${key}"]`);
-      if (row) row.scrollIntoView({ behavior: "smooth", block: "center" });
-    });
-  }
-
-  function bindHover(el, buckets, x, step, m, html, onClick) {
-    const svg = el.querySelector("svg");
-    const hit = svg.querySelector(".pp-hit");
-    const line = svg.querySelector(".pp-hover-line");
-    const tt = $("ppTooltip");
-    const idxAt = (ev) => {
-      const rect = svg.getBoundingClientRect();
-      const scale = rect.width / svg.viewBox.baseVal.width || 1;
-      const px = (ev.clientX - rect.left) / scale;
-      return Math.max(0, Math.min(buckets.length - 1, Math.floor((px - m.left) / step)));
-    };
-    const move = (ev) => {
-      const i = idxAt(ev);
-      line.setAttribute("x1", x(i)); line.setAttribute("x2", x(i));
-      line.classList.remove("hidden");
-      svg.querySelectorAll(".pp-bar.hover").forEach((n) => n.classList.remove("hover"));
-      const bar = svg.querySelector(`.pp-bar[data-i="${i}"]`);
-      if (bar) bar.classList.add("hover");
-      svg.querySelectorAll(".pp-dot.hover").forEach((n) => n.classList.remove("hover"));
-      const dot = svg.querySelector(`.pp-dot[data-i="${i}"]`);
-      if (dot) dot.classList.add("hover");
-      tt.innerHTML = html(i);
-      tt.classList.remove("hidden");
-      const tw = tt.offsetWidth, th = tt.offsetHeight;
-      let left = ev.clientX + 14, top = ev.clientY - th - 12;
-      if (left + tw > window.innerWidth - 8) left = ev.clientX - tw - 14;
-      if (top < 8) top = ev.clientY + 16;
-      tt.style.left = `${left}px`; tt.style.top = `${top}px`;
-    };
-    const leave = () => {
-      tt.classList.add("hidden");
-      line.classList.add("hidden");
-      svg.querySelectorAll(".hover").forEach((n) => n.classList.remove("hover"));
-    };
-    hit.addEventListener("mousemove", move);
-    hit.addEventListener("mouseleave", leave);
-    if (onClick) hit.addEventListener("click", (ev) => { leave(); onClick(idxAt(ev)); });
   }
 
   // ------------------------------------------------------------------ price chart
   function renderPriceChart(buckets, t) {
-    const el = $("ppPriceChart");
-    const series = buckets.map((b) => b.rows[0].price || null);
-    if (!buckets.length || series.every((v) => !v)) {
-      el.innerHTML = `<div class="pp-empty">No price data for this period.</div>`;
+    const values = buckets.map((b) => b.rows[0].price || null);
+    if (!buckets.length || values.every((v) => !v)) {
+      $("ppPriceChart").innerHTML = `<div class="pp-empty">No price data for this period.</div>`;
       $("ppPriceStats").innerHTML = ""; $("ppPriceSub").textContent = ""; return;
     }
     const change = t.priceEnd - t.priceStart;
     $("ppPriceSub").textContent = `${fmtPrice(t.priceStart)} → ${fmtPrice(t.priceEnd)} over ${buckets.length} gameweeks`;
     $("ppPriceStats").innerHTML = `
       <span><em>Start</em>${fmtPrice(t.priceStart)}</span>
-      <span><em>Now</em>${fmtPrice(t.priceEnd)}</span>
+      <span><em>Latest</em>${fmtPrice(t.priceEnd)}</span>
       <span><em>High</em>${fmtPrice(t.priceMax)}</span>
       <span><em>Low</em>${fmtPrice(t.priceMin)}</span>
       <span class="${change > 0 ? "up" : change < 0 ? "down" : ""}"><em>Change</em>${fmtSigned(change)}</span>`;
-
-    const { width, height, m } = chartFrame(el, 220);
-    const pw = width - m.left - m.right, ph = height - m.top - m.bottom;
-    const valid = series.filter((v) => v);
-    let lo = Math.floor((Math.min(...valid) - 0.2) * 2) / 2, hi = Math.ceil((Math.max(...valid) + 0.2) * 2) / 2;
-    if (hi - lo < 1) { hi = lo + 1; }
-    const y = (v) => m.top + ph - ((v - lo) / (hi - lo)) * ph;
-    const step = pw / buckets.length;
-    const x = (i) => m.left + step * i + step / 2;
-
-    let svg = `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="Price per gameweek">`;
-    const tickStep = (hi - lo) <= 2 ? 0.5 : (hi - lo) <= 5 ? 1 : 2;
-    for (let v = lo; v <= hi + 1e-9; v += tickStep) {
-      svg += `<line x1="${m.left}" x2="${width - m.right}" y1="${y(v)}" y2="${y(v)}" class="pp-grid"/>`;
-      svg += `<text x="${m.left - 8}" y="${y(v) + 4}" class="pp-axis-label" text-anchor="end">£${v.toFixed(1)}</text>`;
-    }
-    svg += seasonDividers(buckets, x, m.top, m.top + ph);
-    // step line, broken at season boundaries
-    let d = "", area = "";
-    let segStart = null;
-    series.forEach((v, i) => {
-      if (!v) return;
-      const newSeg = i === 0 || buckets[i - 1].season.slug !== buckets[i].season.slug || !series[i - 1];
-      if (newSeg) {
-        if (segStart != null) area += ` L${x(i - 1) + step / 2},${y(lo)} L${segStart},${y(lo)} Z`;
-        d += ` M${x(i) - step / 2},${y(v)} H${x(i) + step / 2}`;
-        area += ` M${x(i) - step / 2},${y(lo)} L${x(i) - step / 2},${y(v)} H${x(i) + step / 2}`;
-        segStart = x(i) - step / 2;
-      } else {
-        d += ` V${y(v)} H${x(i) + step / 2}`;
-        area += ` V${y(v)} H${x(i) + step / 2}`;
-      }
-    });
-    const lastI = series.length - 1;
-    if (segStart != null) area += ` L${x(lastI) + step / 2},${y(lo)} L${segStart},${y(lo)} Z`;
-    svg += `<path class="pp-price-area" d="${area}"/>`;
-    svg += `<path class="pp-price-line" d="${d}"/>`;
-    // change markers
-    series.forEach((v, i) => {
-      if (!v || i === 0 || !series[i - 1] || buckets[i - 1].season.slug !== buckets[i].season.slug) return;
-      if (v !== series[i - 1]) svg += `<circle class="pp-price-change ${v > series[i - 1] ? "up" : "down"}" cx="${x(i) - step / 2}" cy="${y(v)}" r="3"/>`;
-    });
-    series.forEach((v, i) => { if (v) svg += `<circle class="pp-dot" data-i="${i}" cx="${x(i)}" cy="${y(v)}" r="4"/>`; });
-    // end label
-    svg += `<text x="${Math.min(x(lastI), width - m.right - 4)}" y="${y(series[lastI] || t.priceEnd) - 10}" class="pp-end-label" text-anchor="end">${fmtPrice(series[lastI] || t.priceEnd)}</text>`;
-    svg += xTickLabels(buckets, x, m.top + ph);
-    svg += `<line class="pp-hover-line hidden" y1="${m.top}" y2="${m.top + ph}"/>`;
-    svg += `<rect class="pp-hit" x="${m.left}" y="${m.top}" width="${pw}" height="${ph}"/>`;
-    svg += `</svg>`;
-    el.innerHTML = svg;
-
-    bindHover(el, buckets, x, step, m, (i) => {
-      const b = buckets[i];
-      const prev = i > 0 && buckets[i - 1].season.slug === b.season.slug ? series[i - 1] : null;
-      const delta = prev && series[i] ? series[i] - prev : 0;
-      const r0 = b.rows[0];
-      return `<div class="pp-tt-head">${esc(b.season.label)} · GW${b.round}</div>
-        <div class="pp-tt-row"><span>Price</span><b>${fmtPrice(series[i])}</b></div>
-        ${delta ? `<div class="pp-tt-row"><span>Change</span><b class="${delta > 0 ? "up" : "down"}">${fmtSigned(delta)}</b></div>` : ""}
-        <div class="pp-tt-row"><span>Selected by</span><b>${fmtCompact(r0.selected)}</b></div>
-        <div class="pp-tt-row"><span>Net transfers</span><b>${(r0.transfers_balance > 0 ? "+" : "") + fmtCompact(r0.transfers_balance)}</b></div>`;
+    lineChart($("ppPriceChart"), {
+      n: buckets.length,
+      series: [{ values, cls: "pp-line-price", dots: buckets.length <= 40, area: "pp-area-price" }],
+      seasonOf: (i) => buckets[i].season,
+      xLabel: (i) => buckets[i].round,
+      fmt: (v) => `£${num(v).toFixed(1)}`,
+      zeroBase: false,
+      minSpan: 1,
+      height: 220,
+      ariaLabel: "Price per gameweek",
+      tooltip: (i) => {
+        const b = buckets[i];
+        const prev = i > 0 && buckets[i - 1].season.slug === b.season.slug ? values[i - 1] : null;
+        const delta = prev && values[i] ? values[i] - prev : 0;
+        return `<div class="pp-tt-head">${esc(b.season.label)} · GW${b.round}</div>
+          <div class="pp-tt-row"><span>Price</span><b>${fmtPrice(values[i])}</b></div>
+          ${delta ? `<div class="pp-tt-row"><span>Change</span><b class="${delta > 0 ? "up" : "down"}">${fmtSigned(delta)}</b></div>` : ""}`;
+      },
     });
   }
 
-  // ------------------------------------------------------------------ gameweek log
-  function renderColumnChips() {
-    $("ppColumnChips").innerHTML = `<span class="pp-chips-label">Columns</span>` + COLUMN_GROUPS.map((g) =>
-      `<button class="pp-chip ${state.columns.has(g.key) ? "active" : ""}" data-col="${g.key}" aria-pressed="${state.columns.has(g.key)}">${esc(g.label)}</button>`).join("");
-    $("ppColumnChips").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
-      const k = b.dataset.col;
-      if (state.columns.has(k)) state.columns.delete(k); else state.columns.add(k);
-      renderColumnChips();
-      renderLog(buildBuckets());
+  // ------------------------------------------------------------------ FotMob match-by-match
+  function fmMatches(buckets) {
+    return buckets.flatMap((b) => b.rows.filter((r) => r.fm && num(r.minutes) > 0).map((r) => ({ r, s: b.season })));
+  }
+
+  function renderFotmob(buckets) {
+    const catalog = state.profile.fotmob_catalog || [];
+    const matches = fmMatches(buckets);
+    const chart = $("ppFmChart"), grid = $("ppFmGrid");
+    if (!catalog.length || !matches.length) {
+      $("ppFmTitle").textContent = "FotMob match stats";
+      $("ppFmSub").textContent = "Premier League, match by match";
+      $("ppFmLegend").innerHTML = "";
+      chart.innerHTML = `<div class="pp-empty">${catalog.length ? "No FotMob match data for this period." : "FotMob match stats haven't been collected for this player yet."}</div>`;
+      grid.innerHTML = "";
+      return;
+    }
+    if (!catalog.some((c) => c.label === state.fmStat)) state.fmStat = catalog[0].label;
+    const label = state.fmStat;
+    const values = matches.map(({ r }) => (typeof r.fm[label] === "number" ? r.fm[label] : null));
+    const present = values.filter((v) => v != null);
+    const avg = present.length ? present.reduce((a, b) => a + b, 0) / present.length : 0;
+    $("ppFmTitle").textContent = label;
+    $("ppFmSub").textContent = `FotMob · Premier League, match by match · ${present.length} matches · average ${fmtFm(label, avg)}`;
+    const roll = rollingAvg(values.map((v) => v ?? avg));
+    const showAvg = values.length >= 6;
+    $("ppFmLegend").innerHTML = legend([{ cls: "sw-fm", label }, ...(showAvg ? [{ cls: "sw-avg", label: "4-match average" }] : [])]);
+    lineChart(chart, {
+      n: matches.length,
+      series: [{ values, cls: "pp-line-fm", dots: true, area: "pp-area-fm" }, ...(showAvg ? [{ values: roll, cls: "pp-line-avg" }] : [])],
+      seasonOf: (i) => matches[i].s,
+      xLabel: (i) => matches[i].r.round,
+      fmt: (v) => fmtFm(label, v),
+      zeroBase: !/rating/i.test(label),
+      minSpan: / %$/.test(label) ? 20 : /rating/i.test(label) ? 2 : 1,
+      ariaLabel: `${label} per match`,
+      tooltip: (i) => {
+        const { r, s } = matches[i];
+        return `<div class="pp-tt-head">${esc(s.label)} · GW${r.round}</div>
+          <div class="pp-tt-sub">vs ${oppText([r])}</div>
+          <div class="pp-tt-row"><span>${esc(label)}</span><b>${fmtFm(label, values[i])}</b></div>
+          <div class="pp-tt-row"><span>Minutes</span><b>${fmtInt(r.minutes)}</b></div>
+          <div class="pp-tt-row"><span>FPL points</span><b>${fmtInt(r.total_points)}</b></div>`;
+      },
+      onClick: (i) => openMatch(matches[i].s.slug, matches[i].r.fixture),
+    });
+
+    // small multiples for every FotMob stat
+    const groups = [];
+    catalog.forEach((c) => {
+      let g = groups.find((x) => x.name === c.group);
+      if (!g) { g = { name: c.group, items: [] }; groups.push(g); }
+      g.items.push(c.label);
+    });
+    grid.innerHTML = groups.map((g) => `
+      <div class="pp-mult-group">
+        <h3 class="pp-mult-title">${esc(g.name)}</h3>
+        <div class="pp-mult-grid">${g.items.map((lab) => sparkCard(lab, matches)).join("")}</div>
+      </div>`).join("");
+    grid.querySelectorAll(".pp-spark").forEach((card) => card.addEventListener("click", () => {
+      state.fmStat = card.dataset.label;
+      renderFotmob(buildBuckets());
+      $("ppFmCard").scrollIntoView({ behavior: "smooth", block: "start" });
     }));
   }
 
+  function sparkCard(label, matches) {
+    const vals = matches.map(({ r }) => (typeof r.fm[label] === "number" ? r.fm[label] : null));
+    const present = vals.filter((v) => v != null);
+    if (!present.length) return "";
+    const avg = present.reduce((a, b) => a + b, 0) / present.length;
+    const last = [...vals].reverse().find((v) => v != null);
+    const W = 240, H = 56, pad = 4;
+    let lo = Math.min(...present), hi = Math.max(...present);
+    if (!/rating/i.test(label)) lo = Math.min(0, lo);
+    if (hi === lo) hi = lo + 1;
+    const n = vals.length;
+    const x = (i) => (n > 1 ? pad + (i / (n - 1)) * (W - 2 * pad) : W / 2);
+    const y = (v) => pad + (1 - (v - lo) / (hi - lo)) * (H - 2 * pad);
+    let d = "";
+    vals.forEach((v, i) => {
+      if (v == null) return;
+      const brk = i === 0 || vals[i - 1] == null || matches[i - 1].s.slug !== matches[i].s.slug;
+      d += `${brk ? " M" : " L"}${x(i).toFixed(1)},${y(v).toFixed(1)}`;
+    });
+    const li = vals.lastIndexOf(last);
+    const active = label === state.fmStat;
+    return `<button class="pp-spark ${active ? "active" : ""}" data-label="${esc(label)}" aria-pressed="${active}">
+      <div class="pp-spark-head"><span class="pp-spark-label">${esc(label)}</span><span class="pp-spark-val">${fmtFm(label, avg)}<em>avg</em></span></div>
+      <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">
+        <line x1="${pad}" x2="${W - pad}" y1="${y(avg)}" y2="${y(avg)}" class="pp-spark-avg"/>
+        <path d="${d}" class="pp-spark-line" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <div class="pp-spark-foot"><span>Last ${fmtFm(label, last)}</span><span>High ${fmtFm(label, Math.max(...present))}</span></div>
+    </button>`;
+  }
+
+  // ------------------------------------------------------------------ match log
   function ptsClass(p) {
     if (p >= 10) return "pp-pts pp-pts-haul";
     if (p >= 5) return "pp-pts pp-pts-good";
     if (p >= 3) return "pp-pts pp-pts-ok";
     return "pp-pts pp-pts-low";
   }
+  function ratingClass(r) {
+    return r == null ? "" : r >= 8 ? "r-high" : r >= 7 ? "r-good" : r >= 6 ? "r-mid" : "r-low";
+  }
 
   function renderLog(buckets) {
-    const cols = COLUMN_GROUPS.filter((g) => state.columns.has(g.key)).flatMap((g) => g.cols);
+    const isGk = state.profile.player.position === "GKP";
+    const cols = [["minutes", "Min"], ["goals_scored", "G"], ["assists", "A"], ["clean_sheets", "CS"], ...(isGk ? [["saves", "Saves"]] : []), ["bonus", "Bonus"]];
     const multi = new Set(buckets.map((b) => b.season.slug)).size > 1;
-    const head = `<tr><th></th>${multi ? "<th>Season</th>" : ""}<th>GW</th><th class="pp-l">Opponent</th><th>Result</th><th>Pts</th>${cols.map((c) => `<th>${esc(c[1])}</th>`).join("")}</tr>`;
-    $("ppLogTable").querySelector("thead").innerHTML = head;
+    $("ppLogTable").querySelector("thead").innerHTML =
+      `<tr><th></th>${multi ? "<th>Season</th>" : ""}<th>GW</th><th class="pp-l">Opponent</th><th>Result</th><th>Pts</th>${cols.map((c) => `<th>${c[1]}</th>`).join("")}<th>Rating</th></tr>`;
 
     let rows = buckets.flatMap((b) => b.rows.map((r) => ({ r, s: b.season })));
-    if (state.sort === "points") rows.sort((a, b) => num(b.r.total_points) - num(a.r.total_points) || num(b.r.bps) - num(a.r.bps));
-    else rows.reverse(); // most recent first
+    if (state.sort === "points") rows.sort((a, b) => num(b.r.total_points) - num(a.r.total_points) || num(b.r.minutes) - num(a.r.minutes));
+    else rows.reverse();
 
-    const colspan = 5 + (multi ? 1 : 0) + cols.length;
-    const totalRows = rows.length;
+    const colspan = 6 + (multi ? 1 : 0) + cols.length;
     const visible = rows.filter((x, i) => i < state.logLimit || state.expanded.has(`${x.s.slug}:${x.r.fixture}`));
-    const html = visible.map(({ r, s }) => {
+    let html = visible.map(({ r, s }) => {
       const key = `${s.slug}:${r.fixture}`;
       const open = state.expanded.has(key);
       const dnp = num(r.minutes) === 0;
       const resCls = r.result === "W" ? "pp-res-w" : r.result === "L" ? "pp-res-l" : "pp-res-d";
-      let tr = `<tr class="pp-row ${open ? "open" : ""} ${dnp ? "pp-row-dnp" : ""}" data-key="${key}" data-slug="${s.slug}" data-fixture="${r.fixture}" tabindex="0">
+      let tr = `<tr class="pp-row ${open ? "open" : ""} ${dnp ? "pp-row-dnp" : ""}" data-key="${key}" tabindex="0">
         <td class="pp-caret">${open ? "▾" : "▸"}</td>
         ${multi ? `<td class="pp-muted">${esc(s.label)}</td>` : ""}
         <td>${r.round}</td>
         <td class="pp-l"><span class="pp-opp">${esc(r.opponent_short || "?")}</span> <span class="pp-ha">${r.was_home ? "H" : "A"}</span> <span class="pp-muted pp-date">${r.kickoff_time ? new Date(r.kickoff_time).toLocaleDateString(undefined, { day: "numeric", month: "short", year: multi ? "2-digit" : undefined }) : ""}</span></td>
         <td>${r.result ? `<span class="pp-res ${resCls}">${r.result}</span> ${esc(r.score || "")}` : "–"}</td>
         <td><span class="${ptsClass(num(r.total_points))}">${num(r.total_points)}</span></td>
-        ${cols.map((c) => { const v = r[c[0]]; const f = c[2] || fmtInt; return `<td class="${num(v) === 0 ? "pp-zero" : ""}">${f(v)}</td>`; }).join("")}
+        ${cols.map((c) => `<td class="${num(r[c[0]]) === 0 ? "pp-zero" : ""}">${fmtInt(r[c[0]])}</td>`).join("")}
+        <td>${typeof r.fm_rating === "number" ? `<span class="pp-rating ${ratingClass(r.fm_rating)}">${r.fm_rating.toFixed(1)}</span>` : `<span class="pp-zero">–</span>`}</td>
       </tr>`;
       if (open) tr += `<tr class="pp-detail-row"><td colspan="${colspan}">${detailHtml(r, s)}</td></tr>`;
       return tr;
     }).join("");
-    const more = totalRows > visible.length
-      ? `<tr class="pp-more-row"><td colspan="${colspan}"><button class="pp-chip" id="ppShowAll">Show all ${totalRows} matches</button></td></tr>` : "";
-    $("ppLogTable").querySelector("tbody").innerHTML = (html + more) || `<tr><td colspan="${colspan}" class="pp-empty">No matches in this period.</td></tr>`;
+    if (rows.length > visible.length) html += `<tr class="pp-more-row"><td colspan="${colspan}"><button class="pp-chip" id="ppShowAll">Show all ${rows.length} matches</button></td></tr>`;
+    $("ppLogTable").querySelector("tbody").innerHTML = html || `<tr><td colspan="${colspan}" class="pp-empty">No matches in this period.</td></tr>`;
+
     const showAll = $("ppShowAll");
     if (showAll) showAll.addEventListener("click", () => { state.logLimit = Infinity; renderLog(buckets); });
-
     $("ppLogTable").querySelectorAll("tr.pp-row").forEach((tr) => {
       const toggle = () => {
         const k = tr.dataset.key;
@@ -588,59 +637,67 @@
       tr.addEventListener("click", toggle);
       tr.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
     });
-    // lazy-load FotMob stats for open rows
+    // fetch FotMob stats on demand for open rows that weren't pre-collected
     state.expanded.forEach((k) => {
       const [slug, fixture] = k.split(":");
-      if (!state.matchCache[k]) loadMatch(slug, parseInt(fixture, 10), buckets);
+      const season = state.profile.seasons.find((s) => s.slug === slug);
+      const r = season && season.gameweeks.find((g) => String(g.fixture) === fixture);
+      if (r && !r.fm && num(r.minutes) > 0 && !(k in state.matchCache)) loadMatch(slug, parseInt(fixture, 10));
     });
-
     document.querySelectorAll("#ppSortSeg button").forEach((b) => b.classList.toggle("active", b.dataset.sort === state.sort));
   }
 
   function detailHtml(r, s) {
     const key = `${s.slug}:${r.fixture}`;
-    const fplItems = FPL_BREAKDOWN.filter(([k]) => num(r[k]) !== 0 || ["minutes", "price"].includes(k)).map(([k, label, f]) =>
-      `<div class="pp-kv"><span>${esc(label)}</span><b>${(f || fmtInt)(r[k])}</b></div>`).join("");
-    const m = state.matchCache[key];
-    let fm;
-    if (!m) fm = `<div class="pp-fm-loading"><div class="pp-spinner sm"></div> Fetching FotMob match stats…</div>`;
-    else if (m.error) fm = `<div class="pp-fm-note">${esc(m.error)}</div>`;
-    else fm = fotmobHtml(m);
     const home = r.was_home ? r.team_name : r.opponent_name, away = r.was_home ? r.opponent_name : r.team_name;
+    let fmLink = r.fm_match_id ? `https://www.fotmob.com/match/${r.fm_match_id}` : null;
+    let body;
+    if (num(r.minutes) === 0) {
+      body = `<div class="pp-fm-note">Did not play in this match.</div>`;
+    } else if (r.fm) {
+      body = fmGroupsHtml(r.fm);
+    } else {
+      const m = state.matchCache[key];
+      if (m === undefined || m === null) body = `<div class="pp-fm-loading"><div class="pp-spinner sm"></div> Fetching FotMob match stats…</div>`;
+      else if (m.error || !m.stats) body = `<div class="pp-fm-note">${esc(m.error || m.note || "No FotMob stats for this match.")}</div>`;
+      else {
+        body = fmGroupsHtml(null, m.stats.groups);
+      }
+      if (m && m.fotmob_url) fmLink = m.fotmob_url;
+    }
     return `<div class="pp-detail">
       <div class="pp-detail-head">
         <div><b>${esc(home)} ${r.score ? esc(r.score) : "v"} ${esc(away)}</b>
-          <span class="pp-muted"> · ${esc(s.label)} GW${r.round}${r.kickoff_time ? " · " + new Date(r.kickoff_time).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" }) : ""}</span></div>
-        ${m && m.fotmob_url ? `<a class="pp-fm-link" href="${esc(m.fotmob_url)}" target="_blank" rel="noopener">Open on FotMob ↗</a>` : ""}
+          <span class="pp-muted"> · ${esc(s.label)} GW${r.round}${r.kickoff_time ? " · " + new Date(r.kickoff_time).toLocaleDateString(undefined, { dateStyle: "medium" }) : ""}</span>
+          <span class="${ptsClass(num(r.total_points))} pp-detail-pts">${num(r.total_points)} pts</span></div>
+        ${fmLink ? `<a class="pp-fm-link" href="${esc(fmLink)}" target="_blank" rel="noopener">Open on FotMob ↗</a>` : ""}
       </div>
-      <div class="pp-detail-grid">
-        <div class="pp-detail-col">
-          <h4>FPL breakdown <span class="${ptsClass(num(r.total_points))}">${num(r.total_points)} pts</span></h4>
-          <div class="pp-kv-grid">${fplItems}</div>
-        </div>
-        <div class="pp-detail-col pp-detail-fm">${fm}</div>
-      </div>
+      ${body}
     </div>`;
   }
 
-  function fotmobHtml(m) {
-    if (!m.stats) return `<h4>FotMob match stats</h4><div class="pp-fm-note">${esc(m.note || "No FotMob stats for this match.")}</div>`;
-    const st = m.stats;
-    const rating = st.rating != null ? parseFloat(st.rating) : null;
-    const rCls = rating == null ? "" : rating >= 8 ? "r-high" : rating >= 7 ? "r-good" : rating >= 6 ? "r-mid" : "r-low";
-    const groups = (st.groups || []).map((g) => `
-      <div class="pp-fm-group">
-        <h5>${esc(g.title)}</h5>
+  /** FotMob stats grouped as in the catalog; either from pre-collected values or an on-demand payload. */
+  function fmGroupsHtml(fm, rawGroups) {
+    let groups;
+    if (fm) {
+      const catalog = state.profile.fotmob_catalog || [];
+      groups = [];
+      catalog.forEach((c) => {
+        if (fm[c.label] == null || / %$/.test(c.label)) return;
+        let g = groups.find((x) => x.title === c.group);
+        if (!g) { g = { title: c.group, stats: [] }; groups.push(g); }
+        const pct = fm[`${c.label} %`];
+        g.stats.push({ label: c.label, display: fmtFm(c.label, fm[c.label]) + (pct != null ? ` (${Math.round(pct)}%)` : "") });
+      });
+    } else groups = rawGroups || [];
+    if (!groups.length) return `<div class="pp-fm-note">No FotMob stats for this match.</div>`;
+    return `<div class="pp-fm-groups">${groups.map((g) => `
+      <div class="pp-fm-group"><h5>${esc(g.title)}</h5>
         ${g.stats.map((it) => `<div class="pp-kv"><span>${esc(it.label)}</span><b>${esc(it.display)}</b></div>`).join("")}
-      </div>`).join("");
-    const shots = (st.shots || []).length
-      ? `<div class="pp-fm-shots">${st.shots.map((s) => `<span class="pp-shot ${s.eventType === "Goal" ? "goal" : s.isOnTarget ? "ontarget" : ""}">${esc(s.min)}' ${esc(s.eventType === "Goal" ? "Goal" : s.isOnTarget ? "On target" : "Off target")} · xG ${s.xg != null ? fmt2(s.xg) : "–"}</span>`).join("")}</div>` : "";
-    return `<h4>FotMob match stats ${rating != null ? `<span class="pp-rating ${rCls}">${rating.toFixed(1)}</span>` : ""}</h4>
-      ${shots}
-      <div class="pp-fm-groups">${groups}</div>`;
+      </div>`).join("")}</div>`;
   }
 
-  async function loadMatch(slug, fixture, buckets) {
+  async function loadMatch(slug, fixture) {
     const key = `${slug}:${fixture}`;
     state.matchCache[key] = null;
     try {
@@ -648,10 +705,9 @@
       const data = await res.json();
       state.matchCache[key] = data.success ? data : { error: data.error || "FotMob stats unavailable." };
     } catch (e) {
-      state.matchCache[key] = { error: "Couldn't reach the server for FotMob stats." };
+      state.matchCache[key] = { error: "Couldn't reach FotMob right now." };
     }
     if (state.expanded.has(key)) {
-      // re-render only the detail row
       const row = document.querySelector(`tr[data-key="${key}"]`);
       const detail = row && row.nextElementSibling;
       const season = state.profile.seasons.find((s) => s.slug === slug);
@@ -663,19 +719,17 @@
   // ------------------------------------------------------------------ season table
   function renderSeasonTable() {
     const seasons = state.profile.seasons.filter((s) => s.gameweeks.length);
-    const maxPts = Math.max(1, ...seasons.map((s) => s.totals.total_points || 0));
-    const head = `<thead><tr><th class="pp-l">Season</th><th>Team</th><th class="pp-l">Points</th><th>Apps</th><th>Mins</th><th>G</th><th>A</th><th>CS</th><th>Bonus</th><th>xG</th><th>xA</th><th>Pts/90</th><th>Returns</th><th>Start £</th><th>End £</th><th>Δ £</th><th>Pts/£m</th></tr></thead>`;
+    const head = `<thead><tr><th class="pp-l">Season</th><th>Team</th><th>Points</th><th>Apps</th><th>Mins</th><th>Goals</th><th>Assists</th><th>Clean sheets</th><th>Bonus</th><th>Start price</th><th>End price</th><th>Change</th></tr></thead>`;
     const body = seasons.map((s) => {
       const t = s.totals;
       const ch = t.price_change || 0;
       return `<tr class="pp-season-row" data-slug="${s.slug}" tabindex="0">
         <td class="pp-l"><b>${esc(s.label)}</b>${s.is_current ? ' <span class="pp-live">LIVE</span>' : ""}</td>
         <td>${esc(s.team_short || "")}</td>
-        <td class="pp-l"><div class="pp-inline-bar"><span style="width:${(t.total_points / maxPts) * 100}%"></span><b>${fmtInt(t.total_points)}</b></div></td>
+        <td><b>${fmtInt(t.total_points)}</b></td>
         <td>${t.appearances}</td><td>${fmtInt(t.minutes)}</td><td>${t.goals_scored}</td><td>${t.assists}</td><td>${t.clean_sheets}</td><td>${t.bonus}</td>
-        <td>${fmt2(t.expected_goals)}</td><td>${fmt2(t.expected_assists)}</td><td>${fmt2(t.points_per_90)}</td><td>${t.return_rate}%</td>
         <td>${fmtPrice(t.start_price)}</td><td>${fmtPrice(t.end_price)}</td>
-        <td class="${ch > 0 ? "up" : ch < 0 ? "down" : ""}">${fmtSigned(ch)}</td><td>${t.points_per_million != null ? fmt1(t.points_per_million) : "–"}</td>
+        <td class="${ch > 0 ? "up" : ch < 0 ? "down" : ""}">${fmtSigned(ch)}</td>
       </tr>`;
     }).join("");
     $("ppSeasonTable").innerHTML = head + `<tbody>${body}</tbody>`;
@@ -684,8 +738,8 @@
       state.timeline = s.is_current ? "current" : `season:${s.slug}`;
       state.expanded.clear();
       state.logLimit = 20;
-      renderTimelineBar(); renderPeriod();
-      window.scrollTo({ top: $("ppTimeline").getBoundingClientRect().top + window.scrollY - 80, behavior: "smooth" });
+      renderTimelineBar(); renderPeriod(); renderCharts();
+      window.scrollTo({ top: $("ppTimeline").getBoundingClientRect().top + window.scrollY - 90, behavior: "smooth" });
     }));
   }
 
@@ -745,13 +799,10 @@
   // ------------------------------------------------------------------ init
   document.addEventListener("DOMContentLoaded", () => {
     initSearch();
-    $("ppRollingToggle").addEventListener("change", (e) => { state.rolling = e.target.checked; renderMetricChart(buildBuckets()); });
+    loadGameweek();
     document.querySelectorAll("#ppSortSeg button").forEach((b) => b.addEventListener("click", () => { state.sort = b.dataset.sort; renderLog(buildBuckets()); }));
     let rt;
-    window.addEventListener("resize", () => {
-      clearTimeout(rt);
-      rt = setTimeout(() => { if (state.profile) { const b = buildBuckets(); renderMetricChart(b); renderPriceChart(b, periodTotals(b)); } }, 150);
-    });
+    window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(renderCharts, 150); });
     window.addEventListener("popstate", () => { const id = playerIdFromUrl(); if (id) load(id); });
     const id = playerIdFromUrl();
     if (!id) {

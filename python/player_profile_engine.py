@@ -123,6 +123,8 @@ class PlayerProfileEngine:
         self._current_cache: Dict[int, Tuple[float, Dict[str, Any]]] = {}
         self._fm_fixtures: Dict[str, Tuple[float, List[Dict[str, Any]]]] = {}
         self._fm_match_cache: Dict[str, Dict[str, Any]] = {}
+        self._fm_stores: Dict[str, Tuple[float, Dict[str, Any]]] = {}
+        self._harvest_lock = threading.Lock()
         os.makedirs(ARCHIVE_DIR, exist_ok=True)
         os.makedirs(FOTMOB_MATCH_DIR, exist_ok=True)
 
@@ -369,6 +371,10 @@ class PlayerProfileEngine:
         cur_teams = {str(t["id"]): {"name": t.get("name"), "short": t.get("short_name")} for t in boot.get("teams") or []}
 
         own_cur = cur_teams.get(str(el.get("team") or player.get("team_id") or ""), {})
+        fm_id = str(player.get("fotmob_id") or "")
+        name_keys = {_norm(f"{el.get('first_name', '')} {el.get('second_name', '')}"), _norm(el.get("web_name")),
+                     _norm(player.get("full_name"))} - {""}
+        surname = _norm(el.get("second_name"))
         pos_map = {1: "GKP", 2: "DEF", 3: "MID", 4: "FWD"}
         seasons: List[Dict[str, Any]] = []
         cur_rows, source = self._current_history(element_id, code)
@@ -396,6 +402,13 @@ class PlayerProfileEngine:
                 "team_short": team.get("short"), "team_name": team.get("name"), "position": p.get("position"),
                 "gameweeks": rows, "totals": self._totals(rows),
             })
+
+        catalog_used: Dict[str, str] = {}
+        for s in seasons:
+            for label, group in self._attach_fotmob(s["gameweeks"], s["slug"], fm_id, name_keys, surname).items():
+                catalog_used.setdefault(label, group)
+            s["fotmob_matches"] = sum(1 for r in s["gameweeks"] if r.get("fm"))
+        catalog = self._ordered_catalog(catalog_used)
 
         photo_code = (el.get("photo") or "").replace(".jpg", "").replace(".png", "") or (code or "")
         if photo_code and not photo_code.startswith("p"):
@@ -428,9 +441,306 @@ class PlayerProfileEngine:
             "squad_number": el.get("squad_number"),
         })
         return {"player": bio, "seasons": seasons, "current_season": cur_slug, "past_seasons": past_slugs,
+                "fotmob_catalog": catalog, "percentiles": self.percentiles(element_id),
                 "generated_at": datetime.now(timezone.utc).isoformat()}
 
-    # ------------------------------------------------------------------ FotMob per-match stats
+    # ------------------------------------------------------------------ percentiles
+    def percentiles(self, element_id: int) -> Dict[str, Any]:
+        """Current-season percentile ranks against players in the same position."""
+        els = self._bootstrap().get("elements") or []
+        me = next((e for e in els if e.get("id") == element_id), None)
+        if not me:
+            return {"metrics": []}
+        etype = me.get("element_type")
+        pos = {1: "GKP", 2: "DEF", 3: "MID", 4: "FWD"}.get(etype, "")
+        pool = [e for e in els if e.get("element_type") == etype]
+        max_min = max([int(e.get("minutes") or 0) for e in pool] or [0])
+        threshold = max(90, int(max_min * 0.2))
+        qualified = [e for e in pool if int(e.get("minutes") or 0) >= threshold]
+        if me not in qualified:
+            qualified.append(me)
+        players = getattr(self.engine, "players_by_id", {}) or {}
+
+        def f(key):
+            return lambda e: float(e.get(key) or 0)
+
+        def fm_rating(e):
+            r = (players.get(e.get("id")) or {}).get("fotmob_rating")
+            return float(r) if r and float(r) > 0 else None
+
+        def ppm(e):
+            cost = (e.get("now_cost") or 0) / 10
+            return float(e.get("total_points") or 0) / cost if cost else None
+
+        specific = {
+            "GKP": [("saves_per_90", "Saves per 90", f("saves_per_90"), 2), ("clean_sheets_per_90", "Clean sheets per 90", f("clean_sheets_per_90"), 2)],
+            "DEF": [("clean_sheets_per_90", "Clean sheets per 90", f("clean_sheets_per_90"), 2), ("defensive_contribution_per_90", "Def. contribution per 90", f("defensive_contribution_per_90"), 1)],
+            "MID": [("xgi_90", "xGI per 90", f("expected_goal_involvements_per_90"), 2), ("defensive_contribution_per_90", "Def. contribution per 90", f("defensive_contribution_per_90"), 1)],
+            "FWD": [("xg_90", "xG per 90", f("expected_goals_per_90"), 2), ("xgi_90", "xGI per 90", f("expected_goal_involvements_per_90"), 2)],
+        }.get(pos, [])
+        metrics_def = [
+            ("total_points", "Total points", f("total_points"), 0),
+            ("points_per_game", "Points per match", f("points_per_game"), 1),
+            ("form", "Form", f("form"), 1),
+            *specific,
+            ("fotmob_rating", "FotMob rating", fm_rating, 2),
+            ("points_per_million", "Points per £m", ppm, 1),
+            ("selected_by_percent", "Selected by", f("selected_by_percent"), 1),
+        ]
+        out = []
+        for key, label, getter, dp in metrics_def:
+            v = getter(me)
+            if v is None:
+                continue
+            vals = [x for x in (getter(e) for e in qualified) if x is not None]
+            if len(vals) < 5:
+                continue
+            below = sum(1 for x in vals if x < v)
+            equal = sum(1 for x in vals if x == v)
+            pct = round((below + 0.5 * equal) / len(vals) * 100)
+            rank = 1 + sum(1 for x in vals if x > v)
+            out.append({"key": key, "label": label, "value": round(v, dp), "decimals": dp,
+                        "percentile": max(0, min(100, pct)), "rank": rank, "of": len(vals)})
+        return {"position": pos, "min_minutes": threshold, "pool_size": len(qualified), "metrics": out}
+
+    # ------------------------------------------------------------------ FotMob season-wide per-match store
+    def _fm_store_path(self, slug: str) -> str:
+        return os.path.join(FOTMOB_MATCH_DIR, f"season_{slug}.json")
+
+    def load_fm_store(self, slug: str) -> Optional[Dict[str, Any]]:
+        path = self._fm_store_path(slug)
+        if not os.path.exists(path):
+            return None
+        mtime = os.path.getmtime(path)
+        cached = self._fm_stores.get(slug)
+        if cached and cached[0] == mtime:
+            return cached[1]
+        try:
+            with open(path, "r", encoding="utf-8") as fh:
+                store = json.load(fh)
+        except Exception as e:
+            logger.warning(f"FotMob store read error {slug}: {e}")
+            return cached[1] if cached else None
+        index: Dict[Tuple[str, str], List[Tuple[Optional[datetime], str]]] = {}
+        for mid, m in (store.get("matches") or {}).items():
+            try:
+                dt = datetime.fromisoformat(str(m.get("utc")).replace("Z", "+00:00")) if m.get("utc") else None
+            except ValueError:
+                dt = None
+            index.setdefault((canon_team(m.get("home") or ""), canon_team(m.get("away") or "")), []).append((dt, mid))
+        view = {"stats": store.get("stats") or [], "matches": store.get("matches") or {}, "index": index}
+        self._fm_stores[slug] = (mtime, view)
+        return view
+
+    def _attach_fotmob(self, rows: List[Dict[str, Any]], slug: str, fm_id: str, name_keys: set, surname: str) -> Dict[str, str]:
+        store = self.load_fm_store(slug)
+        used: Dict[str, str] = {}
+        if not store:
+            return used
+        labels = store["stats"]
+        for r in rows:
+            if not r.get("team_name") or not r.get("opponent_name"):
+                continue
+            home, away = (r["team_name"], r["opponent_name"]) if r.get("was_home") else (r["opponent_name"], r["team_name"])
+            cands = store["index"].get((canon_team(home), canon_team(away))) or []
+            if not cands:
+                continue
+            mid = cands[0][1]
+            if len(cands) > 1 and r.get("kickoff_time"):
+                try:
+                    ko = datetime.fromisoformat(r["kickoff_time"].replace("Z", "+00:00"))
+                    mid = min(cands, key=lambda c: abs((c[0] - ko).total_seconds()) if c[0] else 1e12)[1]
+                except ValueError:
+                    pass
+            m = store["matches"].get(mid) or {}
+            r["fm_match_id"] = mid
+            players = m.get("players") or {}
+            pe = players.get(fm_id) if fm_id else None
+            if not pe:
+                pe = self._match_player_by_name(players, m, bool(r.get("was_home")), name_keys, surname)
+            if not pe:
+                continue
+            vals = {}
+            for i, v in (pe.get("v") or {}).items():
+                try:
+                    label, group = labels[int(i)]
+                except (IndexError, ValueError):
+                    continue
+                vals[label] = v
+                used.setdefault(label, group)
+            r["fm"] = vals
+            r["fm_rating"] = vals.get("FotMob rating")
+        return used
+
+    @staticmethod
+    def _match_player_by_name(players: Dict[str, Any], match: Dict[str, Any], was_home: bool, name_keys: set, surname: str) -> Optional[Dict[str, Any]]:
+        """FotMob and FPL spell names differently (e.g. 'David Raya' vs 'David Raya Martín'): match on name tokens,
+        preferring players from the player's own side of the fixture."""
+        own_id = match.get("home_id") if was_home else match.get("away_id")
+        cands = [p for p in players.values() if own_id is None or str(p.get("t")) == str(own_id)] or list(players.values())
+        fpl_tokens = set()
+        for k in name_keys:
+            fpl_tokens.update(k.split())
+        best, best_score = None, 0
+        for p in cands:
+            n = _norm(p.get("n"))
+            if not n:
+                continue
+            toks = set(n.split())
+            if n in name_keys:
+                return p
+            score = 0
+            if toks and toks <= fpl_tokens:
+                score = 3
+            elif surname and any(t in toks for t in surname.split() if len(t) > 2):
+                score = 2
+            elif any(k in toks for k in name_keys if " " not in k and len(k) > 3):
+                score = 1
+            if score > best_score:
+                best, best_score = p, score
+        return best if best_score >= 2 or (best_score == 1 and own_id is not None) else None
+
+    @staticmethod
+    def _ordered_catalog(used: Dict[str, str]) -> List[Dict[str, str]]:
+        group_order = ["Top stats", "Attack", "Defense", "Defence", "Duels", "Goalkeeping"]
+        items = list(used.items())
+        items.sort(key=lambda kv: group_order.index(kv[1]) if kv[1] in group_order else len(group_order))
+        return [{"label": k, "group": "Defence" if g == "Defense" else (g or "Other")} for k, g in items]
+
+    @staticmethod
+    def extract_match_entry(raw: Dict[str, Any], fixture: Dict[str, Any], label_index: Dict[str, int], stats_list: List[List[str]]) -> Optional[Dict[str, Any]]:
+        """Compacts a FotMob matchDetails payload into {meta, players:{pid:{n,t,v:{statIdx:value}}}}."""
+        content = (raw or {}).get("content") or {}
+        player_stats = content.get("playerStats") or {}
+        if isinstance(player_stats, list):
+            player_stats = {str(p.get("id")): p for p in player_stats if isinstance(p, dict)}
+        if not isinstance(player_stats, dict) or not player_stats:
+            return None
+
+        def idx(label: str, group: str) -> int:
+            if label not in label_index:
+                label_index[label] = len(stats_list)
+                stats_list.append([label, group])
+            return label_index[label]
+
+        players = {}
+        for pid, p in player_stats.items():
+            if not isinstance(p, dict):
+                continue
+            vals: Dict[str, Any] = {}
+            for g in p.get("stats") or []:
+                group = g.get("title") or ""
+                stats = g.get("stats") or {}
+                iterable = stats.items() if isinstance(stats, dict) else [(x.get("title"), x) for x in stats if isinstance(x, dict)]
+                for label, sdef in iterable:
+                    if not label or not isinstance(sdef, dict):
+                        continue
+                    st = sdef.get("stat") or {}
+                    v = st.get("value")
+                    if isinstance(v, bool) or not isinstance(v, (int, float)):
+                        continue
+                    k = str(idx(label, group))
+                    if k not in vals:
+                        vals[k] = round(v, 2) if isinstance(v, float) else v
+                    tot = st.get("total")
+                    if st.get("type") == "fractionWithPercentage" and isinstance(tot, (int, float)) and tot > 0:
+                        kp = str(idx(f"{label} %", group))
+                        vals.setdefault(kp, round(v / tot * 100, 1))
+            if vals:
+                players[str(pid)] = {"n": p.get("name"), "t": p.get("teamId"), "v": vals}
+        if not players:
+            return None
+        return {"utc": fixture.get("utc"), "home": fixture.get("home"), "away": fixture.get("away"),
+                "home_id": fixture.get("home_id"), "away_id": fixture.get("away_id"),
+                "score": fixture.get("score"), "players": players}
+
+    def harvest_fotmob_season(self, slug: str, limit: Optional[int] = None, concurrency: int = 6) -> int:
+        """Fetches FotMob matchDetails for every finished PL match of a season not yet in the store."""
+        if not self._harvest_lock.acquire(blocking=False):
+            return 0
+        try:
+            cur_slug, _ = self.season_slugs()
+            fixtures = self._fotmob_fixtures(slug, force=(slug == cur_slug))
+            path = self._fm_store_path(slug)
+            store = {"season": slug, "stats": [], "matches": {}}
+            if os.path.exists(path):
+                try:
+                    with open(path, "r", encoding="utf-8") as fh:
+                        store = json.load(fh)
+                except Exception:
+                    pass
+            todo = [fx for fx in fixtures if fx.get("finished") and fx.get("id") and str(fx["id"]) not in store["matches"]]
+            if limit:
+                todo = todo[:limit]
+            if not todo:
+                return 0
+            logger.info(f"[FotMob harvest] {slug}: fetching {len(todo)} matches...")
+            label_index = {lab: i for i, (lab, _g) in enumerate(store["stats"])}
+            added = 0
+
+            def save():
+                store["updated_at"] = time.time()
+                tmp = path + ".tmp"
+                with open(tmp, "w", encoding="utf-8") as fh:
+                    json.dump(store, fh, separators=(",", ":"))
+                os.replace(tmp, path)
+
+            async def run():
+                nonlocal added
+                from fotmob import FotMob
+                fm = FotMob()
+                sem = asyncio.Semaphore(concurrency)
+
+                async def one(fx):
+                    nonlocal added
+                    async with sem:
+                        try:
+                            raw = await fm.get_match_details(int(fx["id"]))
+                        except Exception as e:
+                            logger.info(f"[FotMob harvest] match {fx['id']} failed: {e}")
+                            return
+                        entry = self.extract_match_entry(raw, fx, label_index, store["stats"])
+                        if entry:
+                            store["matches"][str(fx["id"])] = entry
+                            added += 1
+                            if added % 40 == 0:
+                                save()
+                try:
+                    await asyncio.gather(*[one(fx) for fx in todo])
+                finally:
+                    try:
+                        await fm.close()
+                    except Exception:
+                        pass
+
+            asyncio.run(run())
+            if added:
+                save()
+            logger.info(f"[FotMob harvest] {slug}: stored {added} new matches ({len(store['matches'])} total).")
+            return added
+        except Exception as e:
+            logger.warning(f"[FotMob harvest] {slug} failed: {e}")
+            return 0
+        finally:
+            self._harvest_lock.release()
+
+    def harvest_all(self):
+        cur, past = self.season_slugs()
+        for s in [cur] + past:
+            self.harvest_fotmob_season(s)
+
+    def start_background_harvest(self, interval: int = 6 * 3600, initial_delay: int = 90):
+        def loop():
+            time.sleep(initial_delay)
+            while True:
+                try:
+                    self.harvest_all()
+                except Exception as e:
+                    logger.warning(f"[FotMob harvest] loop error: {e}")
+                time.sleep(interval)
+        threading.Thread(target=loop, daemon=True, name="FotMobMatchHarvest").start()
+
+    # ------------------------------------------------------------------ FotMob per-match stats (single fixture, on demand)
     def _run_async(self, coro_factory):
         result: Dict[str, Any] = {}
 
@@ -473,9 +783,9 @@ class PlayerProfileEngine:
                     return v["allMatches"]
         return []
 
-    def _fotmob_fixtures(self, slug: str) -> List[Dict[str, Any]]:
+    def _fotmob_fixtures(self, slug: str, force: bool = False) -> List[Dict[str, Any]]:
         cur_slug, _ = self.season_slugs()
-        ttl = 3 * 3600 if slug == cur_slug else 30 * 86400
+        ttl = 0 if force else (3 * 3600 if slug == cur_slug else 30 * 86400)
         cached = self._fm_fixtures.get(slug)
         if cached and time.time() - cached[0] < ttl:
             return cached[1]
@@ -716,9 +1026,16 @@ def get_profile_engine(engine: Any) -> PlayerProfileEngine:
 
 
 if __name__ == "__main__":
-    # Pre-build past-season archives:  python python/player_profile_engine.py
+    # python python/player_profile_engine.py            -> rebuild FPL gameweek archives
+    # python python/player_profile_engine.py --fotmob   -> harvest FotMob per-match player stats (incremental)
+    import sys
     logging.basicConfig(level=logging.INFO)
     ppe = PlayerProfileEngine(engine=None)
     cur, past = ppe.season_slugs()
-    for s in past + [cur]:
-        ppe.get_archive(s, max_age=0 if s == cur else None)
+    if "--fotmob" in sys.argv:
+        for s in [cur] + past:
+            n = ppe.harvest_fotmob_season(s)
+            print(f"{s}: +{n} matches")
+    else:
+        for s in past + [cur]:
+            ppe.get_archive(s, max_age=0 if s == cur else None)

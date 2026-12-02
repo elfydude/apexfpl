@@ -52,6 +52,12 @@ jobs:
           echo "🚀 Executing automated Gameweek Data Renewal Pipeline..."
           python python/gameweek_pipeline.py --run
 
+      - name: Harvest FotMob Per-Match Player Stats (Player Profiles)
+        continue-on-error: true
+        run: |
+          echo "📈 Collecting FotMob match-by-match player stats for profile pages..."
+          python python/player_profile_engine.py --fotmob
+
       - name: Verify Updated Cache Data
         run: |
           echo "📊 Pipeline Status Summary:"

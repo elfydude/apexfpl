@@ -5,29 +5,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Player Profile | Apex FPL</title>
-  <meta name="description" content="Gameweek-by-gameweek FPL points, stats, FotMob match data and price history for every Premier League player.">
+  <meta name="description" content="Gameweek-by-gameweek FPL points, FotMob match stats, percentile ranks and price history for every Premier League player.">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20261009_c3">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css?v=20261202_v29">
-  <link rel="stylesheet" href="/player.css?v=20261202_v1">
+  <link rel="stylesheet" href="/player.css?v=20261202_v2">
 </head>
 
 <body class="dark-theme pp-page">
-  <header class="pp-nav">
-    <a class="pp-brand" href="/">APEX <span class="accent-text">FPL</span></a>
-    <div class="pp-search">
-      <input type="search" id="ppSearch" placeholder="Search any player…" autocomplete="off" aria-label="Search players">
-      <div class="pp-search-results hidden" id="ppSearchResults" role="listbox"></div>
+  <!-- Top Navigation (mirrors the main dashboard header) -->
+  <header class="navbar pp-navbar">
+    <div class="nav-brand">
+      <a class="brand-text-wrap pp-brand-link" href="/">
+        <h1 class="brand-title">APEX <span class="accent-text">FPL</span></h1>
+        <p class="brand-subtitle">Real-Time Expected Points & Transfer Strategy</p>
+      </a>
+      <div class="gw-badge-pill" title="Current / Upcoming Target Gameweek">
+        <span class="dot-live"></span>
+        <span id="navGwText">Gameweek</span>
+      </div>
     </div>
-    <a class="pp-back" href="/">← Dashboard</a>
+
+    <nav class="nav-tabs-center">
+      <a class="nav-view-btn" href="/#pitchView"><span class="icon">🏟️</span> Pitch & Lineup</a>
+      <a class="nav-view-btn" href="/#transfersMarketView"><span class="icon">👥</span> Player Pool</a>
+      <a class="nav-view-btn" href="/#compareView"><span class="icon">⚖️</span> Compare Players</a>
+      <a class="nav-view-btn" href="/#multiGwView"><span class="icon">📈</span> Multi-GW Strategy</a>
+    </nav>
+
+    <div class="nav-actions">
+      <div class="pp-search">
+        <input type="search" id="ppSearch" class="input-id" placeholder="Search any player…" autocomplete="off" aria-label="Search players">
+        <div class="pp-search-results hidden" id="ppSearchResults" role="listbox"></div>
+      </div>
+    </div>
   </header>
 
   <main class="pp-wrap" id="ppMain">
     <div class="pp-loading" id="ppLoading">
       <div class="pp-spinner"></div>
-      <p>Loading player portfolio…</p>
+      <p>Loading player profile…</p>
     </div>
 
     <div class="pp-error hidden" id="ppError"></div>
@@ -46,6 +65,17 @@
         <div class="pp-hero-kpis" id="ppHeroKpis"></div>
       </section>
 
+      <!-- Percentile KPIs -->
+      <section class="pp-card">
+        <div class="pp-card-head">
+          <div>
+            <h2 class="pp-card-title">Percentile rank</h2>
+            <p class="pp-card-sub" id="ppPctSub"></p>
+          </div>
+        </div>
+        <div class="pp-pct-grid" id="ppPctGrid"></div>
+      </section>
+
       <!-- Timeline selector -->
       <section class="pp-timeline-bar">
         <div class="pp-seg" id="ppTimeline" role="tablist" aria-label="Timeline"></div>
@@ -55,20 +85,20 @@
       <!-- Period summary -->
       <section class="pp-summary" id="ppSummary"></section>
 
-      <!-- Points / stat chart -->
+      <!-- FPL performance -->
       <section class="pp-card">
         <div class="pp-card-head">
           <div>
             <h2 class="pp-card-title" id="ppMetricTitle">Points by gameweek</h2>
             <p class="pp-card-sub" id="ppMetricSub"></p>
           </div>
-          <label class="pp-check"><input type="checkbox" id="ppRollingToggle" checked> 4-GW average</label>
+          <div class="pp-legend" id="ppMetricLegend"></div>
         </div>
         <div class="pp-chips" id="ppMetricChips" role="group" aria-label="Choose stat"></div>
         <div class="pp-chart" id="ppMetricChart"></div>
       </section>
 
-      <!-- Price chart -->
+      <!-- Price -->
       <section class="pp-card">
         <div class="pp-card-head">
           <div>
@@ -80,19 +110,31 @@
         <div class="pp-chart" id="ppPriceChart"></div>
       </section>
 
-      <!-- Gameweek log -->
+      <!-- FotMob match-by-match -->
+      <section class="pp-card" id="ppFmCard">
+        <div class="pp-card-head">
+          <div>
+            <h2 class="pp-card-title" id="ppFmTitle">FotMob match stats</h2>
+            <p class="pp-card-sub" id="ppFmSub">Premier League, match by match</p>
+          </div>
+          <div class="pp-legend" id="ppFmLegend"></div>
+        </div>
+        <div class="pp-chart" id="ppFmChart"></div>
+        <div class="pp-multiples" id="ppFmGrid"></div>
+      </section>
+
+      <!-- Match log -->
       <section class="pp-card">
         <div class="pp-card-head">
           <div>
-            <h2 class="pp-card-title">Gameweek log</h2>
-            <p class="pp-card-sub">Click a match to see the FPL breakdown and full FotMob match stats.</p>
+            <h2 class="pp-card-title">Match log</h2>
+            <p class="pp-card-sub">Click a match for its full FotMob stats.</p>
           </div>
           <div class="pp-seg pp-seg-sm" id="ppSortSeg">
             <button data-sort="gw" class="active">By gameweek</button>
             <button data-sort="points">By points</button>
           </div>
         </div>
-        <div class="pp-chips pp-chips-cols" id="ppColumnChips" role="group" aria-label="Toggle stat columns"></div>
         <div class="pp-table-wrap">
           <table class="pp-table" id="ppLogTable">
             <thead></thead>
@@ -106,20 +148,17 @@
         <div class="pp-card-head">
           <div>
             <h2 class="pp-card-title">Season by season</h2>
-            <p class="pp-card-sub">Totals for this season and the previous three.</p>
           </div>
         </div>
         <div class="pp-table-wrap">
           <table class="pp-table pp-season-table" id="ppSeasonTable"></table>
         </div>
       </section>
-
-      <p class="pp-footnote" id="ppFootnote"></p>
     </div>
   </main>
 
   <div class="pp-tooltip hidden" id="ppTooltip" role="tooltip"></div>
-  <script src="/player.js?v=20261202_v1"></script>
+  <script src="/player.js?v=20261202_v2"></script>
 </body>
 
 </html>
