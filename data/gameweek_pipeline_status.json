@@ -1,26 +1,14 @@
 {
   "enabled": true,
   "is_running": false,
-  "last_run_timestamp": "2026-12-09T07:21:31.705695+00:00",
+  "last_run_timestamp": "2026-12-09T14:07:25.513288+00:00",
   "last_run_status": "SUCCESS",
   "last_completed_gw": 14,
   "target_next_gw": 15,
   "check_interval_seconds": 300,
   "last_check_timestamp": "2026-11-06T10:22:27.717114+00:00",
-  "total_runs_count": 49,
+  "total_runs_count": 50,
   "recent_runs": [
-    {
-      "timestamp": "2026-11-25T05:10:00.136118+00:00",
-      "duration_seconds": 587.3,
-      "trigger_source": "cli_manual",
-      "completed_gameweek": 11,
-      "target_gameweek": 12,
-      "players_count": 674,
-      "matches_scanned": 110,
-      "shots_recorded": 3032,
-      "injuries_tracked": 62,
-      "status": "SUCCESS"
-    },
     {
       "timestamp": "2026-11-25T10:47:16.646665+00:00",
       "duration_seconds": 588.5,
@@ -248,21 +236,21 @@
       "shots_recorded": 0,
       "injuries_tracked": 0,
       "status": "SUCCESS"
+    },
+    {
+      "timestamp": "2026-12-09T14:07:25.513288+00:00",
+      "duration_seconds": 46.8,
+      "trigger_source": "cli_manual",
+      "completed_gameweek": 14,
+      "target_gameweek": 15,
+      "players_count": 679,
+      "matches_scanned": 0,
+      "shots_recorded": 0,
+      "injuries_tracked": 0,
+      "status": "SUCCESS"
     }
   ],
   "logs": [
-    "[2026-12-02 23:44:41 UTC] Step 2.6 Complete: Cached 120 finished matches and 463 player timeline logs.",
-    "[2026-12-02 23:44:41 UTC] Step 3/4: Unifying catalog & recalculating Bayesian credibility xP models...",
-    "[2026-12-02 23:44:41 UTC] Step 3 Complete: Unified 677 players with renewed stats and xP rankings.",
-    "[2026-12-02 23:44:41 UTC] === PIPELINE COMPLETED SUCCESSFULLY in 48.6s ===",
-    "[2026-12-04 02:47:32 UTC] === PIPELINE STARTED (Trigger: cli_manual) ===",
-    "[2026-12-04 02:47:33 UTC] Step 1/4: Ingesting official Premier League bootstrap-static & fixtures...",
-    "[2026-12-04 02:47:33 UTC] Step 1 Complete: FPL data synchronized. Upcoming Target: GW 14, Completed Base: GW 13.",
-    "[2026-12-04 02:47:33 UTC] Step 2/4: Harvesting FotMob match details, shotmaps, and 43 stat categories...",
-    "[2026-12-04 02:48:04 UTC] Step 2 Notice: FotMob harvest notice (API request to https://www.fotmob.com/api/data/leagues?id=47&ccode3=GBR failed: 401, message='Unauthorized', url='https://www.fotmob.com/api/data/leagues?id=47&ccode3=GBR'). Continuing with cached FotMob stats.",
-    "[2026-12-04 02:48:04 UTC] Step 2.5/4: Synchronizing sound multi-season historical track records...",
-    "[2026-12-04 02:48:27 UTC] Step 2.5 Complete: Synchronized 677 player histories.",
-    "[2026-12-04 02:48:27 UTC] Step 2.6/4: Synchronizing match event timelines, goal timestamps, cards, and substitutions...",
     "[2026-12-04 02:48:28 UTC] Step 2.6 Complete: Cached 120 finished matches and 463 player timeline logs.",
     "[2026-12-04 02:48:28 UTC] Step 3/4: Unifying catalog & recalculating Bayesian credibility xP models...",
     "[2026-12-04 02:48:28 UTC] Step 3 Complete: Unified 677 players with renewed stats and xP rankings.",
@@ -350,6 +338,18 @@
     "[2026-12-09 07:22:20 UTC] Step 2.6 Complete: Cached 120 finished matches and 463 player timeline logs.",
     "[2026-12-09 07:22:20 UTC] Step 3/4: Unifying catalog & recalculating Bayesian credibility xP models...",
     "[2026-12-09 07:22:20 UTC] Step 3 Complete: Unified 679 players with renewed stats and xP rankings.",
-    "[2026-12-09 07:22:20 UTC] === PIPELINE COMPLETED SUCCESSFULLY in 48.5s ==="
+    "[2026-12-09 07:22:20 UTC] === PIPELINE COMPLETED SUCCESSFULLY in 48.5s ===",
+    "[2026-12-09 14:07:25 UTC] === PIPELINE STARTED (Trigger: cli_manual) ===",
+    "[2026-12-09 14:07:26 UTC] Step 1/4: Ingesting official Premier League bootstrap-static & fixtures...",
+    "[2026-12-09 14:07:26 UTC] Step 1 Complete: FPL data synchronized. Upcoming Target: GW 15, Completed Base: GW 14.",
+    "[2026-12-09 14:07:26 UTC] Step 2/4: Harvesting FotMob match details, shotmaps, and 43 stat categories...",
+    "[2026-12-09 14:07:57 UTC] Step 2 Notice: FotMob harvest notice (API request to https://www.fotmob.com/api/data/leagues?id=47&ccode3=GBR failed: 401, message='Unauthorized', url='https://www.fotmob.com/api/data/leagues?id=47&ccode3=GBR'). Continuing with cached FotMob stats.",
+    "[2026-12-09 14:07:57 UTC] Step 2.5/4: Synchronizing sound multi-season historical track records...",
+    "[2026-12-09 14:08:11 UTC] Step 2.5 Complete: Synchronized 679 player histories.",
+    "[2026-12-09 14:08:11 UTC] Step 2.6/4: Synchronizing match event timelines, goal timestamps, cards, and substitutions...",
+    "[2026-12-09 14:08:12 UTC] Step 2.6 Complete: Cached 120 finished matches and 463 player timeline logs.",
+    "[2026-12-09 14:08:12 UTC] Step 3/4: Unifying catalog & recalculating Bayesian credibility xP models...",
+    "[2026-12-09 14:08:12 UTC] Step 3 Complete: Unified 679 players with renewed stats and xP rankings.",
+    "[2026-12-09 14:08:12 UTC] === PIPELINE COMPLETED SUCCESSFULLY in 46.8s ==="
   ]
 }
