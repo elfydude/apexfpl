@@ -63260,16 +63260,16 @@
           {
             "value": 3,
             "element": 138
-          },
-          {
-            "value": 2,
-            "element": 614
           }
         ],
         "h": [
           {
             "value": 2,
             "element": 401
+          },
+          {
+            "value": 1,
+            "element": 514
           }
         ]
       },
@@ -63277,11 +63277,11 @@
         "identifier": "bps",
         "a": [
           {
-            "value": 36,
+            "value": 34,
             "element": 138
           },
           {
-            "value": 28,
+            "value": 26,
             "element": 614
           },
           {
@@ -63305,7 +63305,7 @@
             "element": 109
           },
           {
-            "value": 9,
+            "value": 10,
             "element": 115
           },
           {
@@ -63337,7 +63337,7 @@
             "element": 129
           },
           {
-            "value": 3,
+            "value": 1,
             "element": 130
           }
         ],
@@ -63367,12 +63367,12 @@
             "element": 112
           },
           {
-            "value": 11,
-            "element": 502
+            "value": 12,
+            "element": 522
           },
           {
-            "value": 10,
-            "element": 522
+            "value": 11,
+            "element": 502
           },
           {
             "value": 8,
@@ -63392,15 +63392,15 @@
           },
           {
             "value": 3,
+            "element": 519
+          },
+          {
+            "value": 3,
             "element": 526
           },
           {
             "value": 1,
             "element": 601
-          },
-          {
-            "value": -1,
-            "element": 519
           }
         ]
       },
@@ -63408,7 +63408,7 @@
         "identifier": "defensive_contribution",
         "a": [
           {
-            "value": 16,
+            "value": 15,
             "element": 614
           },
           {
@@ -63416,7 +63416,7 @@
             "element": 127
           },
           {
-            "value": 12,
+            "value": 13,
             "element": 113
           },
           {
@@ -63452,21 +63452,21 @@
             "element": 129
           },
           {
-            "value": 2,
-            "element": 130
-          },
-          {
             "value": 1,
             "element": 119
           },
           {
             "value": 1,
             "element": 122
+          },
+          {
+            "value": 1,
+            "element": 130
           }
         ],
         "h": [
           {
-            "value": 13,
+            "value": 14,
             "element": 525
           },
           {
@@ -63482,12 +63482,8 @@
             "element": 503
           },
           {
-            "value": 7,
+            "value": 8,
             "element": 502
-          },
-          {
-            "value": 5,
-            "element": 514
           },
           {
             "value": 5,
@@ -63499,11 +63495,15 @@
           },
           {
             "value": 4,
-            "element": 401
+            "element": 514
           },
           {
             "value": 4,
             "element": 519
+          },
+          {
+            "value": 3,
+            "element": 401
           },
           {
             "value": 3,
